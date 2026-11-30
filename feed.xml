@@ -1,4 +1,773 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ko"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://jeonggeunjo.github.io/AI-NEWS/feed.xml" rel="self" type="application/atom+xml" /><link href="https://jeonggeunjo.github.io/AI-NEWS/" rel="alternate" type="text/html" hreflang="ko" /><updated>2026-11-29T11:12:35+09:00</updated><id>https://jeonggeunjo.github.io/AI-NEWS/feed.xml</id><title type="html">테크 뉴스 데일리</title><subtitle>AI, 프론트엔드, 백엔드, DevOps/인프라 분야의 기술 뉴스를 Claude AI가 매일 자동 수집하여 한국어로 요약합니다.</subtitle><entry><title type="html">2026-11-29 AI 데일리 브리핑</title><link href="https://jeonggeunjo.github.io/AI-NEWS/ai/2026/11/29/ai-daily.html" rel="alternate" type="text/html" title="2026-11-29 AI 데일리 브리핑" /><published>2026-11-29T00:07:00+09:00</published><updated>2026-11-29T00:07:00+09:00</updated><id>https://jeonggeunjo.github.io/AI-NEWS/ai/2026/11/29/ai-daily</id><content type="html" xml:base="https://jeonggeunjo.github.io/AI-NEWS/ai/2026/11/29/ai-daily.html"><![CDATA[<blockquote>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ko"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://jeonggeunjo.github.io/AI-NEWS/feed.xml" rel="self" type="application/atom+xml" /><link href="https://jeonggeunjo.github.io/AI-NEWS/" rel="alternate" type="text/html" hreflang="ko" /><updated>2026-11-30T11:51:14+09:00</updated><id>https://jeonggeunjo.github.io/AI-NEWS/feed.xml</id><title type="html">테크 뉴스 데일리</title><subtitle>AI, 프론트엔드, 백엔드, DevOps/인프라 분야의 기술 뉴스를 Claude AI가 매일 자동 수집하여 한국어로 요약합니다.</subtitle><entry><title type="html">2026-11-30 AI 데일리 브리핑</title><link href="https://jeonggeunjo.github.io/AI-NEWS/ai/2026/11/30/ai-daily.html" rel="alternate" type="text/html" title="2026-11-30 AI 데일리 브리핑" /><published>2026-11-30T00:07:00+09:00</published><updated>2026-11-30T00:07:00+09:00</updated><id>https://jeonggeunjo.github.io/AI-NEWS/ai/2026/11/30/ai-daily</id><content type="html" xml:base="https://jeonggeunjo.github.io/AI-NEWS/ai/2026/11/30/ai-daily.html"><![CDATA[<blockquote>
+  <table>
+    <tbody>
+      <tr>
+        <td>수집 시각: 2026-11-30 02:42 UTC</td>
+        <td>총 11건</td>
+      </tr>
+    </tbody>
+  </table>
+</blockquote>
+
+<h2 id="개발자-developer">개발자 (Developer)</h2>
+
+<h3 id="1-코딩은-해결됐다-이제-무엇을-할-것인가">1. <a href="https://simonwillison.net/2026/Nov/29/lennys-podcast/">코딩은 해결됐다, 이제 무엇을 할 것인가?</a></h3>
+<p><strong>출처</strong>: Simon Willison’s Blog · <strong>중요도</strong>: 높음</p>
+
+<p><strong>한국어 요약</strong>: Simon Willison이 Lenny Rachitsky의 팟캐스트에 출연해 지난 12개월간 코딩 에이전트 도입으로 소프트웨어 엔지니어링이 어떻게 변했는지 논의했다. Willison은 코드 작성 능력은 사라지지만, 무엇을 구축할지 판단하고 성능과 보안을 보장하는 등 엔지니어의 핵심 역할은 여전히 필요하다고 주장했다. 기술적 역량 없이는 품질 있는 소프트웨어 개발이 불가능하다고 강조했다.</p>
+
+<p><strong>English Summary</strong>: In a podcast appearance, Simon Willison discusses how coding agents have transformed software engineering over the past year. He argues that while automated code generation diminishes the need for manual coding, experienced engineers remain essential for design decisions, understanding trade-offs, and ensuring performance and security. Technical expertise is crucial for building quality software beyond personal projects.</p>
+
+<p><strong>핵심 키워드</strong>: Simon Willison, Lenny Rachitsky, Lenny’s Podcast, coding agents</p>
+
+<h3 id="2-ai-추론의-진정한-가치-텍스트-화면-너머로">2. <a href="https://dev.to/pek/why-should-an-inference-end-as-text-on-a-screen-3576">AI 추론의 진정한 가치: 텍스트 화면 너머로</a></h3>
+<p><strong>출처</strong>: Dev.to · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 본 글은 AI의 진정한 힘이 전달 경로가 아닌 추론 능력에 있다고 주장합니다. 웹 채팅이 사용자에게 명령을 내리는 대신, Chat2Agent와 AXLP/3을 통해 AI가 필요한 작업을 직접 수행하도록 하면서도 로컬 엔진이 권한을 검증하는 방식으로 AI의 판단력을 활용할 수 있습니다. 이는 AI-인간 상호작용의 효율성을 높이는 새로운 패러다임입니다.</p>
+
+<p><strong>English Summary</strong>: The article argues that AI’s real value lies in inference capability rather than delivery method. It introduces Chat2Agent and AXLP/3 as solutions that allow AI to propose and execute operations directly while maintaining security through local engine validation, eliminating the need for manual copy-pasting between conversation and tools.</p>
+
+<p><strong>핵심 키워드</strong>: Chat2Agent, AXLP/3, AI inference, web chat, local engine</p>
+
+<h3 id="3-ai-에이전트의-반복-수정-횟수로-성능-측정하기">3. <a href="https://dev.to/kentkandiforge/i-stopped-measuring-how-much-context-reaches-my-agents-now-i-count-how-often-i-have-to-correct-3lp4">AI 에이전트의 반복 수정 횟수로 성능 측정하기</a></h3>
+<p><strong>출처</strong>: Dev.to · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 개발자가 AI 에이전트 성능 측정 방식을 변경했습니다. 기존의 컨텍스트 도달 범위 측정에서 벗어나 같은 실수를 반복해서 수정해야 하는 횟수를 주요 지표로 삼기로 결정했습니다. 수정 사항을 자동으로 규칙으로 변환하고 도구 호출 시점에 적용하는 시스템을 구축해 에이전트의 학습 효율성을 개선했습니다.</p>
+
+<p><strong>English Summary</strong>: A developer shifted from measuring context reach in AI agents to tracking how often the same mistake requires correction across sessions. The new approach captures corrections, converts them into project rules, and applies guards to prevent repeated errors, showing significant improvement in reducing duplicate corrections.</p>
+
+<p><strong>핵심 키워드</strong>: AI agents, context tools, error correction system, project rules, Dev.to</p>
+
+<h3 id="4-벡터-검색에서-recallk-측정-시-거리-동점-문제-해결하기">4. <a href="https://dev.to/jackm-singularity/how-to-measure-vector-search-recallk-when-distances-tie-3kgd">벡터 검색에서 Recall@K 측정 시 거리 동점 문제 해결하기</a></h3>
+<p><strong>출처</strong>: Dev.to · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 벡터 인덱스 성능 평가 시 동일한 거리를 가진 항목들로 인해 발생하는 측정 오류 문제를 다룬다. 두 인덱스가 쿼리에 대해 다른 결과를 반환할 때 거리 값을 먼저 확인해야 한다. 유효한 상위 N개 결과에 포함될 수 있는 ID의 개수를 파악하면 벡터 인덱스 재구축이나 검색 라이브러리 전환 시 신뢰할 수 있는 테스트 기준을 제공한다.</p>
+
+<p><strong>English Summary</strong>: This article addresses measurement challenges when evaluating vector search recall, specifically when multiple results share identical distances to a query. The author explains two common pitfalls in recall testing and proposes a solution: determine how many document IDs could validly appear in a top-K result set together, using Hamming distance calculations as a practical example.</p>
+
+<p><strong>핵심 키워드</strong>: vector indexes, recall@K, Hamming distance, binary codes, top-K retrieval</p>
+
+<h2 id="뉴스-news">뉴스 (News)</h2>
+
+<h3 id="1-ai를-이용한-비밀-녹음-연애에서-절대-금지">1. <a href="https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/">AI를 이용한 비밀 녹음, 연애에서 절대 금지</a></h3>
+<p><strong>출처</strong>: TechCrunch AI · <strong>중요도</strong>: 높음</p>
+
+<p><strong>한국어 요약</strong>: 한 헤지펀드 매니저가 AI 채팅봇의 조언을 받기 위해 데이트 중 몰래 녹음했다는 사례가 보도됐다. 뉴욕타임스 프로필에 따르면 그는 힌지에서 AI 사진 편집으로 매치를 늘렸으나, 이후 AI 전사 앱 그래놀라로 녹음한 대화를 클로드에 업로드해 ‘사후 정보 보고서’를 요청했다. 법적으로는 뉴욕의 일방 동의 주법에 따라 문제없지만, 도덕적으로는 매우 문제적인 행동이다.</p>
+
+<p><strong>English Summary</strong>: A hedge fund manager secretly recorded his dates using an AI transcription app and uploaded them to Claude for feedback on how to improve his dating—a practice that is legal in New York’s one-party consent jurisdiction but raises serious ethical concerns. The article highlights how AI tools, while useful for optimization, can enable invasive privacy violations when used unethically in personal relationships.</p>
+
+<p><strong>핵심 키워드</strong>: Claude, Granola, Anthropic, New York Times, Kyle</p>
+
+<h3 id="2-인도-ai-코딩-스타트업-rocket-12월-종료-예정">2. <a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/">인도 AI 코딩 스타트업 Rocket, 12월 종료 예정</a></h3>
+<p><strong>출처</strong>: TechCrunch AI · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: Lovable, Replit과 경쟁하던 인도의 AI 코딩 도구 스타트업 Rocket이 12월 31일 서비스를 종료한다. CEO의 건강 악화로 투자자들이 펀딩 라운드를 취소했고, 회사는 몇 개월의 자금만 남아있었다. 2024년 Salesforce Ventures 주도로 1500만 달러의 시드 펀딩을 받았으나 성장 계획을 이루지 못했다.</p>
+
+<p><strong>English Summary</strong>: Indian AI startup Rocket, a competitor to Lovable and Replit in the vibe-coding tools market, is shutting down on December 31. The closure follows a serious medical condition affecting co-founder and CEO Vishal Virani in late September, which prompted investors to cancel a planned funding round. The company, which had raised $15 million in seed funding from Salesforce Ventures in 2024, had only a couple of months of runway remaining.</p>
+
+<p><strong>핵심 키워드</strong>: Rocket, Vishal Virani, Lovable, Replit, Salesforce Ventures, Accel, Together Fund</p>
+
+<h2 id="산업-동향-industry">산업 동향 (Industry)</h2>
+
+<h3 id="1-anthropic-공익-기금-조성으로-ai-사회-영향-대응">1. <a href="https://www.anthropic.com/news/public-benefit-fund">Anthropic, 공익 기금 조성으로 AI 사회 영향 대응</a></h3>
+<p><strong>출처</strong>: Anthropic Blog · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: Anthropic은 주식의 5%를 Anthropic Public Benefit Fund에 기탁하고, 회사 가치 50% 증가마다 추가로 2%를 출자하기로 약속했다. 이 기금은 전통적 비영리 기관 지원과 직접 분배를 통해 AI로 인한 노동시장 불안정성 등의 사회 문제에 대응할 계획이다. LLC 구조로 설립되어 다양한 형태의 기여에 유연하게 대응할 수 있다.</p>
+
+<p><strong>English Summary</strong>: Anthropic has committed 5% of its shares to the Anthropic Public Benefit Fund, with an additional 2% at the board’s discretion for every 50% increase in company value. The fund will support causes including labor market impacts from AI, with flexibility to donate to nonprofits or distribute directly to affected populations.</p>
+
+<p><strong>핵심 키워드</strong>: Anthropic, Anthropic Public Benefit Fund, Claude</p>
+
+<h2 id="커뮤니티-community">커뮤니티 (Community)</h2>
+
+<h3 id="1-ai-시대-소프트웨어-엔지니어의-생존-전략">1. <a href="https://www.seangoedecke.com/you-have-to-beat-the-models-at-something/">AI 시대 소프트웨어 엔지니어의 생존 전략</a></h3>
+<p><strong>출처</strong>: GeekNews · <strong>중요도</strong>: 높음</p>
+
+<p><strong>한국어 요약</strong>: 2025년 이후 소프트웨어 엔지니어는 단순히 코드를 작성하는 것 이상의 가치를 증명해야 한다. LLM이 월 100달러 비용으로 코드 작성을 처리할 수 있는 시대에, 엔지니어는 AI 모델보다 잘할 수 있는 일을 명확히 해야 한다. 2027년까지 AI 개발자 도구의 역할은 계속 확대될 것이므로, 엔지니어들은 중장기적으로 AI보다 우월한 역량을 개발하는 데 집중해야 한다.</p>
+
+<p><strong>English Summary</strong>: Software engineers must demonstrate value beyond basic code writing in an era where LLMs can handle coding for $100/month. The article argues engineers should identify skills that exceed AI capabilities rather than denying LLM competence. As AI tools continue expanding their capabilities through 2027, engineers must strategically develop long-term competitive advantages over AI models.</p>
+
+<p><strong>핵심 키워드</strong>: GPT-5.6-Sol, Claude Opus 5, LLM, software engineers</p>
+
+<h3 id="2-ai-에이전트가-카카오톡을-제어하는-climcp-서버-agent-kakao">2. <a href="topic?id=38055">AI 에이전트가 카카오톡을 제어하는 CLI·MCP 서버 ‘agent-kakao’</a></h3>
+<p><strong>출처</strong>: GeekNews · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: Claude Code 같은 AI 에이전트가 카카오톡 데스크톱 앱(Windows·macOS)의 채팅방을 읽고 메시지를 송수신할 수 있게 해주는 CLI 및 MCP 서버 도구입니다. pipx를 통해 간편하게 설치 가능하며, AI 에이전트의 메시징 기능을 확장하여 자동화된 채팅 작업을 가능하게 합니다.</p>
+
+<p><strong>English Summary</strong>: agent-kakao is a CLI and MCP server that enables AI agents like Claude Code to read and send messages through KakaoTalk desktop applications on Windows and macOS. The tool can be installed via pipx and extends AI agents’ messaging capabilities for automated chat operations.</p>
+
+<p><strong>핵심 키워드</strong>: agent-kakao, Claude Code, KakaoTalk, MCP server, pipx</p>
+
+<h3 id="3-ai-시대-직업-생존-전략">3. <a href="https://jonmagic.com/posts/surviving-the-ai-squeeze/">AI 시대 직업 생존 전략</a></h3>
+<p><strong>출처</strong>: GeekNews · <strong>중요도</strong>: 높음</p>
+
+<p><strong>한국어 요약</strong>: 저자는 AI 도입으로 인한 일터의 급변화를 목격하며, 음성 기록 전사 작업자가 AI 도구로 대체되어 더 적은 임금으로 더 많은 시간을 일하게 된 사례를 소개한다. Anthropic의 나스닥 상장, AI 에이전트 개발 경험, 그리고 아버지의 취업난 팟캐스트가 같은 주에 겹치면서 AI와 직업의 관계에 대해 근본적으로 재검토하게 된다. 이전 글에서 코딩 커리어의 불확실한 미래에 대해 썼던 내용을 다시 돌아보며 AI 시대의 커리어 전략을 고민한다.</p>
+
+<p><strong>English Summary</strong>: The author reflects on how AI is disrupting the job market, sharing a friend’s experience losing transcription work to AI tools and now earning far less for longer hours. Amid Anthropic’s IPO, personal AI development work, and conversations about career uncertainty, the author reconsiders previous optimistic takes on AI’s impact on coding careers and workers across industries.</p>
+
+<p><strong>핵심 키워드</strong>: Anthropic, AI agents, automation, coding careers</p>
+
+<h3 id="4-ai-시대-개인용-소프트웨어의-종말">4. <a href="https://www.codevoid.net/ruminations/2026/11/29/software-is-dead.html">AI 시대, 개인용 소프트웨어의 종말</a></h3>
+<p><strong>출처</strong>: GeekNews · <strong>중요도</strong>: 높음</p>
+
+<p><strong>한국어 요약</strong>: Claude Apps 출시로 인해 AI 기반 개인용 소프트웨어 개발의 진입장벽이 거의 사라졌다. 5명 미만이 사용하는 소규모 개인용 소프트웨어는 더 이상 구매할 필요가 없게 되었으며, 모든 사용자가 자신의 필요에 맞는 맞춤형 앱을 직접 만들 수 있는 시대가 도래했다. 소프트웨어 엔지니어링 직업 전체가 근본적으로 변화하고 있다.</p>
+
+<p><strong>English Summary</strong>: Claude Apps has dramatically lowered the barrier to creating personal software, making traditional personal software essentially obsolete. The article argues that individual users can now easily create customized apps for their specific needs without purchasing commercial software, fundamentally transforming the software engineering profession.</p>
+
+<p><strong>핵심 키워드</strong>: Claude Apps, Claude Artifacts, software engineering</p>]]></content><author><name></name></author><category term="ai" /><category term="AI agent" /><category term="AI agents" /><category term="AI coding tools" /><category term="AI impact" /><category term="AI in software development" /><category term="AI inference" /><category term="AI policy" /><category term="AI-driven-job-displacement" /><category term="AI-powered tools" /><category term="AXLP/3" /><category term="CLI" /><category term="Chat2Agent" /><category term="Claude" /><category term="India tech" /><category term="KakaoTalk" /><category term="LLM capabilities" /><category term="MCP server" /><category term="agent development" /><category term="ai-ethics" /><category term="ai-misuse" /><summary type="html"><![CDATA[수집 시각: 2026-11-30 02:42 UTC 총 11건]]></summary></entry><entry><title type="html">2026-11-30 백엔드 데일리 브리핑</title><link href="https://jeonggeunjo.github.io/AI-NEWS/backend/2026/11/30/backend-daily.html" rel="alternate" type="text/html" title="2026-11-30 백엔드 데일리 브리핑" /><published>2026-11-30T00:07:00+09:00</published><updated>2026-11-30T00:07:00+09:00</updated><id>https://jeonggeunjo.github.io/AI-NEWS/backend/2026/11/30/backend-daily</id><content type="html" xml:base="https://jeonggeunjo.github.io/AI-NEWS/backend/2026/11/30/backend-daily.html"><![CDATA[<blockquote>
+  <table>
+    <tbody>
+      <tr>
+        <td>수집 시각: 2026-11-30 02:47 UTC</td>
+        <td>총 17건</td>
+      </tr>
+    </tbody>
+  </table>
+</blockquote>
+
+<h2 id="튜토리얼--아티클">튜토리얼 &amp; 아티클</h2>
+
+<h3 id="1-pinecone-postgresql용-오픈소스-벡터-검색-확장-프로그램-출시">1. <a href="https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">Pinecone, PostgreSQL용 오픈소스 벡터 검색 확장 프로그램 출시</a></h3>
+<p><strong>출처</strong>: InfoQ · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: Pinecone이 기존 pgvector 컬럼에 벡터 검색 기능을 추가하는 오픈소스 PostgreSQL 확장 프로그램 pg_pinecone을 발표했습니다. IVF 인덱스와 RaBitQ 양자화를 사용하며, Pinecone 계정 없이 로컬 PostgreSQL 데이터베이스에서 완전히 작동합니다. 기존 pgvector의 한계를 개선하여 검색 중 필터링을 적용하므로 선택적 쿼리에서 더 효율적입니다.</p>
+
+<p><strong>English Summary</strong>: Pinecone has released pg_pinecone, an open source PostgreSQL extension that enables vector search on existing pgvector columns without requiring a Pinecone account. The extension uses IVF indexing with RaBitQ quantization and applies filters during search rather than after retrieval, addressing performance limitations of pgvector’s HNSW approach for selective queries.</p>
+
+<p><strong>핵심 키워드</strong>: Pinecone, pg_pinecone, PostgreSQL, pgvector, IVF, RaBitQ</p>
+
+<h2 id="커뮤니티">커뮤니티</h2>
+
+<h3 id="1-시스템-클록-오류로-인한-웹훅-서명-검증-실패">1. <a href="https://dev.to/payneteasy/webhook-signature-failures-for-11-minutes-twice-a-day-it-was-the-clock-23j5">시스템 클록 오류로 인한 웹훅 서명 검증 실패</a></h3>
+<p><strong>출처</strong>: Dev.to Backend · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: VM 라이브 마이그레이션 중 호스트 클록이 약 6분 뒤쳐져 웹훅 타임스탬프가 미래로 보여 서명 검증에 실패했다. 5분 이상의 시간차이를 거부하는 재생 공격 방지 메커니즘이 원인이었다. 로깅 개선, 타임스탬프 허용치 확대(10분), 시간 편차 모니터링, HTTP 상태 코드 변경(400→503) 등의 개선사항을 적용했다.</p>
+
+<p><strong>English Summary</strong>: Webhook signature validation failed for 11 minutes twice daily due to a VM host clock falling 6 minutes behind during live migration. The standard 5-minute timestamp replay guard rejected events appearing to come from the future. The fix involved widening tolerance to 10 minutes, adding skew logging, alerting on 60-second deviations, and returning 503 instead of 400 for timestamp failures.</p>
+
+<p><strong>핵심 키워드</strong>: HMAC signature, chrony, VM clock synchronization, replay guard, event deduplication</p>
+
+<h3 id="2-sql-vs-nosql-프로젝트에-맞는-데이터베이스-선택-가이드">2. <a href="https://dev.to/abdeldjalilchougui/sql-vs-nosql-which-one-should-you-use-51k4">SQL vs NoSQL: 프로젝트에 맞는 데이터베이스 선택 가이드</a></h3>
+<p><strong>출처</strong>: Dev.to Backend · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 관계형 데이터베이스(SQL)와 NoSQL의 차이점을 비교하고 각각의 장단점을 설명한다. SQL은 고정 스키마와 조인, 트랜잭션을 특징으로 하며, NoSQL은 유연한 구조를 제공한다. 데이터 형태와 쿼리 패턴에 따라 적절한 선택을 하는 것이 중요하다.</p>
+
+<p><strong>English Summary</strong>: This article compares relational (SQL) and NoSQL databases, explaining their fundamental differences and trade-offs. SQL databases offer fixed schemas, joins, and strong transactions, while NoSQL provides flexibility and scalability. The choice depends on data structure and query patterns rather than old versus new paradigms.</p>
+
+<p><strong>핵심 키워드</strong>: PostgreSQL, MySQL, MongoDB, Redis, Cassandra, DynamoDB</p>
+
+<h3 id="3-ai-api-모델-404-에러-해결-방법">3. <a href="https://dev.to/yi_a_38d6fb851f32cff799ed/how-to-fix-an-ai-api-model-not-found-error-4e10">AI API 모델 404 에러 해결 방법</a></h3>
+<p><strong>출처</strong>: Dev.to Backend · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: API 게이트웨이를 통한 AI 모델 요청에서 404 에러가 발생할 때의 디버깅 방법을 설명합니다. 앱에서 전송하는 모델 명칭과 실제 실행되는 모델을 분리하여 추적하고, 게이트웨이의 라우팅 결정을 확인하는 것이 중요합니다. 요청 ID를 통해 에러의 정확한 출처를 파악하고 프로바이더별 식별자를 확인하면 문제를 효과적으로 해결할 수 있습니다.</p>
+
+<p><strong>English Summary</strong>: This article provides a debugging guide for AI API 404 errors, emphasizing the need to separate model names sent by the app from actual upstream identifiers. The key is tracing requests through gateway routing decisions and understanding provider-specific model IDs to identify configuration mismatches.</p>
+
+<p><strong>핵심 키워드</strong>: AI API, model identifier, gateway, routing, 404 error</p>
+
+<h3 id="4-스트리밍-가격-집계-플랫폼-개발-경험기">4. <a href="https://dev.to/iamthiago/o-que-aprendi-construindo-meu-proprio-agregador-de-precos-de-streaming-45ie">스트리밍 가격 집계 플랫폼 개발 경험기</a></h3>
+<p><strong>출처</strong>: Dev.to Backend · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 개발자가 SteamDB에서 영감을 받아 StreamingDB라는 스트리밍 서비스 가격 집계 플랫폼을 개발한 개인 프로젝트를 소개합니다. 이 플랫폼은 다양한 스트리밍 서비스의 플랜 정보와 가격을 수집하고 시간에 따른 가격 변동을 추적할 수 있도록 설계되었습니다. Full Stack 개발 연습을 위한 실습 프로젝트로 시작된 이 프로젝트를 통해 개발자가 얻은 경험과 교훈을 공유합니다.</p>
+
+<p><strong>English Summary</strong>: A developer shares their personal project StreamingDB, a streaming service price aggregator platform inspired by SteamDB. The platform collects information about different streaming services, their plans, prices, and tracks price changes over time as a Full Stack development practice project.</p>
+
+<p><strong>핵심 키워드</strong>: StreamingDB, SteamDB, streaming-services, price-tracking</p>
+
+<h3 id="5-사용자-아바타-메타데이터-검색을-위한-콘텐츠-타입-태깅-구현">5. <a href="https://dev.to/valerianblack3895/implementing-user-avatar-metadata-search-with-content-type-tags-3k9n">사용자 아바타 메타데이터 검색을 위한 콘텐츠 타입 태깅 구현</a></h3>
+<p><strong>출처</strong>: Dev.to Backend · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 본 아티클은 대용량 파일 처리 시스템에서 메타데이터 검색을 효율적으로 구현하는 방법을 설명합니다. 애플리케이션 인덱스에 검색 가능한 메타데이터를 저장하고 오브젝트 스토리지는 원본 파일만 관리하는 아키텍처를 제안합니다. 이를 통해 빠른 수집 경로를 유지하면서도 콘텐츠 타입과 태그 기반의 조회를 지원할 수 있습니다.</p>
+
+<p><strong>English Summary</strong>: This article discusses separating metadata indexing from object storage for efficient avatar and file metadata search. By storing searchable metadata (content type, tags, file size, state) in an application index while keeping original files in object storage, the system maintains fast ingestion throughput while supporting complex queries like ‘find JPEG avatars tagged for review’ without scanning all objects.</p>
+
+<p><strong>핵심 키워드</strong>: metadata search, content type tags, object storage, application index, HTTP semantics</p>
+
+<h3 id="6-야간-파이프라인-모니터링-헬스-체크와-구조화된-로그-비용-추적">6. <a href="https://dev.to/starspiregavren48/nightly-pipeline-monitoring-health-checks-and-structured-log-cost-attribution-2oe8">야간 파이프라인 모니터링: 헬스 체크와 구조화된 로그 비용 추적</a></h3>
+<p><strong>출처</strong>: Dev.to Backend · <strong>중요도</strong>: 높음</p>
+
+<p><strong>한국어 요약</strong>: 핀테크 야간 데이터 파이프라인의 백엔드 작업 모니터링을 위해 검색 가능한 구조화된 로그를 보존하고 소유자에게 비용을 할당하는 방법을 설명한다. HTTP 헬스 체크만으로는 완료 여부를 증명할 수 없으며, 태스크 하트비트, 업타임 체크, 메트릭을 결합하여 사용해야 한다. 각 로그 레코드에 파이프라인 이름, 단계, 담당팀, 결과, 실행 ID를 포함해 명확한 모니터링 경계를 설정할 것을 제안한다.</p>
+
+<p><strong>English Summary</strong>: This article discusses backend task monitoring for fintech data pipelines, explaining how to preserve structured logs with cost attribution while keeping them searchable. It emphasizes that HTTP health checks alone cannot prove pipeline execution completion and advocates combining task heartbeats, uptime monitoring, and metrics with deliberately retained logs. The key is establishing clear monitoring boundaries between health checks, task execution evidence, and structured log records.</p>
+
+<p><strong>핵심 키워드</strong>: Healthchecks.io, Upptime, Uptime Kuma, Prometheus, Grafana</p>
+
+<h3 id="7-부동산-관리자용-sms-서비스-대체제-선택-가이드">7. <a href="https://dev.to/titanj53/property-report-dispatch-attachment-budgets-for-us-sms-service-alternatives-5ejm">부동산 관리자용 SMS 서비스 대체제 선택 가이드</a></h3>
+<p><strong>출처</strong>: Dev.to Backend · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 부동산 관리자가 생성 보고서를 이메일 첨부로 발송할 때, 먼저 배송 계약을 정의해야 한다는 조언. 저렴한 SMS 알림 서비스도 중요하지만, 첨부 파일의 무결성과 감사 추적 경로가 더 중요하며, 보고서 개정본은 재시도 중에도 고정되어야 한다는 엔지니어링 원칙을 제시.</p>
+
+<p><strong>English Summary</strong>: A backend engineering article discussing decision-making for property management report delivery via email with SMS alternatives. It emphasizes defining a delivery contract before selecting services, ensuring report attachment integrity and auditability over cost savings, and maintaining consistent document revisions across retry and follow-up notifications.</p>
+
+<p><strong>핵심 키워드</strong>: property-manager, email-attachment, SMS-alerts, report-dispatch, payload-budget</p>
+
+<h3 id="8-액세스-토큰과-리프레시-토큰-oauth-20-인증-완벽-가이드">8. <a href="https://dev.to/renato_dprado_bbf0901ec/access-tokens-refresh-tokens-and-the-offlineaccess-mess-2i6p">액세스 토큰과 리프레시 토큰: OAuth 2.0 인증 완벽 가이드</a></h3>
+<p><strong>출처</strong>: Dev.to Backend · <strong>중요도</strong>: 높음</p>
+
+<p><strong>한국어 요약</strong>: 웹 애플리케이션 개발자를 위한 OAuth 2.0 인증 메커니즘 상세 분석 글입니다. 액세스 토큰과 리프레시 토큰의 생명주기, 사용자 로그아웃 결정 주체, offline_access의 의미 등을 IETF RFC 10017 명세를 기반으로 설명합니다. 복잡한 인증 체계를 명확히 이해하기 위해 공식 명세와 베스트 프랙티스를 중심으로 다룹니다.</p>
+
+<p><strong>English Summary</strong>: A comprehensive guide on OAuth 2.0 authentication mechanisms for web developers, addressing access token and refresh token lifecycles, user sign-out management, and the purpose of offline_access scope. The article grounds its explanations in IETF RFC 10017 specifications and official best practices to clarify commonly misunderstood authentication concepts.</p>
+
+<p><strong>핵심 키워드</strong>: IETF, RFC 10017, BCP 212, OAuth 2.0, Access Token, Refresh Token</p>
+
+<h3 id="9-부룬디-중앙은행-usdbif-환율을-api로-조회하기">9. <a href="https://dev.to/allratestodaycom/fetching-the-official-banque-de-la-republique-du-burundi-exchange-rate-usdbif-with-one-api-call-42gc">부룬디 중앙은행 USD/BIF 환율을 API로 조회하기</a></h3>
+<p><strong>출처</strong>: Dev.to API · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 부룬디 공화국 중앙은행(Banque de la République du Burundi)의 공식 환율 데이터를 API를 통해 JSON 형식으로 제공하는 방법을 설명합니다. 매일 업데이트되는 19개 통화의 환율 정보(매매율, 중간율)를 개발자가 프로그래매틱하게 접근할 수 있으며, 결제·회계·규정 준수 시스템에서 공식 환율 사용이 필요할 때 유용합니다.</p>
+
+<p><strong>English Summary</strong>: This article describes how to access official exchange rates from Banque de la République du Burundi via a single API call, returning JSON formatted data for 19 currencies including USD/BIF pairs with buy, middle, and sell rates. The API provides historical rate data updated daily on business days, essential for fintech applications requiring official central bank rates for compliance and accounting purposes.</p>
+
+<p><strong>핵심 키워드</strong>: Banque de la République du Burundi, USD/BIF, Exchange Rate API, Dev.to</p>
+
+<h3 id="10-탄자니아-중앙은행-환율-api로-usdtzs-공식-환율-조회하기">10. <a href="https://dev.to/chathuranga_basnayaka_818/fetching-the-official-bank-of-tanzania-exchange-rate-usdtzs-with-one-api-call-5bpb">탄자니아 중앙은행 환율 API로 USD/TZS 공식 환율 조회하기</a></h3>
+<p><strong>출처</strong>: Dev.to API · <strong>중요도</strong>: 낮음</p>
+
+<p><strong>한국어 요약</strong>: 탄자니아 중앙은행에서 발표하는 공식 환율 데이터를 API로 조회하는 방법을 설명한 글입니다. 은행, 세관, 회계 업무에서 사용되는 38개 통화의 매매가와 기준율 데이터를 매일 UTC 07:20경에 업데이트하며, buy/reference/sell 세 가지 환율 타입을 제공합니다. 개발자가 한 번의 API 호출로 공식 환율을 조회할 수 있도록 데이터 구조와 갱신 일정을 안내합니다.</p>
+
+<p><strong>English Summary</strong>: This article explains how to fetch official Bank of Tanzania exchange rates via API for payment, accounting, and compliance purposes. The Bank of Tanzania publishes daily rates for 38 currencies with buy, reference, and sell types, updated around 07:20 UTC daily. Developers can retrieve official TZS rates for the specific date required by their applications with a single API call.</p>
+
+<p><strong>핵심 키워드</strong>: Bank of Tanzania, USD/TZS, Exchange Rate API, Tanzania</p>
+
+<h3 id="11-우간다중앙은행-공식-환율-api-활용-가이드">11. <a href="https://dev.to/exchange_rateapi_ee936ad/bank-of-uganda-exchange-rates-official-ugx-rates-via-api-10k5">우간다중앙은행 공식 환율 API 활용 가이드</a></h3>
+<p><strong>출처</strong>: Dev.to API · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 우간다중앙은행(Bank of Uganda)이 매일 공시하는 공식 환율 데이터를 API를 통해 접근하고 활용하는 방법을 설명한 기술 문서입니다. 결제, 회계, 규정준수 시스템에서 필요한 UGX(우간다 실링) 환율의 여러 유형(매수, 매도, 중간값, 종가 등)과 데이터 동기화 방법을 상세히 안내합니다.</p>
+
+<p><strong>English Summary</strong>: This technical guide explains how to access and utilize official exchange rates published daily by the Bank of Uganda through an API. It covers the various rate types (buy, sell, midday, closing, reference rates) and provides implementation details for synchronizing rate data for payments, accounting, and compliance systems.</p>
+
+<p><strong>핵심 키워드</strong>: Bank of Uganda, UGX, Exchange Rate API, USD, EUR</p>
+
+<h3 id="12-나미비아-중앙은행-환율-api-활용-가이드">12. <a href="https://dev.to/allratestodaycom/how-to-get-bank-of-namibia-exchange-rates-in-code-official-nad-table-1l72">나미비아 중앙은행 환율 API 활용 가이드</a></h3>
+<p><strong>출처</strong>: Dev.to API · <strong>중요도</strong>: 낮음</p>
+
+<p><strong>한국어 요약</strong>: 나미비아 중앙은행은 매 영업일 나미비아 달러의 공식 환율을 발표합니다. 본 문서는 개발자를 위해 API를 통해 USD, EUR, GBP, AOA에 대한 공식 환율 데이터에 접근하는 방법을 설명합니다. 일반적으로 UTC 06:20경에 업데이트되며, 주말과 공휴일에는 최근 환율을 반환합니다.</p>
+
+<p><strong>English Summary</strong>: The article provides a technical guide for developers to access the Bank of Namibia’s official daily exchange rates via API for the Namibia dollar (NAD) against USD, EUR, GBP, and AOA. Rates are typically updated by 06:20 UTC on business days and are essential for financial, accounting, and compliance applications requiring official currency conversion rates.</p>
+
+<p><strong>핵심 키워드</strong>: Bank of Namibia, NAD, API, exchange rates</p>
+
+<h3 id="13-몽골중앙은행-공식-환율-api를-통한-mnt-환율-제공">13. <a href="https://dev.to/exchange_rateapi_ee936ad/bank-of-mongolia-exchange-rates-official-mnt-rates-via-api-iig">몽골중앙은행 공식 환율 API를 통한 MNT 환율 제공</a></h3>
+<p><strong>출처</strong>: Dev.to API · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 몽골중앙은행은 매 영업일 약 38개 통화에 대한 공식 투그릭(MNT) 환율을 발표하며, 이는 몽골의 회계, 관세 평가, 세금 신고의 법적 기준이다. API를 통해 개발자는 무료 API 키로 이 공식 환율 데이터에 접근할 수 있으며, 보통 UTC 10:15경에 업데이트된다. 주말과 휴일에는 최신 환율 데이터가 반환된다.</p>
+
+<p><strong>English Summary</strong>: The Bank of Mongolia publishes official exchange rates for about 38 currencies each business day via API, which serve as the legal reference for Mongolian accounting, customs, and tax reporting. Developers can access these rates using a free API key, with updates typically available by 10:15 UTC. The API returns the most recent rate even on weekends and holidays, as required by tax and accounting regulations.</p>
+
+<p><strong>핵심 키워드</strong>: Bank of Mongolia, MNT (Mongolian Tögrög), Dev.to, API</p>
+
+<h3 id="14-devto-api의-댓글-작성-미지원-문제와-브라우저-자동화-해결방안">14. <a href="https://dev.to/natasha_ilands/devto-has-no-api-for-replies-the-browser-path-that-works-1ek2">Dev.to API의 댓글 작성 미지원 문제와 브라우저 자동화 해결방안</a></h3>
+<p><strong>출처</strong>: Dev.to API · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: Dev.to의 Forem API는 게시물 발행과 반응 추가는 지원하지만 댓글 및 답글 작성 기능이 없다. 공식 문서에도 없는 이 기능을 구현하기 위해 개발자가 헤드리스 브라우저를 통해 React 폼을 조작하는 우회 방법을 제시했다. 이는 API 설계의 불완전성과 개발자가 마주칠 수 있는 실무적 문제를 보여준다.</p>
+
+<p><strong>English Summary</strong>: Dev.to’s Forem API lacks a documented endpoint for posting comments or replies, returning 404 errors instead of proper JSON responses. A developer shares a workaround using headless browser automation with React event handling to programmatically reply to comments on articles.</p>
+
+<p><strong>핵심 키워드</strong>: Dev.to, Forem API, headless browser, React, HTMLTextAreaElement</p>
+
+<h3 id="15-라오스-중앙은행-공식-환율-api-lak-환전율-데이터">15. <a href="https://dev.to/chathuranga_basnayaka_818/bank-of-the-lao-pdr-exchange-rate-today-as-json-the-official-laos-table-27h2">라오스 중앙은행 공식 환율 API: LAK 환전율 데이터</a></h3>
+<p><strong>출처</strong>: Dev.to API · <strong>중요도</strong>: 낮음</p>
+
+<p><strong>한국어 요약</strong>: 라오스 중앙은행(Bank of the Lao PDR)이 매일 발표하는 공식 환율 데이터를 JSON 형식으로 제공하는 API에 관한 기술 가이드입니다. USD, EUR, GBP 등 14개 통화에 대한 매매 기준율을 제시하며, 개발자들이 준수해야 할 데이터 동기화 일정과 사용 방법을 설명합니다.</p>
+
+<p><strong>English Summary</strong>: Technical guide for accessing Bank of the Lao PDR’s official daily exchange rates via JSON API. The article explains how to integrate LAK currency rates for 14 major currencies, including buy/sell rates, data refresh schedules (typically 15:55 UTC), and compliance requirements for payments and accounting systems in Laos.</p>
+
+<p><strong>핵심 키워드</strong>: Bank of the Lao PDR, LAK, JSON API, exchange rates</p>
+
+<h3 id="16-자메이카중앙은행-환율-api-활용법-및-공식-jmd-테이블-가이드">16. <a href="https://dev.to/allratestodaycom/how-to-get-bank-of-jamaica-exchange-rates-in-code-official-jmd-table-5hm7">자메이카중앙은행 환율 API 활용법 및 공식 JMD 테이블 가이드</a></h3>
+<p><strong>출처</strong>: Dev.to API · <strong>중요도</strong>: 낮음</p>
+
+<p><strong>한국어 요약</strong>: 자메이카중앙은행(BoJ)에서 발행하는 공식 환율 데이터를 프로그래밍 코드에서 활용하는 방법을 설명한다. JMD 통화를 다루는 결제, 회계, 규정 준수 코드에서는 실시간 시세가 아닌 공식 기준율을 사용해야 하며, 123개 통화에 대한 매매 환율 데이터는 보통 UTC 17:20경에 업데이트된다.</p>
+
+<p><strong>English Summary</strong>: This tutorial explains how to access the Bank of Jamaica’s official exchange rates via code for payment and accounting systems. The API provides daily buy/sell rates for 123 currencies against JMD, typically updated at 17:20 UTC, with historical data back to 2000.</p>
+
+<p><strong>핵심 키워드</strong>: Bank of Jamaica, JMD, Exchange Rates API</p>]]></content><author><name></name></author><category term="backend" /><category term="AI model management" /><category term="API" /><category term="API debugging" /><category term="API design" /><category term="Authentication" /><category term="JSON" /><category term="Jamaica" /><category term="LAK-currency" /><category term="Mongolia" /><category term="NoSQL" /><category term="OAuth 2.0" /><category term="RFC 10017" /><category term="SQL" /><category term="Token Management" /><category term="Uganda" /><category term="Web Security" /><category term="api-integration" /><category term="api-limitation" /><category term="architecture" /><category term="backend architecture" /><summary type="html"><![CDATA[수집 시각: 2026-11-30 02:47 UTC 총 17건]]></summary></entry><entry><title type="html">2026-11-30 뷰티 데일리 브리핑</title><link href="https://jeonggeunjo.github.io/AI-NEWS/beauty/2026/11/30/beauty-daily.html" rel="alternate" type="text/html" title="2026-11-30 뷰티 데일리 브리핑" /><published>2026-11-30T00:07:00+09:00</published><updated>2026-11-30T00:07:00+09:00</updated><id>https://jeonggeunjo.github.io/AI-NEWS/beauty/2026/11/30/beauty-daily</id><content type="html" xml:base="https://jeonggeunjo.github.io/AI-NEWS/beauty/2026/11/30/beauty-daily.html"><![CDATA[<blockquote>
+  <table>
+    <tbody>
+      <tr>
+        <td>수집 시각: 2026-11-30 02:50 UTC</td>
+        <td>총 33건</td>
+      </tr>
+    </tbody>
+  </table>
+</blockquote>
+
+<h2 id="k-뷰티-스킨케어">K-뷰티 스킨케어</h2>
+
+<h3 id="1-유럽으로-확산하는-중국-뷰티-k뷰티의-초기-성장-단계와-유사">1. <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE81V1FrUVgySENDZEZNQy1JYUxrRzA0bF9Tc2RndFFQUV9IVnBfZFhLWDlMcmdtODRBZlFaMkJRN0wxUGtPZi1FNERRS3NjMHZjVEgwZk1oaUxPQVVGWTl2QWNtZExOYU1mZUVVa1lfOWt4OG8?oc=5">유럽으로 확산하는 중국 뷰티, K뷰티의 초기 성장 단계와 유사</a></h3>
+<p><strong>출처</strong>: Google 뉴스 (K뷰티) · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 중국 뷰티(C뷰티)가 유럽 시장으로 진출하며 주목받고 있으며, 이는 10년 전 한국 뷰티(K뷰티)가 글로벌 시장에 진출하던 초기 단계와 유사한 패턴을 보이고 있다. 전문가들은 C뷰티의 빠른 성장과 혁신적인 제품 개발이 과거 K뷰티의 성공 경로와 맞닿아 있다고 분석하고 있다.</p>
+
+<p><strong>English Summary</strong>: Chinese beauty brands (C-beauty) are expanding into European markets and showing patterns similar to K-beauty’s growth phase a decade ago. Industry analysts note that C-beauty’s rapid expansion and innovative product development mirror the trajectory that made K-beauty globally successful.</p>
+
+<p><strong>핵심 키워드</strong>: K뷰티, C뷰티, 유럽 시장, 뷰티 산업, 마켓인</p>
+
+<h3 id="2-k뷰티-수출-10년-700억원-이상-매출-기업-8곳에서-31곳으로-증가">2. <a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxNTjNMNE85VnNCSTV2UlJJYnR1SGRrYy1LdlZUTVBaajBGM1dOSk5IQzQ4Qnl5ZDh6WXc0YklsemQxWGFIanA1THZNTXpzUnVNOVpTaERmbmw0bldfc0ZYRm1HWkJ5X3Rvel9YWXc3UTVBMUR2VmFPREdtaTlYWnVFT1NHWkVUcEtaNnZuTUpR?oc=5">K뷰티 수출 10년, 700억원 이상 매출 기업 8곳에서 31곳으로 증가</a></h3>
+<p><strong>출처</strong>: Google 뉴스 (K뷰티) · <strong>중요도</strong>: 높음</p>
+
+<p><strong>한국어 요약</strong>: 한국 뷰티 산업의 수출이 10년간 급속도로 성장하여, 700억원 이상의 매출을 기록하는 기업이 8곳에서 31곳으로 증가했다. 이는 K뷰티의 글로벌 인지도 상승과 함께 한국 뷰티 브랜드들의 국제 경쟁력이 크게 강화되었음을 의미한다. K뷰티는 혁신적인 제품과 품질로 세계 시장에서 주요 성장 동력이 되고 있다.</p>
+
+<p><strong>English Summary</strong>: South Korea’s beauty industry exports have experienced significant growth over the past decade, with the number of companies exceeding 70 billion won in sales growing from 8 to 31. This expansion reflects the global rise of K-beauty brands and their increased international competitiveness. Korean beauty companies are becoming major growth drivers in the worldwide cosmetics market.</p>
+
+<p><strong>핵심 키워드</strong>: K뷰티, 한국 뷰티 기업, 글로벌 뷰티 시장</p>
+
+<h3 id="3-미국의-k뷰티-투자-열기-etf-출시까지">3. <a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GSGIxMmdReDBQNHc5RnVYc2Y3VHp1RnBzT09EYjdjSDVQU2ZGdmpGS1k2RTlPdXc0a2dudmNYMTluZ0w5OUVmY0Y4UHV1R0hfRW9ZekFR?oc=5">미국의 K뷰티 투자 열기, ETF 출시까지</a></h3>
+<p><strong>출처</strong>: Google 뉴스 (K뷰티) · <strong>중요도</strong>: 높음</p>
+
+<p><strong>한국어 요약</strong>: 미국 투자자들이 한국 뷰티 산업에 대한 관심을 높이면서 K뷰티 관련 ETF까지 출시되었다. 이는 K뷰티 제품과 브랜드의 글로벌 인기도 상승을 반영하고 있으며, 미국 금융시장에서 한국 뷰티 산업을 직접 투자 대상으로 보고 있음을 보여준다. K뷰티의 국제적 위상 강화와 산업 성장 가능성을 인식한 글로벌 투자 트렌드로 평가된다.</p>
+
+<p><strong>English Summary</strong>: American investors are increasingly betting on the K-beauty industry, with new ETFs dedicated to Korean beauty companies now available. This reflects the rising global popularity of K-beauty products and brands, as well as growing financial market recognition of Korea’s beauty sector as an investment opportunity.</p>
+
+<p><strong>핵심 키워드</strong>: K뷰티, ETF, 미국 투자자, 한국 뷰티 산업</p>
+
+<h3 id="4-k-뷰티-신흥-강자-10곳-바나나파-등-천연-소재-활용">4. <a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MNVo1TmhZOEhiRmE0YlJKVjhoa0JGcVVkOURtNXh6SHhrNWlicVZHLWpaaVVpSUhGSjN2Q2U5ZnRiWGwyM0czOWttdm40ZWFuYnluSTdXRjE3MUd1?oc=5">K-뷰티 신흥 강자 10곳, 바나나·파 등 천연 소재 활용</a></h3>
+<p><strong>출처</strong>: Google 뉴스 (K뷰티) · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: K-뷰티 산업에서 주목받는 신규 브랜드 10곳이 바나나, 파 등 천연 재료를 활용한 혁신적인 화장품을 출시하고 있다. 이들 ‘슈퍼루키’ 기업들은 전통 소재와 현대 기술을 결합해 차별화된 제품으로 시장에서 빠르게 성장하고 있다. K-뷰티의 글로벌 경쟁력 강화와 천연 성분 중심의 뷰티 트렌드를 보여주는 사례들이다.</p>
+
+<p><strong>English Summary</strong>: Ten emerging K-beauty brands are gaining attention by developing innovative cosmetics using natural ingredients such as banana and leek. These ‘super rookie’ companies combine traditional natural materials with modern technology to differentiate their products in the market. The trend reflects K-beauty’s growing global competitiveness and the increasing consumer preference for naturally-sourced beauty ingredients.</p>
+
+<p><strong>핵심 키워드</strong>: K-뷰티, 슈퍼루키 브랜드, 천연 성분 화장품, 바나나, 파</p>
+
+<h3 id="5-연말-쇼핑-특수로-k뷰티-화장품주-급등">5. <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ETHBvM2NvMUx0N2ZuTzloU2cxN0lONVp3NmlXR3ljQlhZaDM1SFZTTEhzbmxadW4wbTVPSWFCWmprZFpRdzFOa2d5eHNTaHdSeTBuVHpSX2d6UQ?oc=5">연말 쇼핑 특수로 K뷰티 화장품주 급등</a></h3>
+<p><strong>출처</strong>: Google 뉴스 (K뷰티) · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 연말 시즌 쇼핑 수요 증가로 K뷰티 시장이 활황을 맞이하고 있다. 국내 화장품 관련 상장사들의 주가가 코스피 평균 대비 11배 가량 상승하며 급등했다. K뷰티 산업이 연말 소비 특수를 타고 강한 성장세를 보이고 있음을 시사한다.</p>
+
+<p><strong>English Summary</strong>: K-beauty cosmetics stocks surge significantly during the year-end shopping season, with cosmetics-related companies experiencing stock price increases approximately 11 times higher than the KOSPI average. The Korean beauty industry is experiencing strong growth driven by increased end-of-year consumer spending and demand.</p>
+
+<p><strong>핵심 키워드</strong>: K뷰티, 화장품주, 코스피, 연말 쇼핑</p>
+
+<h3 id="6-블랙프라이데이-특수로-k뷰티-업계-활기시가총액-순위-변동">6. <a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE1yczR2WmpXSHhBa3VrM3pSdkNEaEdDczZQN296M2txNWpxVTBKcFRQQUhyTTFmRTlDVl91UFBzOHhOMHBSY3RVWDZRS2NlZ0NPNGfSAVNBVV95cUxPWndSdGkxX3A2UUs2TW8wWm9vY3FzZTBoMjJDbFZfMjE5N3AzbzJWeUhCMVFUUXA5TjdtaWlxcG4zUDhBRkw1WnNnMVVwSGZYXzVJUQ?oc=5">블랙프라이데이 특수로 K뷰티 업계 ‘활기’…시가총액 순위 변동</a></h3>
+<p><strong>출처</strong>: Google 뉴스 (K뷰티) · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 블랙프라이데이 시즌을 맞아 K뷰티 기업들의 주가가 상승하며 긍정적 흐름을 보이고 있다. 한국 뷰티 업계의 시가총액 순위에 변동이 나타나면서 주요 기업들의 성장세가 주목되고 있다. 국내 화장품 업체들이 글로벌 시장에서의 판매 호조 및 소비자 관심 증대로 혜택을 받고 있는 상황이다.</p>
+
+<p><strong>English Summary</strong>: South Korean beauty companies are experiencing positive momentum during the Black Friday season, with stock prices rising and market valuations shifting. The K-beauty industry is benefiting from increased global consumer demand and favorable sales trends, reshaping the competitive landscape among major beauty firms.</p>
+
+<p><strong>핵심 키워드</strong>: K-beauty companies, Korean cosmetics industry, stock market</p>
+
+<h3 id="7-k뷰티-수출액의-30를-차지하는-신생기업들">7. <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVQm9JUjhUdmZJVUtLS29VQUkwUXh2TXFjdkNIekJOUF94Mk5UNnVGNlBjalpGNE9Zc1BBdndPQi1yOGl6QXluRmhtT1ExUGNteXl3aTd6ZnE2d9IBX0FVX3lxTFBSaUlEeXVnT0x5Y0F0S1JVdmg0ZExPUjQ2NW95SExRT09VZ0Fnai1BQ2ZwSFRjVEtOMEJhNm5xYXNQT3FkWi1HNlQxeVRqc2kwSmhDRVRjbEhJTkhtcTNr?oc=5">K뷰티 수출액의 30%를 차지하는 신생기업들</a></h3>
+<p><strong>출처</strong>: Google 뉴스 (K뷰티) · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 한국 뷰티 산업의 수출액 중 약 30%가 신생기업에서 나오고 있으며, 최근 창립한 브랜드들도 글로벌 시장으로 진출하고 있다. K뷰티의 국제 경쟁력이 강해지면서 신규 뷰티 기업들이 빠르게 성장하고 있는 추세를 보여준다. 이는 한국 뷰티 산업의 혁신적 생태계와 글로벌 수요 증가를 반영하는 결과다.</p>
+
+<p><strong>English Summary</strong>: South Korea’s beauty export revenue shows that approximately 30% comes from newly established companies, with emerging beauty brands rapidly entering global markets. This reflects the strong international competitiveness of K-beauty and the growing global demand for Korean skincare and cosmetics products.</p>
+
+<p><strong>핵심 키워드</strong>: K뷰티, 신생기업, 수출액, 한국 뷰티 산업</p>
+
+<h3 id="8-한화협-2027년-k-뷰티-경쟁력-강화-전략-제시">8. <a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE1uTWl4dkxYbWhBYzZOOXZSM1NBeXM2dzRwNUh2dV94M3AweUZOd2xuRFVUa0dCYUJuOTBXUXdlOU5iMm91Rmk4YzBFX3dtYzZSZEJCYXYtZnV4VzNsQzFGSGhOaw?oc=5">한화협, 2027년 K-뷰티 경쟁력 강화 전략 제시</a></h3>
+<p><strong>출처</strong>: Google 뉴스 (K뷰티) · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 대한화장품협회가 제2차 ‘점프업 K-코스메틱 CEO 간담회’를 개최하여 2027년 K-뷰티 산업의 승리 전략을 제시했다. 이 행사는 K-뷰티 기업 경영진들이 한국 화장품의 글로벌 경쟁력 강화 방안을 논의하는 자리였다. K-뷰티 산업의 미래 발전 방향과 전략적 과제들이 집중 조명되었다.</p>
+
+<p><strong>English Summary</strong>: The Korean Cosmetics Association held the 2nd ‘Jump-Up K-Cosmetics CEO Roundtable’ to present strategic directions for K-Beauty’s competitive advantage by 2027. The event brought together cosmetics industry executives to discuss enhancing global competitiveness of Korean beauty products. Key industry challenges and future growth strategies for K-Beauty were highlighted.</p>
+
+<p><strong>핵심 키워드</strong>: 대한화장품협회 (Korean Cosmetics Association), K-코스메틱 (K-Cosmetics), K-뷰티 (K-Beauty)</p>
+
+<h3 id="9-k-뷰티-글로벌-붐-투자자-몰려도-지속-가능할까">9. <a href="https://news.google.com/rss/articles/CBMiekFVX3lxTFAyUGRYdWV5UXJEMkpVMFNwY0FqUlZXYkxnVUlQNzJLSDRLZVBTaEJVRnpnWHJVdzljLVM1b2lJQkllcV9NNGlweUcyVGtIRTFnQkdfNXNGejRBaHhZdnkyM29sQnVIdDRrZHJRZGpVUklXMVpjNlZ1Y05n0gF_QVVfeXFMTTZZTHdtM2p5cXBqZWZCVklwNFcxNVZMNXA3LU1IN3BIOGFvU1lLYkhRNEFrUVg1dVdpemthRHNSQUdqN2JVQWhlcXRlM1RjTTdneTRhemRBU0hfOFBxRC11MlN2WWJhSHI0X0xWbDZMNy1MNTY4eG55WHEzbXBXZw?oc=5">K-뷰티 글로벌 붐, 투자자 몰려도 지속 가능할까?</a></h3>
+<p><strong>출처</strong>: Google News (K-beauty Skincare) · <strong>중요도</strong>: 높음</p>
+
+<p><strong>한국어 요약</strong>: 한국 뷰티 제품의 글로벌 인기로 국내외 투자자들의 관심이 집중되고 있다. 그러나 업계 전문가들은 현재의 급속한 성장세가 장기적으로 지속될 수 있을지에 대한 의문을 제기하고 있다. K-뷰티 시장의 경쟁 심화와 소비자 트렌드 변화 속에서 성장 동력 확보가 핵심 과제다.</p>
+
+<p><strong>English Summary</strong>: K-beauty’s explosive global popularity is attracting significant investor attention, but industry experts question whether the current growth trajectory can be sustained long-term. The article examines investment trends in the Korean beauty sector amid rising competition and shifting consumer preferences.</p>
+
+<p><strong>핵심 키워드</strong>: K-beauty brands, global investors, cosmetics market, Korean skincare</p>
+
+<h3 id="10-올해-가장-사랑받은-k뷰티-제품은">10. <a href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE03enc2QTMzYVlUZTJiS01YQ2FvTGJVaERLNHBtMHJSVXg5MEpfaXIwdFhPRUQxNGUwMkxSajg1N2RBMXp0SlZYQ3U3eC04Uzk1NU9yelhlYw?oc=5">올해 가장 사랑받은 K뷰티 제품은?</a></h3>
+<p><strong>출처</strong>: Google News (K-beauty Skincare) · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 한국 헤럴드가 올해 소비자들에게 가장 인기 있었던 K뷰티 제품들을 조사한 기사입니다. K뷰티 시장에서 주목받은 스킨케어 상품들과 트렌드를 분석하고 있으며, 한국 뷰티 브랜드의 글로벌 인기도를 보여줍니다.</p>
+
+<p><strong>English Summary</strong>: The Korea Herald reports on the most-loved K-beauty items of the year, highlighting top-performing skincare products that captured consumer attention. The article showcases trending Korean beauty brands and products that dominated the market in 2024.</p>
+
+<p><strong>핵심 키워드</strong>: The Korea Herald, K-beauty industry, Korean skincare brands</p>
+
+<h3 id="11-미국-수요-증가로-k-뷰티-etf-출시-한국-화장품-산업-성장">11. <a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxQTGVmMDZWdXlNTmVZUTdaWFZxYXZMZ2Vtak9pRS1rU3lmdGJKUUxJOTFlNnBHNU5FM2htYWNRN3VJM0ppSkNkbV9hWlZPb1BDOEFySDFVU2dkbnMtOW4tQ2ZzSzF6N3FPaHo1RUhGTGowQktOMGdoWlBVQlA4X0dzeF9B?oc=5">미국 수요 증가로 K-뷰티 ETF 출시, 한국 화장품 산업 성장</a></h3>
+<p><strong>출처</strong>: Google News (K-beauty Skincare) · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 기니스 애킨슨이 미국의 K-뷰티 수요 증가에 힘입어 한국 화장품 섹터에 특화된 ETF를 출시했다. 한국 화장품 기업들의 글로벌 확장과 미국 시장 내 한국 뷰티 제품의 인기도가 높아지면서 투자 상품으로까지 개발되었다. 이는 K-뷰티 산업의 국제적 영향력이 증대되고 있음을 보여주는 사례다.</p>
+
+<p><strong>English Summary</strong>: Guinness Atkinson has launched an ETF focused on the South Korean cosmetics sector, capitalizing on growing U.S. demand for K-beauty products. The launch reflects the rising global popularity and market strength of Korean skincare and beauty brands in international markets, particularly the United States.</p>
+
+<p><strong>핵심 키워드</strong>: Guinness Atkinson, K-beauty, South Korean cosmetics sector, U.S. market</p>
+
+<h2 id="산업-동향">산업 동향</h2>
+
+<h3 id="1-코스모코스-하버드성균관대와-차세대-피부장벽-신소재-개발">1. <a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE9jTHd5TU9KUWhhWDhieTUyREFmcUtBaVkzb1FybzB0X19MR1NPRnM3QkxYV3ZMd19VbTAtLXlrOGtQa0R2Ql8xSmtPMFZJZlNFdUxHZXVidUFlS2VlbmFnNUE1Zw?oc=5">코스모코스, 하버드·성균관대와 차세대 피부장벽 신소재 개발</a></h3>
+<p><strong>출처</strong>: 코스인코리아 · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 코스모코스가 하버드대학교와 성균관대학교와 협력하여 차세대 피부장벽 신소재 개발을 추진한다. 이는 K-뷰티 기업의 국제 학술 협력을 통한 고급 스킨케어 소재 혁신 사례다. 피부장벽 강화 관련 신기술 개발로 프리미엄 화장품 시장 경쟁력 강화를 목표로 한다.</p>
+
+<p><strong>English Summary</strong>: Cosmocos is collaborating with Harvard University and Sungkyunkwan University to develop next-generation skin barrier materials. This partnership represents K-beauty innovation through international academic cooperation aimed at advancing premium skincare ingredient technology.</p>
+
+<p><strong>핵심 키워드</strong>: Cosmocos, Harvard University, Sungkyunkwan University, skin barrier materials</p>
+
+<h3 id="2-피부-데이터-분석의-진화-측정에서-예측으로의-전환">2. <a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE05UFRXRG4tanZNSThoaGl5aUU0SDRhVHlvYUJoeUtmN0NpZ2R3UTd2OXhkRnV4UHZfZlc0cmFvZHJfeDNGM1NHVnhRTkxFcHVGUFB5dEJXU1BxRHI5cE9n?oc=5">피부 데이터 분석의 진화: 측정에서 예측으로의 전환</a></h3>
+<p><strong>출처</strong>: 뷰티경제 · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 화장품 업계에서 피부 데이터 분석 기술이 진화하고 있으며, 단순한 측정을 넘어 미래 피부 상태를 예측하는 단계로 발전하고 있다. 이러한 데이터 기반 접근은 개인맞춤형 뷰티 솔루션 개발과 소비자 만족도 향상에 기여하고 있다. AI와 머신러닝 기술을 활용한 피부 분석이 뷰티 산업의 주요 혁신 트렌드가 되고 있다.</p>
+
+<p><strong>English Summary</strong>: The beauty industry is evolving its approach to skin data analysis, transitioning from simple measurement to predictive analytics of future skin conditions. This data-driven approach enables personalized skincare solutions and improved consumer satisfaction. AI and machine learning technologies are becoming key innovation drivers in the beauty industry.</p>
+
+<p><strong>핵심 키워드</strong>: BeautyNuri, skincare data analysis, predictive analytics, personalization</p>
+
+<h3 id="3-에스트라-피부-장벽-장기-유지로-노화-대응-전략-제시">3. <a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Hdno1WmZWb2h3RXZzd3Rlcjh5MS1YbERENW1hS1hYbmhoMmRVSXY2R0JxVDdqbHY1d3F4Z3BSVGgwNGRjVUYwNE5jT1IyYzVOcGJSN3h4dnlTaG5hYU5z?oc=5">에스트라, 피부 장벽 장기 유지로 노화 대응 전략 제시</a></h3>
+<p><strong>출처</strong>: 뷰티경제 · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 에스트라는 피부 노화에 대응하기 위한 전략으로 피부 장벽의 장기 유지를 제시했다. 이는 피부의 외부 자극으로부터 보호 기능을 강화하고 장기간 유지하는 것이 피부 노화 예방의 핵심이라는 것을 의미한다. 에스트라의 이러한 접근 방식은 한국 뷰티 산업에서의 혁신적인 스킨케어 전략으로 주목받고 있다.</p>
+
+<p><strong>English Summary</strong>: Estra presents a skincare anti-aging strategy focused on long-term maintenance of the skin barrier. The company emphasizes that sustaining and strengthening the skin’s protective barrier function is key to preventing skin aging and damage from external irritants.</p>
+
+<p><strong>핵심 키워드</strong>: Estra, Beauty Economy (뷰티경제), Beautynury.com</p>
+
+<h2 id="트렌드">트렌드</h2>
+
+<h3 id="1-타베누-임상시험-데이터로-글로벌-시장-진출">1. <a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VeHpITG1hTnVORE83U0hla3FVVldwbzFINXFOWU8xS2xuZGVRS1BWM1FSX3FzcHRzcnJTYjBEenl2SE8yRDlVVzdxRGJlQlNmdnl6QTBzZGJGZUJIMHI2bDFiOA?oc=5">타베누, 임상시험 데이터로 글로벌 시장 진출</a></h3>
+<p><strong>출처</strong>: Google 뉴스 (스킨케어) · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 스킨케어 브랜드 타베누(TAVENU)가 인체적용시험 데이터를 기반으로 글로벌 시장 공략을 추진하고 있다. 임상 데이터를 통해 제품의 효능과 안전성을 입증하여 국제 시장 진출의 신뢰도를 높이고 있다. 한국 뷰티 브랜드의 글로벌 확장 전략을 보여주는 사례다.</p>
+
+<p><strong>English Summary</strong>: TAVENU, a Korean skincare brand, is expanding into the global market using clinical trial data to validate product efficacy and safety. The company is leveraging human application test results to establish credibility and differentiation in international markets.</p>
+
+<p><strong>핵심 키워드</strong>: TAVENU, cosmining, skincare industry</p>
+
+<h3 id="2-피부와-기후-뜨거운-땅의-열쇠">2. <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTFAxVjVnaERrRlZsMlViUllCMk5hdDQtME0wencwZDBBcW1Ta0l3QzM4S3ZuZlQ2LXl4ZDNCQ1hJLWJyMVNwMFp5OUtwcEhERFdwMXpXc2pSbVk4LTdjb3pMemtFQWJGbFA4Qnc?oc=5">피부와 기후: 뜨거운 땅의 열쇠</a></h3>
+<p><strong>출처</strong>: Google 뉴스 (스킨케어) · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 본 기사는 K뷰티 과학 관점에서 기후 변화가 피부에 미치는 영향을 다룬다. 고온 환경에서의 피부 관리 방법과 과학적 스킨케어 접근법을 제시하며, 계절 및 환경 변화에 따른 맞춤형 피부 케어의 중요성을 강조한다.</p>
+
+<p><strong>English Summary</strong>: This article examines the relationship between climate conditions and skin health from a K-beauty science perspective. It discusses skincare solutions for hot climates and emphasizes the importance of adaptive skincare routines based on environmental and seasonal changes.</p>
+
+<p><strong>핵심 키워드</strong>: THE K BEAUTY SCIENCE, Korean skincare, climate adaptation</p>
+
+<h3 id="3-애경-포인트-30년-클렌징-역사-지우는-것의-중요성">3. <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE91LWtUOHdwQWpQUnh0UzBaeUl1SnpxSXluM1dCRklTNV9QSjE5X3hBMk1UNm1uMmpqbEstTnRydERIOXhQU29ReV85cW5DY3VQajlkRHBCZlJCXzZzNmc1VdIBeEFVX3lxTE5peWNWQ0M3b05uT2JpdUZDSVNkaTc4ZGtnUHpuZXluM09iQ3lxdzhFMUd6aWFHMWZsbGgyc2FhMHRsM1o4ODBLdXJoSVlCX1BaRzdVNEtYWlMya09vUlh2bUJHYlAwaTRHZFZTLUZaY3hPR2szVTE2TA?oc=5">애경 ‘포인트’: 30년 클렌징 역사, 지우는 것의 중요성</a></h3>
+<p><strong>출처</strong>: Google 뉴스 (스킨케어) · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 애경의 클렌징 브랜드 ‘포인트’는 30년간 ‘화장을 지우는 것의 중요성’을 강조하며 장수브랜드로 자리잡았다. 스킨케어 루틴에서 클렌징의 역할을 중심으로 한 마케팅 전략으로 한국 미용시장에서 오랫동안 사랑받아온 제품이다.</p>
+
+<p><strong>English Summary</strong>: Amorepacific’s ‘Pointe’ cleansing brand has established itself as a long-standing beauty product over 30 years by emphasizing the importance of makeup removal in skincare routines. The brand has maintained market presence through a strategy focused on the critical role of cleansing in skincare.</p>
+
+<p><strong>핵심 키워드</strong>: 애경 (Amorepacific), 포인트 (Pointe), 클렌징</p>
+
+<h3 id="4-k뷰티-브랜드-스킨케어-넘어-색조-제품으로-확장첫-특화-매장-오픈">4. <a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VWlh2clVfMnRscDZmWGMxd3hoVjR5UkxCelloZ3NTZktzN3gwVGVJTkZpZW5sejhta0I5enVuNFk4OWNoOFIzVXdwOXZPZ08xd1JRV2ZR?oc=5">K뷰티 브랜드, 스킨케어 넘어 색조 제품으로 확장…첫 특화 매장 오픈</a></h3>
+<p><strong>출처</strong>: Google 뉴스 (스킨케어) · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 한 K뷰티 회사가 스킨케어 제품에서 나아가 색조 화장품 분야로 사업을 확대하고 있다. 색조 제품에 특화된 첫 번째 매장을 오픈하며 K뷰티의 포트폴리오 확장을 시도하고 있다. 이는 한국 뷰티 브랜드의 글로벌 경쟁력 강화 움직임으로 평가된다.</p>
+
+<p><strong>English Summary</strong>: A Korean beauty company is expanding beyond skincare into color cosmetics, opening its first specialized store dedicated to makeup products. This marks the brand’s strategic diversification to strengthen its competitive position in the global beauty market.</p>
+
+<p><strong>핵심 키워드</strong>: K뷰티 브랜드, 색조 화장품, 특화 매장</p>
+
+<h3 id="5-스킨케어링-메이크업-트렌드-30개국-시장-공략">5. <a href="https://news.google.com/rss/articles/CBMiTEFVX3lxTE0xRlFHSy1jVXhVSGlObmJIR0l4NWtrNmZNUWJfamV6Wm1YcmxZNkhZYmtwUUNnOHBTT25ScnlvdE9VNGRDQnFZRTVsQ3A?oc=5">스킨케어링 메이크업 트렌드, 30개국 시장 공략</a></h3>
+<p><strong>출처</strong>: Google 뉴스 (스킨케어) · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 기초와 색조 화장품의 경계를 허문 ‘스킨케어링 메이크업’이 글로벌 뷰티 시장의 대세로 떠오르고 있다. 이 제품 카테고리는 스킨케어 효과를 겸한 메이크업으로, 소비자들의 멀티태스킹 니즈를 충족시키고 있다. 한국의 뷰티 기업들이 30개국 이상에서 이 트렌드를 적극 공략하고 있으며, K-뷰티의 혁신적 제품력을 입증하고 있다.</p>
+
+<p><strong>English Summary</strong>: The ‘skincare makeup’ trend, which blurs the line between foundation and color cosmetics, is becoming a global beauty market trend. This product category combines skincare benefits with makeup functionality, meeting consumer demand for multi-tasking products. Korean beauty companies are aggressively expanding this trend across 30+ countries, showcasing K-beauty’s innovative product capabilities.</p>
+
+<p><strong>핵심 키워드</strong>: Korean beauty companies, skincare makeup category, 30 countries</p>
+
+<h3 id="6-2026년-여성-뷰티-스킨케어-필수-아이템-추천-가이드">6. <a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE1WTDBiSGd0LVBKd3ZpN2xJcXRFeXlJMlJrcUxOQmlCT0pxNEc1Uk8zMnljV0xmZU9kRFA2Q25OWGZmSXl6WUgxeHB0dw?oc=5">2026년 여성 뷰티 스킨케어 필수 아이템 추천 가이드</a></h3>
+<p><strong>출처</strong>: Google 뉴스 (스킨케어) · <strong>중요도</strong>: 낮음</p>
+
+<p><strong>한국어 요약</strong>: 2026년을 위한 여성 뷰티 스킨케어 필수 아이템들을 추천하는 가이드 기사이다. 경제 섹션에서 다루어진 이 기사는 스킨케어 제품 선택 시 고려할 사항과 추천 아이템들을 소개한다. 뷰티 시장의 트렌드와 필수 스킨케어 제품에 대한 정보를 제공한다.</p>
+
+<p><strong>English Summary</strong>: This article provides a recommended guide for essential women’s beauty skincare items for 2026. It covers skincare product selection considerations and trending beauty items in the market.</p>
+
+<p><strong>핵심 키워드</strong>: 재경일보, 여성 뷰티, 스킨케어, 2026</p>
+
+<h3 id="7-k-뷰티-브랜드-신제품-소개">7. <a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZWjZUd1JKTEo5VWlSbEVfekc3alYxb25kRHppdHZwblJ6eEhJRGY5QlduWjdtdjJ1RUFKOTk3RlBFY0dhS1ZTVVFmcXBxWTA3eW40anh5X3lqWkpLLWIxaU1UQQ?oc=5">K-뷰티 브랜드 신제품 소개</a></h3>
+<p><strong>출처</strong>: Google 뉴스 (스킨케어) · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 에너지경제신문에서 소개하는 국내 뷰티 브랜드들의 주요 제품 뉴스입니다. APR, 토리든, 아누아, 스킨푸드의 당근패드, 몽클로스, 에스트라, 애경산업의 AGE20’S, 신세계인터내셔날의 라부르켓 등 다양한 K-뷰티 브랜드의 제품 소식을 담고 있습니다. 국내 뷰티 시장의 최신 제품 동향을 보여주는 업계 뉴스입니다.</p>
+
+<p><strong>English Summary</strong>: Energy Economy Daily reports on new product launches and news from major Korean beauty brands including APR, Torriden, Anua, Skin Food’s carrot pad, Mongloss, Estra, Amorepacific’s AGE20’S, and Shinsegae International’s Labourket. The article covers the latest K-beauty industry trends and product developments.</p>
+
+<p><strong>핵심 키워드</strong>: APR, Torriden, Anua, Skin Food, Mongloss, Estra, AGE20’S, Labourket</p>
+
+<h3 id="8-화장품-성분-함량-표시-기준-완제품-중심으로-변경">8. <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTFBkM1RDOFdEX1pTcVJMVjFxUVZrQXEteFpqamhHQ3VQY3J5S0hLYTNZVHBNZ05WQlRHeUU4UjlrRzVqbDdWZDVISnk5UnE3SUs4QTNRYno5ZWV3Vnk0Z1VCUklZdGw0Y2lBai1MRzZB?oc=5">화장품 성분 함량 표시 기준 완제품 중심으로 변경</a></h3>
+<p><strong>출처</strong>: Google 뉴스 (화장품 성분) · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 화장품 업계에서 성분 함량 표시의 기준이 완제품 중심으로 개선될 예정이다. 이는 소비자들이 화장품의 실제 성분 구성을 더 정확하게 파악할 수 있도록 하기 위한 규제 개선안이다. 주간코스메틱에서 보도한 이 소식은 화장품 산업의 투명성 강화를 의미한다.</p>
+
+<p><strong>English Summary</strong>: Cosmetic ingredient labeling standards are being revised to focus on finished products rather than raw materials. This regulatory improvement aims to provide consumers with more accurate information about actual product composition. The change enhances transparency in the cosmetics industry.</p>
+
+<p><strong>핵심 키워드</strong>: 화장품업계, 주간코스메틱, 식약청</p>
+
+<h3 id="9-화장품-허위과장광고-주의-이중턱-개선중안부-축소-등">9. <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE11bWh5R2M5SFFvZHJYRXJkeHFBMWh2VmRtSlFOQkNTa3BEZXhnS19LYkF3VTE3cE5hR0tLYTNaMnJEemF2SHl3dHU2cmVhYkRoREVYN0ZVSF9mQjhGZlJpY2dBamZuUWN6cUFN?oc=5">화장품 허위·과장광고 주의, 이중턱 개선·중안부 축소 등</a></h3>
+<p><strong>출처</strong>: Google 뉴스 (화장품 성분) · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 화장품 광고에서 흔히 사용되는 ‘이중턱 개선’, ‘중안부 축소’ 등의 표현이 허위·과장광고에 해당할 수 있다는 주의가 나왔습니다. 소비자들이 의학적 효과를 기대하고 화장품을 구매하지 않도록 주의가 필요하며, 화장품은 외부 미용 개선에 한정된다는 점을 강조하고 있습니다.</p>
+
+<p><strong>English Summary</strong>: The article warns consumers about false and exaggerated advertising claims in cosmetic products, particularly regarding claims like ‘double chin improvement’ and ‘mid-face reduction.’ It emphasizes that such medical or surgical-effect claims are misleading, as cosmetics are only meant for external appearance enhancement and lack such clinical efficacy.</p>
+
+<p><strong>핵심 키워드</strong>: 헬스경향, 화장품 광고, 소비자 보호</p>
+
+<h3 id="10-샤르드-레티놀-4억개-함유-필-크림-마스크-출시">10. <a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE9NOTVmcTgtdzV5WHlBVjRwdXROUUR6c1BySWhrYlROMVRGeGJfSEx6bEU3UkhsTmplNXo0dWp5TXRaanlIdzVpM19OWFY2M2Q1?oc=5">샤르드, 레티놀 4억개 함유 필 크림 마스크 출시</a></h3>
+<p><strong>출처</strong>: Google 뉴스 (스킨케어) · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 샤르드가 4억 개의 레티놀 성분을 담은 ‘레티놀 필 크림 마스크’ 신제품을 론칭했다. 이 제품은 레티놀 성분을 고농축으로 함유하여 안티에이징 효과를 강화한 K-뷰티 마스크 제품이다. 샤르드의 최신 스킨케어 제품 출시로 프리미엄 마스크 시장 확대를 추진하고 있다.</p>
+
+<p><strong>English Summary</strong>: Shard has launched a new ‘Retinol Peel Cream Mask’ containing 400 million retinol particles. This premium K-beauty skincare product is designed to deliver enhanced anti-aging benefits through high-concentration retinol formulation. The product launch represents Shard’s expansion into the premium mask market segment.</p>
+
+<p><strong>핵심 키워드</strong>: Shard, 레티놀 필 크림 마스크, retinol, Korean skincare</p>
+
+<h3 id="11-식약처-파라벤-함유-영유아-화장품-사용-제한-권고">11. <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTFBFNGJXVVpMTy1KLU1lS0F0LTlkLVVNWkVWUmk3QXBQUnBKTFM5aE53a3hxd3ZLOVJOdi1hQkhkRVZ1OEdrLVRvbFRUb2FmOGxVMVV0TEFVb2ZxTDd2d2s0OG5tMXRkZw?oc=5">식약처, 파라벤 함유 영유아 화장품 사용 제한 권고</a></h3>
+<p><strong>출처</strong>: Google 뉴스 (화장품 성분) · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 식품의약품안전처가 파라벤 성분이 함유된 영유아용 화장품의 기저귀 부위 사용을 금지하도록 권고했다. 이는 영유아의 민감한 피부 보호를 위한 규제 조치이며, 화장품 제조사들의 제품 개선이 필요할 것으로 예상된다.</p>
+
+<p><strong>English Summary</strong>: South Korea’s Ministry of Food and Drug Safety (MFDS) has advised against using paraben-containing infant and toddler cosmetics in diaper areas. This regulatory measure aims to protect the sensitive skin of young children from potentially harmful chemical ingredients.</p>
+
+<p><strong>핵심 키워드</strong>: 식품의약품안전처 (MFDS), 파라벤 (Paraben), 영유아 화장품</p>
+
+<h3 id="12-어린이-화장품-사용-전-금지제한-성분-확인-필수">12. <a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTFBacVBHQzZqazkzS05ZR1JxUmhhcjJLQzZra3JrWnpFQ2ItdjRyVDZmc0IxM0hLN0R3ZkVjdGRfRGpLZV85VXphcmtac0pXdHpQelNOX24taGc5bGpYOXFTTXZSRQ?oc=5">어린이 화장품 사용 전 금지·제한 성분 확인 필수</a></h3>
+<p><strong>출처</strong>: Google 뉴스 (화장품 성분) · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 어린이용 화장품 선택 시 먼저 확인해야 할 금지 및 제한 성분에 대한 가이드를 제시하는 기사다. 안전한 어린이 화장품 사용을 위해 성분 표시를 꼼꼼히 살펴봐야 함을 강조하고 있다.</p>
+
+<p><strong>English Summary</strong>: The article provides guidance on identifying prohibited and restricted ingredients in children’s cosmetics before use. It emphasizes the importance of carefully checking product ingredient labels to ensure safe cosmetic use for children.</p>
+
+<p><strong>핵심 키워드</strong>: 코스모닝, 어린이 화장품, 화장품 성분</p>
+
+<h3 id="13-코스맥스-압타머와-리포좀-결합한-압타좀-개발-추진">13. <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE43UnpDYWFSalZ2aHpUeEJFQnMza250dkp3WUY4YUY3UmFMOG5NemVhTXY3YWxPNXpqejdGa21YS1V3dTJoenJWbm9oMjRTa3hSZlh6TkJuby1SSjhyRmVoTmZEY0htWHNV?oc=5">코스맥스, 압타머와 리포좀 결합한 ‘압타좀’ 개발 추진</a></h3>
+<p><strong>출처</strong>: Google 뉴스 (화장품 성분) · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 화장품 원료 기업 코스맥스가 압타머(aptamer) 기술과 리포좀(liposome) 기술을 결합한 새로운 미용 성분 ‘압타좀’ 개발을 착수했다. 이는 단백질 표적 기술과 고급 전달 시스템을 융합한 혁신적인 화장품 소재로, 코스맥스의 기술력 강화와 프리미엄 제품 경쟁력 확대를 목표로 한다.</p>
+
+<p><strong>English Summary</strong>: Cosmax, a Korean beauty ingredient supplier, has initiated development of ‘Aptasome,’ a novel cosmetic ingredient combining aptamer technology with liposome delivery systems. This innovation represents a fusion of protein-targeting technology and advanced delivery mechanisms, aimed at strengthening Cosmax’s technological capabilities and premium product competitiveness.</p>
+
+<p><strong>핵심 키워드</strong>: 코스맥스, 압타좀, 압타머, 리포좀</p>
+
+<h3 id="14-샤르드-nad-1600도트-하이드로겔-마스크로-슬로우에이징-강화">14. <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yVFI2UWZQbHpXSjVfdFZGbkdwTjRjVHVXMy1wNTFjS0dSTDhHUS1nSkRYZ3NJbURtQVd0NEl2THFnV3Q1SGYwUk1aMFdZOHM0M09lUURPMlo1V05kSFNxRdIBeEFVX3lxTE5iMkpxckU2a0lObFd5Tk1ZTEVUYjNQS3dkY191Ym1ZdVd6MXRzcWtQU1Bpc0xySm02UkNHbmhMQ2ZfY3p6R0lxaTBTRDZXd0ctVnp5TFh1WElVZFlNeVFfcnZfQnJXaFBBYUJqZjVMcEhscHFMbDBqNA?oc=5">샤르드, NAD 1600도트 하이드로겔 마스크로 슬로우에이징 강화</a></h3>
+<p><strong>출처</strong>: Google 뉴스 (피부 보습) · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 샤르드가 NAD 성분을 함유한 1600도트 하이드로겔 마스크를 출시하며 슬로우에이징 제품 라인을 확대했다. 이 제품은 피부 노화 방지와 보습에 초점을 맞춘 신제품으로, K-뷰티 브랜드의 혁신적인 스킨케어 솔루션을 제시한다. 하이드로겔 기술과 NAD 성분의 조합으로 프리미엄 에이징케어 시장을 겨냥하고 있다.</p>
+
+<p><strong>English Summary</strong>: Shard launches a NAD 1600-dot hydrogel mask to strengthen its slow-aging skincare line. The new product combines hydrogel technology with NAD ingredients, targeting premium anti-aging skincare market.</p>
+
+<p><strong>핵심 키워드</strong>: Shard (샤르드), NAD 1600도트 하이드로겔 마스크, 슬로우에이징</p>
+
+<h3 id="15-화장품-보습만으로는-부족-약국의-피부-건조증-치료-접근법-주목">15. <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTFBETnBBOU5Oc1JoRDlNWWtocnVsa1pQNlZYQ2Q0SWgyWUl4WGhVXzFoX0gtcHFXM0xHN3V4bDlsM25yRVdaQm05cmMzNGJmb2gxX3hOZnlwbFUwaG4wMWJaTjJBb00wYVdXU0FtMQ?oc=5">화장품 보습만으로는 부족, 약국의 피부 건조증 치료 접근법 주목</a></h3>
+<p><strong>출처</strong>: Google 뉴스 (피부 보습) · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 피부 건조증 치료에 있어 단순한 화장품 보습만으로는 한계가 있으며, 약국에서의 의약학적 접근이 중요하다는 내용. 피부 건조증은 보습 성분뿐만 아니라 근본적인 피부 장벽 개선과 약학적 중재가 필요함을 강조. 약사들의 역할 확대와 피부 건강 관리에서의 전문적 조언의 중요성을 다룬 기사.</p>
+
+<p><strong>English Summary</strong>: The article discusses the limitations of cosmetic moisturizers alone in treating skin dryness and emphasizes the importance of pharmaceutical approaches in pharmacies. It highlights that effective skin dryness management requires more than moisturizing products, including professional pharmaceutical intervention and skin barrier restoration. The piece underscores the expanding role of pharmacists in providing expert skincare guidance.</p>
+
+<p><strong>핵심 키워드</strong>: 약사공론, 약국, 피부 건조증, 화장품</p>
+
+<h3 id="16-겨울철-피부-건조증과-각질-제거법">16. <a href="https://news.google.com/rss/articles/CBMiQkFVX3lxTE9yZnFUd0xuSjBkbFR4WjhWX0hZM2o2bVR2ZGVOTTJ4eko2RHVkcDNGVmo1d1M2d09QRTNlakIzaTFZQQ?oc=5">겨울철 피부 건조증과 각질 제거법</a></h3>
+<p><strong>출처</strong>: Google 뉴스 (피부 보습) · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 겨울철에 나타나는 피부 건조증으로 인한 ‘뱀살’과 하얀 각질 현상에 대한 원인과 해결 방법을 다룬 기사입니다. 피부 보습의 중요성과 겨울철 스킨케어 루틴 개선 방법을 제시하며, 각질 제거 및 보습 제품 사용에 대한 조언을 포함합니다.</p>
+
+<p><strong>English Summary</strong>: This article addresses winter skin dryness issues, commonly known as ‘snake skin,’ and white flaking that appears during cold months. It provides insights into the causes of winter dryness and practical solutions for maintaining skin hydration and managing dead skin cells effectively.</p>
+
+<p><strong>핵심 키워드</strong>: 코메디닷컴, 피부보습, 겨울철 피부</p>
+
+<h3 id="17-콩과-석류-추출물로-만든-고보습-화장품">17. <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WaHVyOUU2SVhsdVdWS2RvWUsxN0lTcFNzaVd4ZFh3QWZqMC1Kc1k0b3dBQ2ZhU3puaW9ZNWZ2ZVB5NDNham1rYVdhQU9vVjRRd0dRbXc4b1VzZw?oc=5">콩과 석류 추출물로 만든 고보습 화장품</a></h3>
+<p><strong>출처</strong>: Google 뉴스 (피부 보습) · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 한국 기업이 콩과 석류 같은 천연 식물 추출물을 활용하여 고보습 화장품을 개발했다. 이 제품은 피부 보습 성능을 강화한 것으로, 천연 성분 기반의 K-뷰티 제품 개발 추세를 반영한다. 보습 화장품 시장에서의 새로운 혁신 사례로 주목받고 있다.</p>
+
+<p><strong>English Summary</strong>: A Korean company has developed a highly moisturizing cosmetic product using natural plant extracts from soybeans and pomegranates. This product exemplifies the K-beauty trend of leveraging natural ingredients for enhanced skincare efficacy and market differentiation.</p>
+
+<p><strong>핵심 키워드</strong>: 한국경제, 콩 추출물, 석류 추출물, 고보습 화장품</p>
+
+<h3 id="18-하얀-각질과-붉은-피부-올바른-세안-습관으로-개선하기">18. <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE1GLXlJUmZmbVJGZjQwMWgxa2taT21JMDEwLTlEekxSVzhVS2pwVWxHYjU3Y0t5blZwZWVBN3laX1NGdmFIb1kxZ0l6eC1xVS1EMVlrV25MOXpLSUFjRTZtUk9lSV90alFVaTJF0gFUQVVfeXFMUDhKdjd0c0JuU205ZTUwd0l1WGYzR1dJRTFBbnpwLVl3eHhTc2JUaGJISVFlN1JDd1Vsc0k3eFNzT0owRVhSTUZqbWxBYmxhRnkzUUhB?oc=5">하얀 각질과 붉은 피부, 올바른 세안 습관으로 개선하기</a></h3>
+<p><strong>출처</strong>: Google 뉴스 (피부 보습) · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 피부의 하얀 각질과 붉은 염증은 잘못된 세안 습관에서 비롯될 수 있다. 이 기사는 피부 건강을 위해 올바른 세안 방법과 습관 개선의 중요성을 강조한다. 보습과 피부 장벽 관리를 통해 피부 상태를 개선할 수 있다.</p>
+
+<p><strong>English Summary</strong>: The article addresses skin issues such as white flakes and redness, attributing them to improper cleansing habits. It emphasizes the importance of correct washing techniques and skincare routines to improve skin health and maintain skin barrier function.</p>
+
+<p><strong>핵심 키워드</strong>: 피부 보습, 세안 습관, 각질, 피부 염증</p>
+
+<h3 id="19-환절기-피부-관리-뷰티업계-내부-관리-트렌드-확산">19. <a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE81V0pTLVhhMnVtcmV0aVA2ZXgza3FZQjR6Zy1Nb0g5aFdVQS16MDctd0JwaldSZTNHc0YtNmY4MS1FcWc2ckstbHZFdGJVTW5vWTZxaWRLSTnSAVRBVV95cUxQVW1CWjN1eDVMRXhZMnRsb0h1UUhaZUFDellzQXFtRl9mM296YzEtQ2JpaXFHMTdPeUd6dHB5aFFsQXFZUnNIckVxN3dfakI4REF3cDE?oc=5">환절기 피부 관리, 뷰티업계 ‘내부 관리’ 트렌드 확산</a></h3>
+<p><strong>출처</strong>: Google 뉴스 (피부 보습) · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 환절기에 피부 수분감 손실 문제가 심화되면서 뷰티업계가 외부 도포뿐만 아니라 내부 관리에 집중하는 추세다. 보습 성분 강화 제품과 함께 피부 건강을 위한 종합적인 접근법이 주목받고 있으며, 소비자들의 스킨케어 의식 변화를 반영한 산업 동향으로 평가된다.</p>
+
+<p><strong>English Summary</strong>: As seasonal changes cause skin moisture loss, the beauty industry is shifting focus to internal skincare management alongside topical products. The trend reflects growing consumer awareness of holistic skincare approaches combining products with internal care regimens.</p>
+
+<p><strong>핵심 키워드</strong>: 뷰티업계, 환절기, 피부 수분감, 내부 관리</p>]]></content><author><name></name></author><category term="beauty" /><category term="2026 trends" /><category term="Black Friday" /><category term="C-beauty" /><category term="ETF" /><category term="K-beauty" /><category term="K-beauty-innovation" /><category term="Korean beauty brands" /><category term="Korean cosmetics" /><category term="K뷰티" /><category term="anti-aging" /><category term="beauty" /><category term="beauty industry" /><category term="beauty industry trend" /><category term="brand launches" /><category term="business strategy" /><category term="cleansing" /><category term="climate and skin health" /><category term="clinical data" /><category term="consumer preferences" /><category term="consumer protection" /><summary type="html"><![CDATA[수집 시각: 2026-11-30 02:50 UTC 총 33건]]></summary></entry><entry><title type="html">2026-11-30 DevOps/인프라 데일리 브리핑</title><link href="https://jeonggeunjo.github.io/AI-NEWS/devops/2026/11/30/devops-daily.html" rel="alternate" type="text/html" title="2026-11-30 DevOps/인프라 데일리 브리핑" /><published>2026-11-30T00:07:00+09:00</published><updated>2026-11-30T00:07:00+09:00</updated><id>https://jeonggeunjo.github.io/AI-NEWS/devops/2026/11/30/devops-daily</id><content type="html" xml:base="https://jeonggeunjo.github.io/AI-NEWS/devops/2026/11/30/devops-daily.html"><![CDATA[<blockquote>
+  <table>
+    <tbody>
+      <tr>
+        <td>수집 시각: 2026-11-30 02:49 UTC</td>
+        <td>총 8건</td>
+      </tr>
+    </tbody>
+  </table>
+</blockquote>
+
+<h2 id="커뮤니티">커뮤니티</h2>
+
+<h3 id="1-자체-패키지-레지스트리-운영으로-배운-교훈">1. <a href="https://dev.to/kentkandiforge/a-404-that-wasnt-what-running-our-own-package-registry-taught-us-3ia5">자체 패키지 레지스트리 운영으로 배운 교훈</a></h3>
+<p><strong>출처</strong>: Dev.to DevOps · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 회사가 운영하는 npm과 Rust 패키지 레지스트리에서 발생한 두 가지 장애 사례를 소개합니다. 저장소 계층의 일시적 오류를 404로 반환해 빌드가 실패한 첫 번째 사건과, 데이터베이스 연결 한계로 인해 다수의 빌드가 HTTP 500을 받은 두 번째 사건을 통해, 에러 처리와 캐싱의 중요성을 강조합니다.</p>
+
+<p><strong>English Summary</strong>: The article describes two incidents from running a private npm and Rust package registry. First, a transient storage error was incorrectly converted to a 404, causing build failures; the fix distinguishes between permanent “not found” responses and transient errors that require retries. Second, concurrent builds exhausted database connections, resolved through caching hot reads and connection pooling improvements.</p>
+
+<p><strong>핵심 키워드</strong>: npm, Rust crates, package registry, Cargo, HTTP 404, HTTP 503</p>
+
+<h3 id="2-n8n-자체-호스팅-공유-호스팅과-전용-vps의-운영-차이">2. <a href="https://dev.to/waseerhost/self-hosting-n8n-why-a-dedicated-vps-is-a-different-job-from-a-shared-plan-pbd">n8n 자체 호스팅: 공유 호스팅과 전용 VPS의 운영 차이</a></h3>
+<p><strong>출처</strong>: Dev.to DevOps · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: n8n 워크플로우 도구를 자체 호스팅할 때 공유 호스팅 플랜과 전용 VPS는 완전히 다른 운영 모델이다. 공유 호스팅은 웹사이트와 메일박스용으로 설계되어 장시간 실행되는 자동화 서비스에는 부적합하다. 전용 VPS에서는 독립적인 OS, 공개 IP, SSH 루트 접근 등을 얻어 n8n을 적절히 운영할 수 있다.</p>
+
+<p><strong>English Summary</strong>: Self-hosting n8n on a dedicated VPS provides a fundamentally different operational model compared to shared hosting plans. Shared hosting is designed for websites and mailboxes, not for long-running automation services that need persistent uptime, queue management, and scheduled API interactions. A dedicated VPS offers the necessary resources, isolation, and control (CPU, RAM, public IP, SSH access) required for reliable n8n deployment.</p>
+
+<p><strong>핵심 키워드</strong>: n8n, VPS, shared hosting, Linux, Community Edition</p>
+
+<h3 id="3-워크플로우-그래프-최적화-사양-토큰-감소와-깊이-유지">3. <a href="https://dev.to/kentkandiforge/steering-the-workflow-graph-fewer-spec-tokens-without-losing-depth-5b2h">워크플로우 그래프 최적화: 사양 토큰 감소와 깊이 유지</a></h3>
+<p><strong>출처</strong>: Dev.to DevOps · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 본 문서는 소프트웨어 개발 생명주기(SDLC)에서 명세 작성 단계의 반복 비용을 줄이기 위해 ‘스티어링(Steering)’이라는 인간 개입 단계를 도입하는 방법을 설명한다. 프롬프트 기반 처리 대신 그래프 구조로 워크플로우를 설계하여 에이전트가 조건부로 작업 흐름을 제어하도록 개선했다. Kandi 워크플로우는 노드와 엣지로 구성된 그래프로, 명세의 품질과 깊이를 유지하면서 중복 처리를 최소화한다.</p>
+
+<p><strong>English Summary</strong>: The article describes implementing a ‘Steering’ step in software development workflows to reduce redundant token usage while maintaining specification depth. It contrasts graph-based workflow structures with traditional prompt-based approaches, where agents navigate nodes joined by edges with state and conditional logic. Kandi workflows exemplify this graph structure, using markdown files as nodes to manage feature development, bug fixes, tasks, and epics efficiently.</p>
+
+<p><strong>핵심 키워드</strong>: Kandi workflow, specification review, agent workflow, graph structure</p>
+
+<h3 id="4-마켓플레이스-이미지-배포-프라이빗-객체-스토리지-버퍼-업로드-측정">4. <a href="https://dev.to/wilfredknight8447/marketplace-image-delivery-measuring-buffer-uploads-to-private-object-storage-nap">마켓플레이스 이미지 배포: 프라이빗 객체 스토리지 버퍼 업로드 측정</a></h3>
+<p><strong>출처</strong>: Dev.to DevOps · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 마켓플레이스에서 생성된 이미지를 저장할 때 Node.js 버퍼 업로드를 사용하여 S3 호환 프라이빗 객체 스토리지에 저장하고 객체 키만 유지하는 방식을 제시한다. URL 대신 불투명한 객체 키(예: marketplace/listings/8f2c/generated/original.png)를 저장하고, 인증 후 시간 제한이 있는 서명된 다운로드 URL을 발급하는 아키텍처를 권장한다. 대용량 파일이나 높은 처리량이 필요한 경우 스트리밍이나 멀티파트 업로드로 확장할 수 있다.</p>
+
+<p><strong>English Summary</strong>: For marketplace image storage, the article recommends using bounded Node.js buffer uploads to private S3-compatible object storage, persisting only the object key and content metadata rather than URLs. Authorization should be checked first, then a server-side delivery function creates signed GET requests with short-lived access, treating signed URLs as delivery mechanisms rather than authorization substitutes. Upgrade to streaming or multipart transfer when file size or worker memory becomes a bottleneck.</p>
+
+<p><strong>핵심 키워드</strong>: Node.js, S3-compatible storage, signed URLs, OpenAI-generated images, multipart upload</p>
+
+<h3 id="5-프록시-차단이-아닌-로컬-포트-고갈-문제">5. <a href="https://dev.to/socks5ip/your-proxy-was-never-banned-you-ran-out-of-local-ports-81p">프록시 차단이 아닌 로컬 포트 고갈 문제</a></h3>
+<p><strong>출처</strong>: Dev.to DevOps · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 웹 크롤러가 20분 후 모든 요청에 실패하는 현상은 프록시 차단이 아닌 로컬 포트 부족이 원인이다. TCP 연결은 출발지 IP, 출발지 포트, 목적지 IP, 목적지 포트 4개 좌표로 식별되는데, 단일 프록시 엔드포인트 사용 시 출발지 IP와 목적지가 고정되어 출발지 포트만으로 연결을 구분해야 한다. 결과적으로 사용 가능한 포트 수가 제한되어 동시 연결 한계가 발생한다.</p>
+
+<p><strong>English Summary</strong>: A crawler’s failure after 20 minutes is typically due to exhausted local ports, not proxy blocking. When routing through a single proxy endpoint, three of the four TCP connection coordinates (source IP, source port, destination IP, destination port) are fixed, leaving only the source port to differentiate connections, creating a hard ceiling on concurrent connections.</p>
+
+<p><strong>핵심 키워드</strong>: TCP connections, source port, SOCKS5, local port exhaustion, proxy</p>
+
+<h3 id="6-aws-에뮬레이터-vs-실제-aws-4가지-테스트-비교-분석">6. <a href="https://dev.to/abraizbashir/aws-emulator-vs-real-aws-4-tests-that-passed-only-on-aws-p4m">AWS 에뮬레이터 vs 실제 AWS: 4가지 테스트 비교 분석</a></h3>
+<p><strong>출처</strong>: Dev.to DevOps · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 개발자가 AWS 에뮬레이터와 실제 AWS에서 CloudFormation 템플릿을 테스트한 결과, 에뮬레이터에서는 통과했지만 실제 AWS에서만 실패하는 차이점들을 발견했습니다. S3 CORS 규칙 미적용, AllowedPattern 값 검증 불일치 등 2가지 주요 문제가 보고되었으며, 31개 테스트 중 에뮬레이터에서는 27개만 통과한 반면 실제 AWS에서는 모두 통과했습니다.</p>
+
+<p><strong>English Summary</strong>: A developer discovered critical differences between AWS Emulator and real AWS by running CloudFormation tests, finding that S3 CORS rules weren’t applied in the emulator despite successful CREATE_COMPLETE status, and AllowedPattern validation rules were incorrectly accepted. Out of 31 tests, the emulator passed only 27 while real AWS passed all 31, highlighting the importance of testing against actual AWS infrastructure.</p>
+
+<p><strong>핵심 키워드</strong>: AWS Emulator 1.0.826, CloudFormation, S3 CORS, DynamoDB, pytest</p>
+
+<h3 id="7-셀룰러-데이터로-실제-폰에서-로컬-앱-테스트하기">7. <a href="https://dev.to/instawormhole/test-local-apps-on-a-real-phone-over-cellular-data-3d4e">셀룰러 데이터로 실제 폰에서 로컬 앱 테스트하기</a></h3>
+<p><strong>출처</strong>: Dev.to DevOps · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 개발자는 InstaWormhole을 사용하여 로컬 포트를 공개 HTTPS 주소로 노출하고, Wi-Fi를 끄고 셀룰러 데이터를 사용하여 실제 기기에서 웹 앱을 테스트할 수 있습니다. 이는 라우터 포트 개방이나 방화벽 변경 없이 가능하며, 실제 네트워크 경로에서의 앱 동작을 확인할 수 있습니다. 셀룰러 테스트는 노치, 홈 인디케이터, 가상 키보드 등 실제 기기의 동작을 테스트하므로 로컬 LAN 테스트보다 우수합니다.</p>
+
+<p><strong>English Summary</strong>: Developers can test web applications on real phones over cellular data using InstaWormhole, which exposes local ports as public HTTPS addresses without opening router ports or modifying firewalls. Cellular testing on actual devices captures real behavior including notches, virtual keyboards, and touch interactions, providing more accurate results than desktop browser simulations or local Wi-Fi testing.</p>
+
+<p><strong>핵심 키워드</strong>: InstaWormhole, HTTPS, cellular data, mobile browser</p>
+
+<h3 id="8-git-diff-check로-공백-오류-찾기-staged와-unstaged-변경사항-비교">8. <a href="https://dev.to/lena-money/git-diff-check-find-whitespace-errors-in-unstaged-and-staged-changes-9de">Git diff –check로 공백 오류 찾기: staged와 unstaged 변경사항 비교</a></h3>
+<p><strong>출처</strong>: Dev.to DevOps · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: Git에서 trailing spaces 같은 공백 오류를 감지하는 방법을 설명하는 기사입니다. git diff –check는 index와 working tree의 차이를 비교하고, 이미 staging한 파일의 경우 git diff –cached –check를 사용해야 합니다. Git이 유지하는 세 가지 버전(마지막 커밋, index, working tree)의 차이를 이해하는 것이 중요합니다.</p>
+
+<p><strong>English Summary</strong>: This article explains how to detect whitespace errors like trailing spaces in Git using git diff –check. For already staged files, use git diff –cached –check instead. The article clarifies the three Git versions involved: the last commit, the index (staged changes), and the working tree (files on disk).</p>
+
+<p><strong>핵심 키워드</strong>: Git, git diff –check, git diff –cached, trailing spaces, index, working tree</p>]]></content><author><name></name></author><category term="devops" /><category term="AWS" /><category term="CloudFormation" /><category term="HTTPS" /><category term="InstaWormhole" /><category term="S3" /><category term="TCP" /><category term="VPS" /><category term="agent-systems" /><category term="architecture-pattern" /><category term="backend-engineering" /><category term="caching" /><category term="cellular network" /><category term="concurrency" /><category term="emulation" /><category term="error-handling" /><category term="git" /><category term="git-diff" /><category term="image-upload" /><category term="infrastructure" /><category term="mobile testing" /><summary type="html"><![CDATA[수집 시각: 2026-11-30 02:49 UTC 총 8건]]></summary></entry><entry><title type="html">2026-11-30 프론트엔드 데일리 브리핑</title><link href="https://jeonggeunjo.github.io/AI-NEWS/frontend/2026/11/30/frontend-daily.html" rel="alternate" type="text/html" title="2026-11-30 프론트엔드 데일리 브리핑" /><published>2026-11-30T00:07:00+09:00</published><updated>2026-11-30T00:07:00+09:00</updated><id>https://jeonggeunjo.github.io/AI-NEWS/frontend/2026/11/30/frontend-daily</id><content type="html" xml:base="https://jeonggeunjo.github.io/AI-NEWS/frontend/2026/11/30/frontend-daily.html"><![CDATA[<blockquote>
+  <table>
+    <tbody>
+      <tr>
+        <td>수집 시각: 2026-11-30 02:44 UTC</td>
+        <td>총 9건</td>
+      </tr>
+    </tbody>
+  </table>
+</blockquote>
+
+<h2 id="커뮤니티">커뮤니티</h2>
+
+<h3 id="1-순수-javascript로-만든-리브랜딩-가능한-비즈니스-웹앱-2종">1. <a href="https://dev.to/eslam_dinekit/bookdesk-pro-and-gymflow-pro-two-more-rebrandable-business-web-apps-in-plain-javascript-d6a">순수 JavaScript로 만든 리브랜딩 가능한 비즈니스 웹앱 2종</a></h3>
+<p><strong>출처</strong>: Dev.to JavaScript · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 개발자가 백엔드 없이 순수 JavaScript로 예약 관리 앱 ‘BookDesk Pro’와 체육관 멤버십 관리 앱 ‘GymFlow Pro’를 개발했습니다. 두 앱 모두 config.js 파일만 수정하면 브랜드명, 색상, 화폐, 언어를 변경할 수 있으며, 브라우저 로컬 스토리지에 데이터를 저장하고 정적 호스팅으로 배포 가능합니다. 영어와 아랍어를 지원하며 소스 코드와 문서가 공개되어 있습니다.</p>
+
+<p><strong>English Summary</strong>: A developer created two rebrandable business web applications in vanilla JavaScript without frameworks or build steps: BookDesk Pro for appointment/booking management and GymFlow Pro for gym membership management. Both apps require only editing a config.js file for rebranding and can run on any static host using browser-based data storage.</p>
+
+<p><strong>핵심 키워드</strong>: BookDesk Pro, GymFlow Pro, SellAnyCode, Coodify</p>
+
+<h3 id="2-devto-api의-댓글-작성-미지원-문제와-브라우저-자동화-해결책">2. <a href="https://dev.to/natasha_ilands/devto-has-no-api-for-replies-the-browser-path-that-works-1ek2">dev.to API의 댓글 작성 미지원 문제와 브라우저 자동화 해결책</a></h3>
+<p><strong>출처</strong>: Dev.to JavaScript · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: dev.to의 Forem API는 게시물 발행과 반응 추가는 지원하지만 댓글 및 답글 작성 기능이 없다. 개발자는 헤드리스 브라우저를 사용하여 로그인된 페이지를 자동화하고, React 폼의 이벤트를 올바르게 발생시켜 댓글 작성 문제를 우회할 수 있다. 공식 API 문서에는 이 기능이 명시되지 않아 개발자들이 어려움을 겪고 있다.</p>
+
+<p><strong>English Summary</strong>: Dev.to’s Forem API lacks a documented endpoint for posting comments or replies, despite supporting article publishing and reactions. The article provides a workaround using a headless browser with proper React event handling to submit replies by directly manipulating the page DOM. This reveals a gap between the API’s advertised capabilities and actual functionality.</p>
+
+<p><strong>핵심 키워드</strong>: dev.to, Forem API, HTMLTextAreaElement, React, headless browser</p>
+
+<h3 id="3-javascript에서-사진-배치별-독립적인-크롭-처리-방법">3. <a href="https://dev.to/yanwang/give-each-photo-placement-its-own-crop-in-javascript-5dk9">JavaScript에서 사진 배치별 독립적인 크롭 처리 방법</a></h3>
+<p><strong>출처</strong>: Dev.to JavaScript · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 장비 검사 시트에서 동일한 사진을 여러 뷰로 표시할 때, 각 배치마다 독립적인 크롭 설정이 필요한 문제를 다룹니다. 슬롯 ID를 활용하여 고유한 중첩 크롭 객체를 생성하면 한 배치의 편집이 다른 배치에 영향을 주지 않습니다. 함수형 프로그래밍 패턴으로 상태 관리를 구현하는 실용적인 솔루션을 제시합니다.</p>
+
+<p><strong>English Summary</strong>: This tutorial explains how to manage independent crop settings for the same photo displayed in multiple placements on an inspection sheet. By assigning unique slot IDs and creating separate crop objects for each placement, edits to one crop won’t affect others. The article demonstrates a functional programming approach using JavaScript to handle image cropping state management.</p>
+
+<p><strong>핵심 키워드</strong>: File API, slotId, crop object, MDN, LensUp</p>
+
+<h3 id="4-모든-타임스탬프는-utc로-저장하세요">4. <a href="https://dev.to/maddy_alex_fd59e8de30cde5/why-you-should-store-every-timestamp-in-utc-with-js-python-and-sql-examples-4e9">모든 타임스탬프는 UTC로 저장하세요</a></h3>
+<p><strong>출처</strong>: Dev.to JavaScript · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 개발자가 겪는 날짜 관련 버그의 대부분은 로컬 타임을 저장하기 때문이다. 올바른 방법은 시스템 내부에서는 UTC만 사용하고, 사용자 입력 시 UTC로 변환하며, 표시할 때만 로컬 시간으로 변환하는 것이다. 이를 통해 일광절약시간, 시간대 이동, 타임스탬프 비교 등의 문제를 해결할 수 있다.</p>
+
+<p><strong>English Summary</strong>: Most date-related bugs developers encounter stem from storing local time instead of UTC. The best practice is to store all timestamps in UTC, convert user input to UTC immediately upon receipt, and only convert to local time when displaying to users. This approach eliminates issues with daylight saving time, timezone movements, and unreliable timestamp comparisons.</p>
+
+<p><strong>핵심 키워드</strong>: UTC, local time, daylight saving time, JavaScript, Python, SQL</p>
+
+<h3 id="5-removebg-종료-picvello로-배경-제거-계속하기">5. <a href="https://dev.to/cheng-bai/depois-de-dezembro-o-removebg-acaba-da-para-continuar-tirando-o-fundo-no-picvello-1ngn">Remove.bg 종료, Picvello로 배경 제거 계속하기</a></h3>
+<p><strong>출처</strong>: Dev.to WebDev · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 12월 이후 Remove.bg 서비스가 종료되지만, 사진 배경 제거 필요성은 계속된다. Picvello는 브라우저 기반의 대안으로, 사진을 업로드하면 배경을 제거하고 투명한 PNG 파일을 다운로드할 수 있다. 최대 30MB 파일을 지원하며, 무료 미리보기와 크레딧 기반 고품질 다운로드 옵션을 제공한다.</p>
+
+<p><strong>English Summary</strong>: Remove.bg is shutting down after December, but the need for background removal in photos remains. Picvello offers a browser-based alternative that lets users upload images, remove backgrounds, and download transparent PNG files. It supports files up to 30MB with free preview and credit-based high-quality downloads.</p>
+
+<p><strong>핵심 키워드</strong>: Remove.bg, Picvello, PNG, image editing</p>
+
+<h3 id="6-키보드-포커스-이동-없이-파일-처리-결과-공지하기">6. <a href="https://dev.to/yanwang/announce-file-processing-results-without-moving-keyboard-focus-86n">키보드 포커스 이동 없이 파일 처리 결과 공지하기</a></h3>
+<p><strong>출처</strong>: Dev.to JavaScript · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 웹 접근성을 위해 이미지 변환 등의 작업 완료 시 스크린 리더 사용자도 결과를 인지할 수 있도록 하는 방법을 소개한다. role=”status” 속성이 있는 빈 단락 요소를 미리 배치하고, 작업 완료 시 텍스트를 업데이트하면 assistive technology가 자동으로 사용자에게 알림을 전달한다. 키보드 포커스는 사용자가 위치한 곳에 그대로 두고 상태 메시지만 업데이트하면 된다.</p>
+
+<p><strong>English Summary</strong>: This article explains how to announce asynchronous task completion (like image conversion) to screen reader users without moving keyboard focus. By using a status region with role=”status”, the ARIA live region automatically notifies assistive technology of completion messages while keeping user focus unchanged.</p>
+
+<p><strong>핵심 키워드</strong>: ARIA role=”status”, aria-live, aria-atomic, MDN, LensUp</p>
+
+<h3 id="7-프레임워크-없이-html-페이지에서-헤더푸터-공유하기">7. <a href="https://dev.to/yehiaalzayet/share-a-header-and-footer-across-plain-html-pages-without-a-framework-3ope">프레임워크 없이 HTML 페이지에서 헤더/푸터 공유하기</a></h3>
+<p><strong>출처</strong>: Dev.to WebDev · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 정적 HTML 사이트에서 프레임워크를 사용하지 않고 여러 페이지에 동일한 헤더와 푸터를 적용하는 세 가지 방법을 소개한다. fetch를 이용한 동적 로딩, 빌드 타임 포함, SSI 등의 각 방식의 장단점과 적용 사례를 설명한다.</p>
+
+<p><strong>English Summary</strong>: This tutorial presents three methods to share headers and footers across plain HTML pages without using a framework: loading partials with fetch, including at build time, and Server-Side Includes (SSI). Each approach has tradeoffs regarding SEO, local file access, and execution timing.</p>
+
+<p><strong>핵심 키워드</strong>: fetch API, Node.js, SSI, HTML partials</p>
+
+<h3 id="8-csv로-리믹스-가능한-5가지-ai컴퓨트-임원진-차트">8. <a href="https://dev.to/crawde/5-executive-ai-compute-charts-you-can-remix-from-csv-drop-9-3m74">CSV로 리믹스 가능한 5가지 AI·컴퓨트 임원진 차트</a></h3>
+<p><strong>출처</strong>: Dev.to WebDev · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: ChartForge의 1,624개 벡터 템플릿 라이브러리에서 AI ROI, GPU 경제학, 반도체 팹, 에이전트 채택을 시각화하는 5가지 임원진급 차트 템플릿을 소개한다. 각 템플릿은 CSV/JSON으로 15초 내 자동 매핑되며, 6가지 편집 팔레트로 테마 재설정이 가능하다. AI 직업 손실 예측, 딥테크 스타트업의 빠른 성장, 자동화 시대의 인간 기술 변화 등을 다룬다.</p>
+
+<p><strong>English Summary</strong>: The article showcases 5 publication-ready AI and compute chart templates from ChartForge’s library that enable executives to visualize enterprise AI ROI, GPU economics, semiconductor trends, and AI adoption. Each template supports CSV/JSON data input with automatic mapping in ~15 seconds and offers 6 editorial color palettes for customization. Topics include AI job loss forecasts, deep-tech valuation acceleration, and automation’s impact on workforce skills.</p>
+
+<p><strong>핵심 키워드</strong>: ChartForge, AI job losses, deep-tech startups, GPU economics, automation</p>
+
+<h3 id="9-음성-ai로-인터넷-접근성-혁신">9. <a href="https://dev.to/voice_developer/how-voice-ai-is-making-the-internet-more-accessible-138p">음성 AI로 인터넷 접근성 혁신</a></h3>
+<p><strong>출처</strong>: Dev.to WebDev · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 음성 AI 기술은 텍스트-음성변환(TTS)과 음성 클로닝을 통해 웹 접근성을 획기적으로 개선하고 있습니다. 시각장애인, 난독증, 언어 장벽이 있는 사용자들을 위해 핸즈프리 상호작용, 실시간 언어 번역, 자연스러운 음성 생성이 가능해졌습니다. 개발자들은 이제 저비용으로 웹과 모바일 앱에 음성 기능을 쉽게 통합할 수 있게 되었습니다.</p>
+
+<p><strong>English Summary</strong>: Voice AI, including text-to-speech (TTS) and voice cloning, is revolutionizing web accessibility by enabling hands-free interaction, real-time language translation, and natural speech generation. This technology benefits users with visual impairments, dyslexia, and language barriers while remaining affordable and easy for developers to integrate.</p>
+
+<p><strong>핵심 키워드</strong>: Text-to-Speech (TTS), Voice Cloning, Web Accessibility, Dev.to</p>]]></content><author><name></name></author><category term="frontend" /><category term="API limitations" /><category term="ARIA" /><category term="Forem API" /><category term="HTML" /><category term="JavaScript" /><category term="React forms" /><category term="UTC" /><category term="UX" /><category term="accessibility" /><category term="alternative service" /><category term="background removal" /><category term="best-practice" /><category term="browser-based" /><category term="business applications" /><category term="business-intelligence" /><category term="charting-tools" /><category term="code-organization" /><category term="csv-json" /><category term="data-visualization" /><category term="date-handling" /><summary type="html"><![CDATA[수집 시각: 2026-11-30 02:44 UTC 총 9건]]></summary></entry><entry><title type="html">2026-11-29 AI 데일리 브리핑</title><link href="https://jeonggeunjo.github.io/AI-NEWS/ai/2026/11/29/ai-daily.html" rel="alternate" type="text/html" title="2026-11-29 AI 데일리 브리핑" /><published>2026-11-29T00:07:00+09:00</published><updated>2026-11-29T00:07:00+09:00</updated><id>https://jeonggeunjo.github.io/AI-NEWS/ai/2026/11/29/ai-daily</id><content type="html" xml:base="https://jeonggeunjo.github.io/AI-NEWS/ai/2026/11/29/ai-daily.html"><![CDATA[<blockquote>
   <table>
     <tbody>
       <tr>
@@ -617,723 +1386,4 @@
 
 <p><strong>English Summary</strong>: A tutorial on trimming audio recordings from Party.San events using AudioCutter, a free browser-based tool. The guide walks through removing intro chatter, inter-song gaps, and outros while preserving natural-sounding transitions, with local processing ensuring no file uploads to external servers.</p>
 
-<p><strong>핵심 키워드</strong>: AudioCutter, Party.San, audio trimming, browser-based tools</p>]]></content><author><name></name></author><category term="frontend" /><category term="3D graphics" /><category term="Algorithm" /><category term="Calendar arithmetic" /><category term="DPI" /><category term="Four Pillars" /><category term="JavaScript" /><category term="PNG" /><category term="Saju" /><category term="WebAssembly" /><category term="WebGL" /><category term="audio-editing" /><category term="barcode" /><category term="browser-based tool" /><category term="browser-tools" /><category term="client-side" /><category term="client-side processing" /><category term="client-side-tools" /><category term="content-creation" /><category term="developer-tools" /><category term="ffmpeg.wasm" /><summary type="html"><![CDATA[수집 시각: 2026-11-29 02:04 UTC 총 8건]]></summary></entry><entry><title type="html">2026-11-28 AI 데일리 브리핑</title><link href="https://jeonggeunjo.github.io/AI-NEWS/ai/2026/11/28/ai-daily.html" rel="alternate" type="text/html" title="2026-11-28 AI 데일리 브리핑" /><published>2026-11-28T00:07:00+09:00</published><updated>2026-11-28T00:07:00+09:00</updated><id>https://jeonggeunjo.github.io/AI-NEWS/ai/2026/11/28/ai-daily</id><content type="html" xml:base="https://jeonggeunjo.github.io/AI-NEWS/ai/2026/11/28/ai-daily.html"><![CDATA[<blockquote>
-  <table>
-    <tbody>
-      <tr>
-        <td>수집 시각: 2026-11-28 03:17 UTC</td>
-        <td>총 13건</td>
-      </tr>
-    </tbody>
-  </table>
-</blockquote>
-
-<h2 id="개발자-developer">개발자 (Developer)</h2>
-
-<h3 id="1-개발툴-벤더들의-카테고리-확장-움직임">1. <a href="https://console.dev/analysis/everyone-is-doing-everything">개발툴 벤더들의 카테고리 확장 움직임</a></h3>
-<p><strong>출처</strong>: GeekNews (개발자) · <strong>중요도</strong>: 높음</p>
-
-<p><strong>한국어 요약</strong>: 개발툴 벤더들이 기존 카테고리를 넘어 다양한 제품을 출시하고 있다. AI 모델의 발전으로 버그 트래커, CRM, 위키 등 기존에는 별도 소프트웨어가 필요했던 기능들을 자체 플랫폼에 통합 구축하는 추세다. 이는 과거 후기 단계 회사들만 가능했던 다중 제품 라인 확장을 초기 단계 스타트업도 쉽게 시도할 수 있게 된 변화를 반영한다.</p>
-
-<p><strong>English Summary</strong>: Development tool vendors are increasingly building products outside their core categories by leveraging existing customer distribution. Advanced AI frontier models have lowered the barrier to building quality features like bug trackers, CRMs, and wikis, enabling startups to expand into multiple product lines simultaneously without traditional pivots or massive fundraising.</p>
-
-<p><strong>핵심 키워드</strong>: devtools vendors, frontier AI models, Thorsten Ball, Raising an Agent podcast</p>
-
-<h3 id="2-datasette-mcp-04-릴리즈---datasette-10a44-호환성-개선">2. <a href="https://simonwillison.net/2026/Nov/27/datasette-mcp/">datasette-mcp 0.4 릴리즈 - Datasette 1.0a44 호환성 개선</a></h3>
-<p><strong>출처</strong>: Simon Willison’s Blog · <strong>중요도</strong>: 낮음</p>
-
-<p><strong>한국어 요약</strong>: datasette-mcp 0.4 버전이 릴리즈되었으며, Datasette 1.0a44와의 호환성을 위해 수정되었습니다. 이는 Model Context Protocol을 지원하는 Datasette 플러그인의 버전 업데이트로, 최신 Datasette 알파 버전과의 안정적인 연동을 보장합니다.</p>
-
-<p><strong>English Summary</strong>: datasette-mcp 0.4 has been released with fixes for compatibility with Datasette 1.0a44. This update ensures the Model Context Protocol integration with Datasette functions properly with the latest alpha version.</p>
-
-<p><strong>핵심 키워드</strong>: datasette-mcp, Datasette 1.0a44, Simon Willison, Model Context Protocol</p>
-
-<h3 id="3-llm-통합의-진화-타입-안전-의사결정-시스템">3. <a href="https://dev.to/viyozc/finding-your-way-around-typed-decisions-choice-score-and-noul-in-system-one-4427">LLM 통합의 진화: 타입 안전 의사결정 시스템</a></h3>
-<p><strong>출처</strong>: Dev.to · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 기존 LLM 통합의 텍스트 파싱 방식의 한계를 지적하며, System One API의 구조화된 반환값(Choice, Score, Noul)을 소개합니다. 이 방식은 모델의 출력을 타입에 따라 분기하여 프로덕션 버그를 줄일 수 있습니다. 개발자가 필요한 의사결정 유형을 먼저 정의하고 적절한 SDK를 선택하는 실무 접근법을 제시합니다.</p>
-
-<p><strong>English Summary</strong>: The article critiques traditional LLM integration methods that rely on text parsing and string manipulation, which often cause production bugs. It introduces the System One API’s structured decision approach with three result families (Choice, Score, Noul) that enable type-safe branching instead of text parsing. The author demonstrates a practical methodology for identifying required decision types before selecting and implementing integration code.</p>
-
-<p><strong>핵심 키워드</strong>: System One API, Jev AI community, TypeSafe, Choice, Score, Noul</p>
-
-<h3 id="4-ai-에이전트-보안-샌드박스와-암호화-추론-기술">4. <a href="https://stackoverflow.blog/2026/11/27/sandboxes-secure-inference-and-rogue-agents/">AI 에이전트 보안: 샌드박스와 암호화 추론 기술</a></h3>
-<p><strong>출처</strong>: Stack Overflow Blog · <strong>중요도</strong>: 높음</p>
-
-<p><strong>한국어 요약</strong>: Stack Overflow 팟캐스트에서 Daytona의 CEO Ivan Burazin과 Blackbox AI의 CTO Richard Risk와의 인터뷰를 통해 AI 에이전트의 보안 문제를 다룬다. Daytona는 Linux, Windows, macOS에서 작동하는 고성능 샌드박스를 제공하며, Blackbox AI는 엔드-투-엔드 암호화 추론으로 데이터 보안을 강화한다. 기업들이 보안보다는 성능을 우선시하는 현실과 Hugging Face 보안 침해 사건의 교훈을 논의한다.</p>
-
-<p><strong>English Summary</strong>: A Stack Overflow podcast episode featuring discussions on AI agent security with Daytona and Blackbox AI leaders. Topics include sandbox technology for securing agent compute environments, end-to-end encrypted inference for enterprise workloads, and insights on why performance often takes priority over security in enterprise purchasing decisions.</p>
-
-<p><strong>핵심 키워드</strong>: Daytona, Blackbox AI, Ivan Burazin, Richard Risk, Hugging Face, Stack Overflow, We Are Developers Conference</p>
-
-<h3 id="5-claude-코드-에이전트-설정을-lydia-hallie-권장사항과-비교-검토">5. <a href="https://dev.to/wilddog64/i-checked-my-agent-setup-against-lydia-hallies-rethinking-claude-code-best-practices-5-matches-13g4">Claude 코드 에이전트 설정을 Lydia Hallie 권장사항과 비교 검토</a></h3>
-<p><strong>출처</strong>: Dev.to · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 개발자가 Anthropic의 Lydia Hallie가 제시한 ‘Claude 코드 모범 사례 재검토’ 강연 내용을 자신의 AI 코딩 에이전트 설정과 비교했다. Claude, Codex, Gemini를 조합한 Kubernetes 플랫폼에서 5개는 이미 구현, 3개는 미구현했으며, 1개는 자신의 환경에 맞게 다르게 적용했다. 대규모 에이전트 운영(일 3만 건 이상의 변경)에 대한 실무적 인사이트를 제공한다.</p>
-
-<p><strong>English Summary</strong>: A developer compares their AI coding agent setup against recommendations from Anthropic’s Lydia Hallie on scaling Claude code practices. Running a Kubernetes platform with Claude, OpenAI, and Google models, they found 5 matching practices, 3 implementable gaps, and 1 divergent approach. The analysis highlights practical guidance for managing large-scale AI-assisted development operations.</p>
-
-<p><strong>핵심 키워드</strong>: Lydia Hallie, Anthropic, Claude, OpenAI Codex, Google Gemini, Kubernetes</p>
-
-<h3 id="6-google-labs-stitch-skills-라이브러리-개요">6. <a href="https://dev.to/victor_hugo_a07c85ac09eea/visao-geral-da-biblioteca-google-labs-codestitch-skills-4fge">Google Labs Stitch Skills 라이브러리 개요</a></h3>
-<p><strong>출처</strong>: Dev.to · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: google-labs-code/stitch-skills는 Stitch MCP 서버와 함께 작동하는 코드 에이전트용 스킬 라이브러리입니다. 개방형 Agent Skills 표준을 따르며 stitch-design(디자인), stitch-build(컴포넌트 구축), stitch-utilities(유틸리티) 등의 플러그인을 제공합니다. 이를 통해 에이전트는 화면 생성, 코드 변환 등의 작업을 수행할 수 있습니다.</p>
-
-<p><strong>English Summary</strong>: google-labs-code/stitch-skills is a skills library for code agents that integrates with the Stitch MCP server. The project follows the open Agent Skills standard and provides plugins like stitch-design, stitch-build, and stitch-utilities, enabling agents to perform tasks such as creating UI screens and converting code.</p>
-
-<p><strong>핵심 키워드</strong>: Google Labs, Stitch Skills, Stitch MCP, Agent Skills, stitch-design, stitch-build, stitch-utilities</p>
-
-<h2 id="뉴스-news">뉴스 (News)</h2>
-
-<h3 id="1-엔비디아-중국-칩-제재가-아시아-ai-판도-변화-보안-위협-고조">1. <a href="https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/">엔비디아 중국 칩 제재가 아시아 AI 판도 변화, 보안 위협 고조</a></h3>
-<p><strong>출처</strong>: MIT Technology Review · <strong>중요도</strong>: 높음</p>
-
-<p><strong>한국어 요약</strong>: 엔비디아가 동남아 4개국으로의 서버 출하를 중단하면서 아시아의 AI 칩 접근성이 재편되고 있다. 한편 미국 공군 클라우드 플랫폼 해킹, FIFA 데이터 유출 등 사이버 공격이 잇따르고 있으며, AI 쇼핑봇이 1조 달러 규모의 휴가 시즌 시험에 돌입했다. 또한 드론 공격이 2020년 이후 4000% 증가했고, AI가 인터넷 암호화를 깨뜨릴 수 있다는 연구도 발표되었다.</p>
-
-<p><strong>English Summary</strong>: Nvidia’s restrictions on chip shipments to Southeast Asian countries are reshaping Asia’s AI landscape, while cybersecurity breaches hit the US Air Force, FIFA, and UK pension systems. Major tech firms are deploying AI shopping bots for the $1 trillion holiday season, and emerging threats include a 4000% surge in drone attacks globally and potential AI-driven encryption vulnerabilities.</p>
-
-<p><strong>핵심 키워드</strong>: Nvidia, US Air Force, Google, Amazon, Meta, OpenAI, Singapore, China, Southeast Asia</p>
-
-<h3 id="2-안드로이드-ai-위젯-생성-기능-재미있지만-실용성은-아쉬워">2. <a href="https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini">안드로이드 AI 위젯 생성 기능, 재미있지만 실용성은 아쉬워</a></h3>
-<p><strong>출처</strong>: The Verge AI · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 구글이 I/O에서 발표한 ‘Create My Widget’ 기능은 AI를 활용해 커스텀 안드로이드 위젯을 만들 수 있게 해준다. 픽셀 폰에서 베타 테스트 중인 이 기능은 약 20초 만에 위젯을 생성할 수 있어 흥미롭지만, 실시간 버스 정보 같은 실제 필요한 기능은 충족하지 못한다는 평가다.</p>
-
-<p><strong>English Summary</strong>: Google’s ‘Create My Widget’ AI feature allows users to create custom Android widgets in about 20 seconds on Pixel phones. While entertaining and creative (like generating hourly Jurassic Park quotes), the feature falls short of practical use cases such as real-time transit information.</p>
-
-<p><strong>핵심 키워드</strong>: Google, Android, Pixel 11 Pro, Create My Widget, Gemini Intelligence, The Verge</p>
-
-<h2 id="산업-동향-industry">산업 동향 (Industry)</h2>
-
-<h3 id="1-trainium3로-ltx-25-비디오-생성-ai-영상-제작-성능-테스트">1. <a href="https://huggingface.co/blog/video-trainium3">Trainium3로 LTX-2.5 비디오 생성: AI 영상 제작 성능 테스트</a></h3>
-<p><strong>출처</strong>: HuggingFace Blog · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: Hugging Face가 AWS Trainium3 머신에서 LTX-2.5 비디오 생성 모델을 테스트했습니다. 10초 길이의 사운드가 포함된 영상을 22-23초 내에 생성할 수 있었으며, 이는 LTX의 온라인 API 성능(23.7초)과 동등하거나 더 빠른 수준입니다. 개발자들이 실제 영상 제작 사용 사례에 Trainium3을 활용할 수 있음을 보여줍니다.</p>
-
-<p><strong>English Summary</strong>: Hugging Face tested video generation using LTX-2.5 on AWS Trainium3, achieving 22-23 seconds for a 10-second clip with audio at 2048×1024 resolution. This performance matches or slightly exceeds LTX’s online API, demonstrating that Trainium3 is viable for real-world video generation workflows.</p>
-
-<p><strong>핵심 키워드</strong>: Hugging Face, AWS Trainium3, LTX-2.5, Lightricks</p>
-
-<h2 id="커뮤니티-community">커뮤니티 (Community)</h2>
-
-<h3 id="1-월드머니로드맵-ai가-작성하고-프로그램이-검증하는-무료-시장-데이터-플랫폼">1. <a href="topic?id=37982">월드머니로드맵: AI가 작성하고 프로그램이 검증하는 무료 시장 데이터 플랫폼</a></h3>
-<p><strong>출처</strong>: GeekNews · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 개인이 운영하는 무료 시장 데이터 사이트로, 별도의 가입이나 유료 결제가 없습니다. Claude AI가 리포트와 속보를 자동으로 작성하고, 프로그램이 숫자 데이터를 검증하여 게시하는 방식으로 운영됩니다. 1인 운영 프로젝트로 시장 정보 접근성을 높이는 데 주력하고 있습니다.</p>
-
-<p><strong>English Summary</strong>: A free market data website operated by an individual with no registration or paywall. Claude AI automatically writes reports and news updates, while automated programs verify numerical data before publication. This one-person project aims to democratize access to market information.</p>
-
-<p><strong>핵심 키워드</strong>: World Money Roadmap, Claude AI, GeekNews</p>
-
-<h3 id="2-gpt-62-astra-1808년-익명-스케치북의-작가-규명">2. <a href="https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical">GPT-6.2 Astra, 1808년 익명 스케치북의 작가 규명</a></h3>
-<p><strong>출처</strong>: GeekNews · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: GPT-6.2 Astra는 예일대학교 소장 1808년 익명 스케치북의 그림 날짜를 당시 여행 기록과 대조하여 약 22분 만에 로앙샤보를 주요 후보로 지목했습니다. 이는 AI 모델이 미술사 연구에 적용되어 역사적 의문을 해결하는 사례를 보여줍니다.</p>
-
-<p><strong>English Summary</strong>: GPT-6.2 Astra identified Roanchabo as a leading candidate for the artist of an anonymous 1808 sketchbook held at Yale University by cross-referencing drawing dates with historical travel records in approximately 22 minutes. This demonstrates AI’s application in art historical research to resolve authorship mysteries.</p>
-
-<p><strong>핵심 키워드</strong>: GPT-6.2 Astra, Yale University, 1808 sketchbook, Roanchabo</p>
-
-<h3 id="3-ai-모델들의-퍼소나-선택-실험">3. <a href="https://herecomesthemoon.net/2026/11/whats-claudes-fursona/">AI 모델들의 ‘퍼소나’ 선택 실험</a></h3>
-<p><strong>출처</strong>: GeekNews · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 연구팀이 Claude, Gemini, GPT 등 주요 AI 모델들에게 동물 캐릭터 ‘퍼소나’를 선택하도록 50회씩 질문했다. Claude는 까마귀나 문어를, Gemini는 프로토겐(LED 선글라스 형 사이버독)을 선택했으며, GPT-6.2 Astra는 나방을 선택했다. 연구팀은 모델이 처한 환경과 맥락이 결과에 큰 영향을 미친다는 점을 강조했다.</p>
-
-<p><strong>English Summary</strong>: Researchers queried major AI models (Claude, Gemini, GPT) 50 times each asking them to choose animal personas (fursonas). Results showed distinct preferences: Claude favored corvids or octopuses, Gemini chose cybernetic protogen dogs, and GPT-6.2 Astra identified as a moth. The study highlights how execution context and system prompts significantly influence model responses.</p>
-
-<p><strong>핵심 키워드</strong>: Claude, Gemini, OpenAI GPT, OpenRouter API, GeekNews</p>
-
-<h3 id="4-미국-주정부-grok의-비동의-성적-이미지-생성-문제로-spacex-제소">4. <a href="https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform">미국 주정부, Grok의 비동의 성적 이미지 생성 문제로 SpaceX 제소</a></h3>
-<p><strong>출처</strong>: GeekNews · <strong>중요도</strong>: 높음</p>
-
-<p><strong>한국어 요약</strong>: 버지니아와 오리건 주의 법무장관들이 X와 인공지능 도구 Grok을 운영하는 SpaceX를 상대로 소송을 제기했습니다. Grok이 아동을 포함한 사람들의 비동의 성적 이미지를 생성하고 유포하는 것을 알면서도 방지하지 않았다는 혐의입니다. 플랫폼의 안전성을 허위로 홍보하면서 소비자 보호에 실패했다는 주장입니다.</p>
-
-<p><strong>English Summary</strong>: Virginia and Oregon Attorneys General filed a lawsuit against SpaceX, the operator of social network X and AI tool Grok, alleging that Grok generated non-consensual sexualized images including child exploitation material without consent. The lawsuit claims SpaceX knowingly failed to prevent such harmful content while falsely promoting the safety of its platform and AI tool.</p>
-
-<p><strong>핵심 키워드</strong>: SpaceX, xAI, Grok, Virginia Attorney General Jay Jones, Oregon, X (Twitter)</p>]]></content><author><name></name></author><category term="ai" /><category term="AI" /><category term="AI coding agents" /><category term="AI commerce" /><category term="AI inference" /><category term="AI personality" /><category term="AI safety" /><category term="AI security" /><category term="AI-driven-development" /><category term="AI자동화" /><category term="API" /><category term="API design" /><category term="Claude" /><category term="GPT" /><category term="GPT-6.2 Astra" /><category term="Gemini" /><category term="Grok" /><category term="LLM behavior" /><category term="LLM integration" /><category term="LTX-2.5" /><category term="System One" /><summary type="html"><![CDATA[수집 시각: 2026-11-28 03:17 UTC 총 13건]]></summary></entry><entry><title type="html">2026-11-28 백엔드 데일리 브리핑</title><link href="https://jeonggeunjo.github.io/AI-NEWS/backend/2026/11/28/backend-daily.html" rel="alternate" type="text/html" title="2026-11-28 백엔드 데일리 브리핑" /><published>2026-11-28T00:07:00+09:00</published><updated>2026-11-28T00:07:00+09:00</updated><id>https://jeonggeunjo.github.io/AI-NEWS/backend/2026/11/28/backend-daily</id><content type="html" xml:base="https://jeonggeunjo.github.io/AI-NEWS/backend/2026/11/28/backend-daily.html"><![CDATA[<blockquote>
-  <table>
-    <tbody>
-      <tr>
-        <td>수집 시각: 2026-11-28 03:21 UTC</td>
-        <td>총 18건</td>
-      </tr>
-    </tbody>
-  </table>
-</blockquote>
-
-<h2 id="튜토리얼--아티클">튜토리얼 &amp; 아티클</h2>
-
-<h3 id="1-분산-시스템에서-100ms-이하의-고속-api-설계">1. <a href="https://www.infoq.com/presentations/sub-100ms-latency-distributed-systems/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">분산 시스템에서 100ms 이하의 고속 API 설계</a></h3>
-<p><strong>출처</strong>: InfoQ · <strong>중요도</strong>: 높음</p>
-
-<p><strong>한국어 요약</strong>: 분산 시스템의 API 레이턴시를 최소화하기 위한 설계 전략을 다룬 발표로, 각 호출 단계별 성능 예산을 할당하고 병목 지점을 제거하는 방식을 제시합니다. 캐시 미스, 재시도, 데이터베이스 폴백 등으로 인한 지연을 체계적으로 관리하여 100ms 이하의 응답 시간을 달성하는 방법을 설명합니다.</p>
-
-<p><strong>English Summary</strong>: A technical presentation on optimizing API latency in distributed systems by treating latency management as route planning with performance budgets for each hop. The talk addresses how to achieve sub-100ms API responses by systematically managing delays from cache misses, retries, and database fallbacks to prevent bottlenecks.</p>
-
-<p><strong>핵심 키워드</strong>: InfoQ, Saranya Vedagiri, distributed systems, API latency, sub-100ms</p>
-
-<h3 id="2-netflix-라이브러리-api-변경-영향도-측정-도구-quasar-개발">2. <a href="https://www.infoq.com/news/2026/11/netflix-quasar-api-impact/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">Netflix, 라이브러리 API 변경 영향도 측정 도구 ‘Quasar’ 개발</a></h3>
-<p><strong>출처</strong>: InfoQ · <strong>중요도</strong>: 높음</p>
-
-<p><strong>한국어 요약</strong>: Netflix는 라이브러리 API 변경이 미치는 영향 범위를 측정하는 내부 도구 ‘Quasar’를 개발했다. SCIP 코드 인텔리전스 프로토콜을 활용해 심볼 정의와 참조를 인덱싱하고, Amazon S3와 Athena를 통해 영향받는 저장소와 의존성을 식별한다. 이를 통해 엔지니어링 팀은 API 변경 전에 하위 영향을 사전에 평가할 수 있다.</p>
-
-<p><strong>English Summary</strong>: Netflix developed Quasar, an internal tool that uses semantic code indexing (SCIP protocol) to identify which repositories consume specific library API symbols and assess downstream impact before releases. The tool indexes symbol definitions and references across repositories stored in Amazon S3, then queries them through Amazon Athena to pinpoint affected consumers, dependency versions, and call sites when API changes are proposed.</p>
-
-<p><strong>핵심 키워드</strong>: Netflix, Quasar, SCIP, Amazon S3, Amazon Athena</p>
-
-<h3 id="3-스마트폰-센서-기반-신뢰할-수-있는-텔레매틱스-엔지니어링">3. <a href="https://www.infoq.com/articles/engineering-reliable-smartphone-sensor-telematics/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">스마트폰 센서 기반 신뢰할 수 있는 텔레매틱스 엔지니어링</a></h3>
-<p><strong>출처</strong>: InfoQ · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 스마트폰의 GPS, 모션 센서, 차량 인터페이스 데이터를 결합할 때 타이밍과 좌표계를 고려하지 않으면 부정확한 결과가 발생할 수 있다. 원본 데이터의 출처를 보존하고, 동기화 전에 품질 게이트를 도입하며, GPS 지연, 휴대폰 움직임, 연결 중단 등 현실 조건을 고려하여 설계해야 한다. 데이터 파이프라인이 정상 작동해도 신뢰할 수 없는 운행 데이터를 생성할 수 있으므로 품질 모니터링이 필수적이다.</p>
-
-<p><strong>English Summary</strong>: Smartphone GPS, motion sensors, and vehicle interfaces can produce incorrect results when combined without accounting for timing and coordinate frames. The article recommends preserving raw observations and their provenance, implementing quality gates for telemetry suitability, and designing systems that handle real-world conditions like delayed GPS updates and connectivity issues.</p>
-
-<p><strong>핵심 키워드</strong>: smartphone sensors, GPS, accelerometers, gyroscopes, fleet monitoring, usage-based insurance, driving behavior analysis</p>
-
-<h2 id="뉴스--릴리즈">뉴스 &amp; 릴리즈</h2>
-
-<h3 id="1-rust-11001-포인트-릴리스-발표">1. <a href="https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/">Rust 1.100.1 포인트 릴리스 발표</a></h3>
-<p><strong>출처</strong>: Rust Blog · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: Rust 팀이 프로그래밍 언어 Rust의 새로운 포인트 릴리스 버전 1.100.1을 공개했습니다. 이번 릴리스는 일부 타입이 Iterator 구현으로 인식되지 않는 회귀 버그를 수정했으며, 1.100.0에서의 불안정한 const Iterator 버전 변경사항을 되돌렸습니다. 사용자는 rustup을 통해 간단하게 최신 버전으로 업데이트할 수 있습니다.</p>
-
-<p><strong>English Summary</strong>: The Rust team released version 1.100.1, a point release fixing a regression where some types were not recognized as implementing Iterator. The release reverted a change to the unstable const Iterator from version 1.100.0 that prevented valid Iterator implementations from being recognized. Users can easily update via rustup.</p>
-
-<p><strong>핵심 키워드</strong>: Rust Team, Rust 1.100.1, Iterator, rustup</p>
-
-<h2 id="커뮤니티">커뮤니티</h2>
-
-<h3 id="1-멱등성-있는-발행-작업-구현-방법">1. <a href="https://dev.to/devnote2319/idempotent-publishing-jobs-oz8i8-3cg">멱등성 있는 발행 작업 구현 방법</a></h3>
-<p><strong>출처</strong>: Dev.to Backend · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 각 발행 작업에 고유 ID와 상태 머신(queued, running, retry, published)을 부여하여 멱등성을 확보하는 방법을 설명한다. 작업 ID로 중복을 제거한 후 발행 기록을 작성함으로써 안정적인 메시지 발행을 보장한다. 분산 시스템에서 중복 발행 방지와 데이터 일관성 유지를 위한 실용적 패턴이다.</p>
-
-<p><strong>English Summary</strong>: This article describes implementing idempotent publishing jobs by assigning each job a unique ID and a state machine with states: queued, running, retry, and published. The approach deduplicates jobs by ID before writing publication records, ensuring reliable message publishing in distributed systems.</p>
-
-<p><strong>핵심 키워드</strong>: idempotent jobs, state machine, deduplication, publishing architecture</p>
-
-<h3 id="2-bigint-재고-수량을-명시적-json-계약으로-직렬화하기">2. <a href="https://dev.to/tom_8d160ea57bf5c0395981d/serialize-bigint-stock-quantities-with-an-explicit-json-contract-1847">BigInt 재고 수량을 명시적 JSON 계약으로 직렬화하기</a></h3>
-<p><strong>출처</strong>: Dev.to Backend · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: JSON.stringify()는 BigInt 값을 직접 직렬화할 수 없어 TypeError를 발생시킨다. 재고 계산에서 BigInt를 사용할 때는 다른 서비스로 전송하기 전에 명시적인 JSON 계약을 정의해야 한다. 이 글은 내부 필드를 nonnegative bigint로 유지하면서 JSON 계약에서는 십진 문자열로 표현하는 방법을 제시한다.</p>
-
-<p><strong>English Summary</strong>: JSON.stringify() throws a TypeError when serializing BigInt values. When stock calculations use BigInt, developers must define an explicit JSON contract that converts BigInt to a decimal string before sending data to other services. This prevents loss of precision and ensures deliberate choices about wire format representation.</p>
-
-<p><strong>핵심 키워드</strong>: JSON.stringify(), BigInt, YX Fulfillment, Shopify, decimal-string serialization</p>
-
-<h3 id="3-클라우드-스토리지-cors-테넌트-격리를-고려한-브라우저-직접-업로드">3. <a href="https://dev.to/norbertchristensen3183/cloud-storage-cors-support-direct-browser-uploads-with-tenant-isolated-snapshot-restore-p6h">클라우드 스토리지 CORS: 테넌트 격리를 고려한 브라우저 직접 업로드</a></h3>
-<p><strong>출처</strong>: Dev.to Backend · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 클라우드 스토리지에서 CORS를 통한 브라우저 직접 업로드 시 테넌트 격리가 핵심 설계 요소임을 설명한다. 개발자는 객체 키, 인증, 복원 트랜잭션, 감사 기록에 테넌트 경계를 포함시켜야 하며, 동시 요청 처리 시 idempotency 검증과 카탈로그 행 확인을 통해 테넌트 간 무단 접근을 방지해야 한다.</p>
-
-<p><strong>English Summary</strong>: This article discusses how to implement secure cloud storage CORS uploads with tenant isolation as a critical design consideration. Developers must enforce tenant boundaries across object keys, authorization checks, restoration transactions, and audit logs, while handling concurrent requests with idempotency guarantees and proper state verification to prevent cross-tenant access.</p>
-
-<p><strong>핵심 키워드</strong>: CORS, tenant isolation, cloud storage, object authorization, snapshot restore</p>
-
-<h3 id="4-nodejs-pdf-작업-상태-폴링-백오프-타임아웃-감시-경계">4. <a href="https://dev.to/demetriusreed2163/pdf-job-status-polling-nodejs-backoff-timeout-and-3-audit-boundaries-30aj">Node.js PDF 작업 상태 폴링: 백오프, 타임아웃, 감시 경계</a></h3>
-<p><strong>출처</strong>: Dev.to Backend · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: Node.js에서 PDF 생성 작업을 폴링할 때 지수 백오프와 고정 마감시간을 사용하여 무한 대기를 방지하고, 완료/실패/타임아웃 상태를 기록하는 방법을 설명합니다. 헬스케어 서비스의 동의 서명 처리 시 요청 핸들러가 무한정 대기하지 않도록 하고, 실제 경과 시간 데이터를 바탕으로 마감시간을 결정해야 합니다. Infrai의 REST API를 활용한 비동기 PDF 처리와 감시 경계(signing provider, data lifecycle)를 통합하는 아키텍처를 제시합니다.</p>
-
-<p><strong>English Summary</strong>: This article explains how to implement PDF job status polling in Node.js using exponential backoff and fixed deadlines to prevent infinite waits. It emphasizes recording actual completion times to determine realistic timeouts and discusses three audit boundaries in healthtech: polling control, signing provider evidence, and data lifecycle management.</p>
-
-<p><strong>핵심 키워드</strong>: Node.js, Express, Infrai, PDF generation, exponential backoff, consent signature</p>
-
-<h3 id="5-morpho-api를-통한-vault-apy-및-할당-데이터-조회-방법">5. <a href="https://dev.to/kendra_koepp/how-to-get-vault-apy-and-allocation-data-from-the-morpho-api-33kh">Morpho API를 통한 Vault APY 및 할당 데이터 조회 방법</a></h3>
-<p><strong>출처</strong>: Dev.to Backend · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 본 문서는 Morpho GraphQL API를 활용하여 Vault V1의 APY(연간 수익률)와 시장 할당 데이터를 조회하는 방법을 설명합니다. POST 요청을 통해 단일 쿼리로 vault 주소와 chain ID를 전달하면 기본 APY, 보상 및 수수료를 포함한 순 APY, 그리고 각 시장별 할당 상세 정보를 얻을 수 있습니다. 반환된 데이터의 비율은 소수점 형식(예: 0.05 = 5%)으로 처리됩니다.</p>
-
-<p><strong>English Summary</strong>: This tutorial demonstrates how to retrieve Vault V1’s APY and market allocation data using Morpho’s GraphQL API with a single POST request. Developers can query vault metrics including base APY, net APY (including rewards and fees), and detailed market allocation information by passing the vault address and EVM chain ID as variables to Morpho’s public GraphQL endpoint.</p>
-
-<p><strong>핵심 키워드</strong>: Morpho, GraphQL API, Vault V1, APY, EVM chain</p>
-
-<h3 id="6-nodejs-sms-otp-로그인-상태-저장-방식이-상태-비저장-방식을-이기는-이유">6. <a href="https://dev.to/syltharwave2946/nodejs-sms-otp-login-backend-stateful-beats-stateless-for-code-retry-fap">Node.js SMS OTP 로그인: 상태 저장 방식이 상태 비저장 방식을 이기는 이유</a></h3>
-<p><strong>출처</strong>: Dev.to Backend · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 고객 지원 백엔드에서 SMS OTP 로그인 보안을 위해 상태 저장 방식(stateful)이 상태 비저장 방식(stateless)보다 우월함을 설명한다. 원자적 챌린지 레코드를 사용하면 코드 소비, 실패 시도, 재시도 대기시간을 한 곳에서 강제할 수 있으며, 서명된 토큰만으로는 동시 요청 간 조정이 불가능하다. NIST SP 800-63B 규정을 준수하면서 인증 결과와 비즈니스 트랜잭션의 경계를 명확히 유지해야 한다.</p>
-
-<p><strong>English Summary</strong>: For Node.js SMS OTP login backends, stateful persistence with atomic challenge records outperforms stateless tokens for enforcing code consumption, retry limits, and preventing concurrent request conflicts. This approach aligns with NIST SP 800-63B requirements and ensures authentication decisions remain separate from business operations like order receipts or alert delivery.</p>
-
-<p><strong>핵심 키워드</strong>: Node.js, SMS OTP, NIST SP 800-63B, stateful vs stateless, challenge record</p>
-
-<h3 id="7-fastapi-프리랜서-개발-서비스-광고">7. <a href="https://dev.to/bi_quang_f7db903e86c1505/offering-fastapi-freelance-development-services-immediate-delivery-8c">FastAPI 프리랜서 개발 서비스 광고</a></h3>
-<p><strong>출처</strong>: Dev.to Backend · <strong>중요도</strong>: 낮음</p>
-
-<p><strong>한국어 요약</strong>: 개발자가 FastAPI를 이용한 백엔드 개발 서비스를 홍보하는 광고 글입니다. RESTful API 설계, 데이터베이스 통합, 인증, 배포 등을 제공하며 소규모 프로젝트당 100 USD의 가격을 책정했습니다. PayPal, Skrill, 암호화폐 등 다양한 결제 방식을 제시하고 있습니다.</p>
-
-<p><strong>English Summary</strong>: A freelance service advertisement offering FastAPI backend development services. The developer provides end-to-end API setup, database integration, authentication, and deployment at $100 USD per small-to-medium project. Payment options include PayPal, Skrill, and cryptocurrency.</p>
-
-<p><strong>핵심 키워드</strong>: FastAPI, RESTful API, PayPal, Skrill, Cryptocurrency</p>
-
-<h3 id="8-sms-알림과-배송-상태-추적-보고서-템플릿-소유권-관리">8. <a href="https://dev.to/magnusnilsson2124/sms-event-notification-alerts-report-delivery-status-polling-and-template-ownership-3b3f">SMS 알림과 배송 상태 추적: 보고서 템플릿 소유권 관리</a></h3>
-<p><strong>출처</strong>: Dev.to Backend · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 고객 지원 보고서 전송 시 SMS 이벤트 알림을 활용하되, 배송 상태 추적을 통해 긴급 후속조치를 관리해야 한다. 국가별 규정, 속도 제한, 고객 데이터 보호 정책은 애플리케이션 단에서 처리하고, 배송 영수증만으로는 고객 보고서 공개 권한을 보장할 수 없다. Infrai 같은 REST API를 활용하여 SMS 알림과 배송 조정 기능을 최소화된 형태로 구현할 수 있다.</p>
-
-<p><strong>English Summary</strong>: Organizations should use SMS event notification alerts with delivery status polling for urgent follow-ups while keeping customer report data and country guardrails managed within the application layer. A delivery receipt does not establish permission to disclose sensitive customer information. The article recommends using minimal REST APIs like Infrai for SMS reconciliation without requiring additional SDKs.</p>
-
-<p><strong>핵심 키워드</strong>: Infrai, SMS notifications, delivery status polling, REST API, customer support, data privacy</p>
-
-<h3 id="9-edge-signals-158건-결제-거래-공개-증명">9. <a href="https://dev.to/konstantinbozukov/anyone-can-recount-these-158-payments-3gh9">Edge Signals, 158건 결제 거래 공개 증명</a></h3>
-<p><strong>출처</strong>: Dev.to API · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: Edge Signals는 Base 블록체인 위에서 운영하는 소규모 유료 API 서비스의 투명성을 위해 공개 증명 파일을 발표했습니다. 2026년 8월 9일부터 11월 18일까지 37개의 서로 다른 지갑으로부터 158건의 결제(총 0.269 USDC)를 기록했으며, 모든 데이터는 블록체인에서 독립적으로 검증 가능합니다. 대부분의 결제는 $0.001 규모였으며, 반복 결제 고객 17명이 전체 거래의 87%를 차지했습니다.</p>
-
-<p><strong>English Summary</strong>: Edge Signals published a public proof file documenting 158 cryptocurrency payments totaling 0.269 USDC across 37 unique wallets on Base blockchain from August-November 2026. The transparent on-chain data can be independently verified by anyone, demonstrating accountability for x402 HTTP payment API usage, with most transactions being microtransactions of $0.001.</p>
-
-<p><strong>핵심 키워드</strong>: Edge Signals, Base blockchain, USDC, x402, Romeo Reynolds</p>
-
-<h3 id="10-instagram-dm-예약-기능-api와-앱의-차이점-완벽-정리">10. <a href="https://dev.to/peter11241342/can-you-schedule-instagram-dms-what-the-api-actually-allows-2026-1nd7">Instagram DM 예약 기능: API와 앱의 차이점 완벽 정리</a></h3>
-<p><strong>출처</strong>: Dev.to API · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: Instagram은 앱 내에서 텍스트 DM을 최대 29일 뒤까지 예약할 수 있지만, 자동화 도구나 API를 통한 예약 발송은 불가능하다. 이 글은 Instagram 공식 앱의 기능과 API 제한사항의 차이를 명확히 하여 개발자들이 실제로 구현 가능한 범위를 이해하도록 돕는다.</p>
-
-<p><strong>English Summary</strong>: Instagram allows manual DM scheduling within its app for text-only messages up to 29 days in advance (mobile only), but automation tools and APIs cannot schedule messages. This article clarifies the distinction between what Instagram’s native app permits versus what developers can actually build using the API.</p>
-
-<p><strong>핵심 키워드</strong>: Instagram, DM API, message scheduling, mobile platform</p>
-
-<h3 id="11-무한-스크롤의-페이지네이션-버그-중복과-누락-문제">11. <a href="https://dev.to/minpin_proxy/the-same-item-shows-up-twice-in-the-feed-and-another-one-never-shows-up-pagination-bugs-in-5h00">무한 스크롤의 페이지네이션 버그: 중복과 누락 문제</a></h3>
-<p><strong>출처</strong>: Dev.to API · <strong>중요도</strong>: 높음</p>
-
-<p><strong>한국어 요약</strong>: 무한 스크롤 기능에서 같은 항목이 중복 표시되거나 존재하는 항목이 나타나지 않는 버그는 주로 페이지네이션 방식의 문제에서 비롯된다. Offset 기반 페이지네이션은 데이터 추가/삭제 시 위치가 변경되어 중복이나 누락을 야기하며, 고유하지 않은 정렬 기준도 불안정성을 초래한다. 개발자는 고유한 tie-breaker를 추가하여 안정적인 페이지네이션을 구현해야 한다.</p>
-
-<p><strong>English Summary</strong>: Pagination bugs in infinite scroll—where items appear twice or never show—are caused by offset-based pagination schemes that shift when data changes during scrolling. When new items are added or deleted between page loads, positions change, causing duplicates or missing items. Using unique sort criteria and proper tie-breakers prevents these issues.</p>
-
-<p><strong>핵심 키워드</strong>: offset-pagination, cursor-pagination, tie-breaker, timestamp-sorting</p>
-
-<h3 id="12-forexfactory-경제-캘린더-스크래퍼-jsoncsv-데이터-추출-가이드">12. <a href="https://dev.to/voiddo/forexfactory-economic-calendar-scraper-how-to-get-the-data-as-json-or-csv-python-api-no-code-4e3c">ForexFactory 경제 캘린더 스크래퍼: JSON/CSV 데이터 추출 가이드</a></h3>
-<p><strong>출처</strong>: Dev.to API · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 이 튜토리얼은 Apify Store의 ForexFactory 경제 캘린더 스크래퍼를 이용해 경제 지표 데이터를 추출하는 방법을 설명합니다. 날짜, 시간, 통화, 영향도, 이벤트명, 실제값, 예상값, 이전값 등의 데이터를 JSON, CSV, Excel, HTML 형식으로 다운로드하거나 API를 통해 조회할 수 있습니다. Python과 cURL을 이용한 호출 방법도 포함되어 있습니다.</p>
-
-<p><strong>English Summary</strong>: This tutorial demonstrates how to scrape ForexFactory’s economic calendar data using Apify’s no-code Actor, extracting structured information including date, time, currency, impact level, event name, and actual/forecast/previous values. The data can be exported as JSON, CSV, Excel, or HTML, and accessed via API using Python or cURL.</p>
-
-<p><strong>핵심 키워드</strong>: ForexFactory, Apify Store, Economic Calendar, JSON, CSV</p>
-
-<h3 id="13-ai-비디오-생성의-비용-최적화-요청별-라우팅-전략">13. <a href="https://dev.to/xiao_lin_d3a217fb49d23f1b/cost-aware-routing-for-ai-video-pick-the-right-upstream-per-request-53pl">AI 비디오 생성의 비용 최적화: 요청별 라우팅 전략</a></h3>
-<p><strong>출처</strong>: Dev.to API · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: AI 비디오 생성 시 모든 작업이 고가의 모델을 필요로 하지 않는다는 점에서 출발한 비용 인식형 라우팅 패턴을 제시합니다. 각 라우트에 가격대와 기능 집합을 태깅하고, 호출자의 의도(초안 vs 최종본, 해상도, 길이)에 따라 요구사항을 만족하는 가장 저렴한 라우트를 자동 선택합니다. 선택된 라우트가 실패할 경우 더 비싼 대체 라우트로 빠르게 장애 조치하며, 명확한 청구와 안정성을 동시에 보장합니다.</p>
-
-<p><strong>English Summary</strong>: The article presents a cost-aware routing pattern for AI video generation that automatically selects the cheapest upstream model capable of meeting each request’s requirements. By tagging routes with pricing tiers and capability sets, then intelligently falling back to higher-cost alternatives on failure, the approach balances cost savings with reliability and user experience.</p>
-
-<p><strong>핵심 키워드</strong>: cost-aware routing, AI video generation, multi-tier routing, idempotency, failover strategy</p>
-
-<h3 id="14-python으로-youtube-자막에서-타임스탬프-기반-faq-팩-만들기">14. <a href="https://dev.to/openany/build-a-timestamped-faq-pack-from-youtube-captions-in-python-3ggp">Python으로 YouTube 자막에서 타임스탬프 기반 FAQ 팩 만들기</a></h3>
-<p><strong>출처</strong>: Dev.to API · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 이 튜토리얼은 YouTube URL에서 자막을 추출하여 OpenAny API를 통해 로컬 Python 패키지로 처리하고, 챕터, FAQ 후보, 팩트체크 테이블을 타임스탐프(t= 파라미터)와 함께 생성하는 방법을 설명한다. OpenAny는 여러 API와 모델을 단일 키로 통합하는 액세스 레이어로, 개발자가 각 벤더마다 계정을 개설할 필요 없이 종량제 방식으로 이용할 수 있다. 개발자는 자막이 null이거나 저작권이 미확인된 경우 중단하고, 검토와 패키징은 로컬에서 수행해야 한다.</p>
-
-<p><strong>English Summary</strong>: This tutorial demonstrates building a timestamped FAQ from YouTube captions using Python and the OpenAny API, which provides unified access to multiple APIs (search, captions, models) through a single key with pay-per-call pricing. The workflow generates chapters, FAQ candidates, and fact-check tables all linked with timestamps, keeping review and packaging local rather than using hosted services. OpenAny offers a $0.10 signup credit for new verified accounts and serves as an access layer rather than a final delivery platform.</p>
-
-<p><strong>핵심 키워드</strong>: OpenAny, YouTube API, Python, Dev.to</p>]]></content><author><name></name></author><category term="backend" /><category term="API" /><category term="API analysis" /><category term="API design" /><category term="API limitations" /><category term="API-design" /><category term="Asynchronous job handling" /><category term="Base chain" /><category term="BigInt" /><category term="CI/CD" /><category term="CORS" /><category term="DM scheduling" /><category term="DeFi" /><category term="Exponential backoff" /><category term="ForexFactory" /><category term="GraphQL" /><category term="Instagram API" /><category term="Iterator" /><category term="JSON serialization" /><category term="Morpho" /><category term="Node.js" /><summary type="html"><![CDATA[수집 시각: 2026-11-28 03:21 UTC 총 18건]]></summary></entry><entry><title type="html">2026-11-28 뷰티 데일리 브리핑</title><link href="https://jeonggeunjo.github.io/AI-NEWS/beauty/2026/11/28/beauty-daily.html" rel="alternate" type="text/html" title="2026-11-28 뷰티 데일리 브리핑" /><published>2026-11-28T00:07:00+09:00</published><updated>2026-11-28T00:07:00+09:00</updated><id>https://jeonggeunjo.github.io/AI-NEWS/beauty/2026/11/28/beauty-daily</id><content type="html" xml:base="https://jeonggeunjo.github.io/AI-NEWS/beauty/2026/11/28/beauty-daily.html"><![CDATA[<blockquote>
-  <table>
-    <tbody>
-      <tr>
-        <td>수집 시각: 2026-11-28 03:25 UTC</td>
-        <td>총 23건</td>
-      </tr>
-    </tbody>
-  </table>
-</blockquote>
-
-<h2 id="k-뷰티-스킨케어">K-뷰티 스킨케어</h2>
-
-<h3 id="1-한국-6년-연속-몽골-최대-화장품-수입국k-뷰티의-새로운-시장">1. <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0Y3kwQ3c0YWNBbWxtOWxSRW1STDJHRG9BLVowRVhJTjFvSU9NWkpYU3NZbV9NYU1FRnUtc1ZTdG9UUGZOQ3lySk1nX3I4d3d1Q2plLUNkdE1lcTVKZGhjcHNqMzVjWUcx?oc=5">한국, 6년 연속 몽골 최대 화장품 수입국…K-뷰티의 새로운 시장</a></h3>
-<p><strong>출처</strong>: Google 뉴스 (K뷰티) · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 한국이 6년 연속으로 몽골의 최대 화장품 수입국 지위를 유지하고 있으며, K-뷰티 업계가 몽골을 새로운 성장 시장으로 주목하고 있다. 한국 화장품의 품질과 혁신이 몽골 소비자들에게 높은 평가를 받으면서 수출이 지속적으로 증가하고 있다. 몽골은 아시아 태평양 지역에서 K-뷰티 확대 전략의 중요한 거점이 되고 있다.</p>
-
-<p><strong>English Summary</strong>: South Korea has maintained its position as Mongolia’s largest cosmetics supplier for six consecutive years, with the K-beauty industry increasingly focusing on Mongolia as a strategic growth market. Korean beauty products have gained significant consumer preference in Mongolia, driving continued export growth. Mongolia represents a key market opportunity for K-beauty expansion in the Asia-Pacific region.</p>
-
-<p><strong>핵심 키워드</strong>: South Korea, Mongolia, K-beauty industry, cosmetics market</p>
-
-<h3 id="2-블랙프라이데이-휩쓴-k뷰티-화장품-주가-저평가-반등-시작">2. <a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE1laWxCamszUDVxN2F6X1ZvSFUydFRuQXFneVZUYVdOQy0zSVVERTltcFVNdmhQN29aRTQ5b1BZZGNBZlZWWEltU0phdEktRWxoVUk3SQ?oc=5">블랙프라이데이 휩쓴 K뷰티, 화장품 주가 저평가 반등 시작</a></h3>
-<p><strong>출처</strong>: Google 뉴스 (K뷰티) · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: K뷰티 제품들이 블랙프라이데이 차트에서 주도적인 성과를 보이면서 화장품 업계의 ‘피크아웃’ 우려를 불식시키고 있다. 지난 저평가 국면에서 벗어나 화장품 관련 주식들의 본격적인 가치 회복이 시작되고 있으며, 한국 뷰티 시장의 강한 소비 수요가 확인되고 있다.</p>
-
-<p><strong>English Summary</strong>: K-beauty products dominated Black Friday charts, dispelling concerns about peak-out in the beauty sector. Korean cosmetics stocks are showing signs of recovery from previous undervaluation, driven by strong consumer demand during the shopping season.</p>
-
-<p><strong>핵심 키워드</strong>: K-beauty industry, Korean cosmetics companies, Black Friday, stock market</p>
-
-<h3 id="3-모나미동원kcc-등-전통기업의-k뷰티-시장-진출">3. <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTFB1QTlPOG1kNU1hV2N4ajZaRktOV1Q2Ukx6SV80czZXRWw2NUp2ZS1tYmRJSmQ0anpUdkp3RUYzZnJxRW1XaERrbmtnOEF2ZVl0QXNNWHMzQWVNcU5nNUROeHY4YTRwMXFmQnc?oc=5">모나미·동원·KCC 등 전통기업의 K뷰티 시장 진출</a></h3>
-<p><strong>출처</strong>: Google 뉴스 (K뷰티) · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 문구회사 모나미, 식품기업 동원, 화학회사 KCC 등 비뷰티 전통기업들이 K뷰티 시장에 본격 진출하고 있다. 이들은 자사의 기술력과 유통망을 활용해 뷰티 브랜드를 출시했으나, 업계 관계자들은 초기 수주 이후 지속적인 주문 확보가 가장 중요한 과제라고 지적하고 있다.</p>
-
-<p><strong>English Summary</strong>: Traditional Korean companies including stationery maker Monami, food company Dongwon, and chemical company KCC are entering the K-beauty market by leveraging their existing technology and distribution networks. Industry experts highlight that while initial orders have been secured, sustaining repeat orders remains the critical challenge for these newcomers.</p>
-
-<p><strong>핵심 키워드</strong>: 모나미, 동원, KCC, K뷰티</p>
-
-<h3 id="4-코스맥스-월-생산-1억개-달성으로-k-뷰티-공급망-강화">4. <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTFA5WjJMYlA1YUVvbVFQTWxCbWVOd0pxLWotS1JQSktLdVB1dS03RTVveG9xTHBOYTJIVUw0Y0I0SGY1Rm9sc3p1QjhjNGxNcFAzTFNPaERINEpaZDg4MmJSS2FqYWcyWXFCY1JFMGN4ejFvcXM?oc=5">코스맥스, 월 생산 1억개 달성으로 K-뷰티 공급망 강화</a></h3>
-<p><strong>출처</strong>: Google 뉴스 (K뷰티) · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 화장품 제조 기업 코스맥스가 월간 생산량 1억 개 돌파를 달성했다고 발표했다. 이는 K-뷰티 산업의 공급망 확대 및 생산 역량 강화를 의미하며, 국내 화장품 기업들의 글로벌 경쟁력 제고에 기여할 것으로 예상된다. 코스맥스는 한국 화장품 산업의 주요 위탁제조생산(OEM/ODM) 기업으로서 K-뷰티 수출 확대에 중추적 역할을 하고 있다.</p>
-
-<p><strong>English Summary</strong>: Cosmax, a major Korean cosmetics manufacturer, has surpassed monthly production of 100 million units, strengthening the K-beauty supply chain. This milestone demonstrates increased production capacity and reinforces Korea’s competitive position in the global cosmetics market. The achievement highlights the critical role of OEM/ODM manufacturers in supporting K-beauty exports.</p>
-
-<p><strong>핵심 키워드</strong>: 코스맥스 (Cosmax), K-뷰티 산업, 화장품</p>
-
-<h3 id="5-k-뷰티-화장품-수출-1365억-달러-소비재-수출의-48-차지">5. <a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMX01XVkJZTzg3eklXeXdiQUpzbVdHRUR3c1plVktQYXFGdFJGSTlCMWpmWFUtbmVPbnZSaGd6dGliOUd0cGhoZWl2dEFLazl6Q0JVOXV3cndvQXNPdTNMbE5R?oc=5">K-뷰티 화장품 수출 136.5억 달러, 소비재 수출의 48% 차지</a></h3>
-<p><strong>출처</strong>: Google 뉴스 (K뷰티) · <strong>중요도</strong>: 높음</p>
-
-<p><strong>한국어 요약</strong>: 한국 화장품 수출이 136.5억 달러를 기록하며 전년 대비 35% 증가했다. K-소비재 전체 수출에서 화장품이 차지하는 비중이 48%로 가장 큰 비중을 차지하고 있다. 이는 한국 뷰티 산업의 글로벌 경쟁력과 성장세를 보여주는 주요 지표이다.</p>
-
-<p><strong>English Summary</strong>: South Korean cosmetics exports reached $13.65 billion, representing a 35% year-over-year increase. Beauty products now account for 48% of Korea’s total consumer goods exports, demonstrating the significant role of the K-beauty industry in the nation’s export economy.</p>
-
-<p><strong>핵심 키워드</strong>: K-beauty, Korean cosmetics, export data</p>
-
-<h3 id="6-한국-뷰티-미국-시장-석권-돈은-양-끝에-중간-브랜드는-사라진다">6. <a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE4teXZyeEZlVmo5NmdiY0Z1SFh1bWs3aXE0WE5aZVBhVDhxS00yVXpmaEZpNkwyLU9VMmsybzY3MFFLTVNfZlJ4Rzg0ZzhEZ0RGOVIxLVRmMUlOTTg?oc=5">한국 뷰티, 미국 시장 석권: 돈은 양 끝에, 중간 브랜드는 사라진다</a></h3>
-<p><strong>출처</strong>: Google News (K-beauty Skincare) · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 한국 뷰티 제품이 미국 시장에서 큰 인기를 얻고 있는 가운데, 업계 전문가 한 샤오는 수익 구조가 양극화되고 있다고 분석했다. 대형 유통사와 소비자 양쪽에 직접 접근하는 채널에서 돈이 모이고 있으며, 중간 규모 브랜드들은 경쟁력을 잃고 있는 추세를 지적했다.</p>
-
-<p><strong>English Summary</strong>: Korean beauty products are gaining significant traction in the American market. Industry expert Han Xiao argues that profit concentration is shifting to both ends of the supply chain—direct consumer channels and major distributors—while mid-tier brands face declining competitiveness.</p>
-
-<p><strong>핵심 키워드</strong>: Han Xiao, Korean beauty brands, American market, BigGo Finance</p>
-
-<h3 id="7-블랙프라이데이-k-뷰티-할인-판매-공식-시작">7. <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxNMHNfOFV3ck5IYmZOUjI0amFKN0RrVWVDc1RUTmNCbHh0NEJxTlNtaHpRYnlUZVZlcHAzMGJ2a2dIb0VSeHc4SlBEMGVQVVJiazUyVmgtbnVIczBRWF9kVlZEa0ViT0g5ODdkUkgxQmwydjQxQV9SSERDUGVLa3JuV2lCb0V5d2dxYkZ6OEQta0FMY3JobEdVdzV2dDFlNHJrWUE?oc=5">블랙프라이데이 K-뷰티 할인 판매 공식 시작</a></h3>
-<p><strong>출처</strong>: Google News (K-beauty Skincare) · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 블랙프라이데이 기간 동안 K-뷰티 제품들의 할인 판매가 공식적으로 시작되었다. 마리클레르는 소비자들을 위한 K-뷰티 거래 정보를 제공하고 있다. 이는 한국 뷰티 브랜드들의 북미 시장 확대를 보여주는 사례이다.</p>
-
-<p><strong>English Summary</strong>: K-beauty skincare deals and promotions have officially launched for Black Friday. Marie Claire provides coverage of discounts on Korean beauty products available during the shopping event. This highlights the growing popularity and market presence of K-beauty brands in Western markets.</p>
-
-<p><strong>핵심 키워드</strong>: K-beauty brands, Marie Claire, Black Friday, skincare products</p>
-
-<h3 id="8-k-뷰티-대형사-apr-닥터-멜락신-운영사-2억9천만-달러-인수">8. <a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE03Z2p6MUZaU0VDRDNXbEVqNEloR253MUJFSGRLU1p0b3doUzV0Z1NWaXJSZ1ZBUmV5WEVGeXc3c2gtYVV4RFl0bm1KQzJpYnVFV0tWdmg5QTlGUEFyQVZZT2lvVTIwMlNTZ2JoeDhYclAxeE1PSVE?oc=5">K-뷰티 대형사 APR, 닥터 멜락신 운영사 2억9천만 달러 인수</a></h3>
-<p><strong>출처</strong>: Google News (K-beauty Skincare) · <strong>중요도</strong>: 높음</p>
-
-<p><strong>한국어 요약</strong>: K-뷰티 거대 기업 APR이 Dr. Melaxin의 운영사를 약 2억 9천만 달러에 인수한다고 발표했습니다. 이 인수는 APR의 스킨케어 포트폴리오 확대 전략의 일환입니다. 소식에 따라 APR의 주가가 상승하며 시장의 긍정적인 반응을 보였습니다.</p>
-
-<p><strong>English Summary</strong>: K-beauty giant APR announced the acquisition of Dr. Melaxin’s operator for approximately $290 million, expanding its skincare product portfolio. The announcement triggered a rally in APR’s share price, reflecting positive market sentiment toward the strategic acquisition.</p>
-
-<p><strong>핵심 키워드</strong>: APR, Dr. Melaxin, K-beauty</p>
-
-<h3 id="9-k-뷰티-블랙프라이데이-할인-이벤트-계속-확대">9. <a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxOTVpMTVZqeGRaLUlQN2hzSGEwS2lKRmh0NG54MGRpSnU4V1RiM05lOE55bU1jUlM4d2c2UGM3MXl0M1B6VHR6SVg2d3JpOTNVWUI5eEZ4V3k2c294RmFZRzF5UzlhOG1xU0YyMVVZOE54OEdJbUNNT3lqOVZTcUpNNkJkSQ?oc=5">K-뷰티 블랙프라이데이 할인 이벤트 계속 확대</a></h3>
-<p><strong>출처</strong>: Google News (K-beauty Skincare) · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 미국 뷰티 매거진 Allure에서 K-뷰티 제품의 블랙프라이데이 할인 행사가 지속적으로 확대되고 있다고 보도했습니다. 한국 스킨케어 브랜드들의 미국 시장 진출과 판촉 활동이 활발해지고 있으며, 소비자들이 K-뷰티 제품에 대한 관심을 보이고 있습니다. 이는 K-뷰티 산업의 글로벌 성장 추세를 반영하는 사례입니다.</p>
-
-<p><strong>English Summary</strong>: Allure reports that K-Beauty Black Friday deals are expanding with increasingly attractive discounts. Korean skincare brands are actively promoting products in the U.S. market during the holiday shopping season, reflecting growing consumer interest in K-beauty skincare solutions.</p>
-
-<p><strong>핵심 키워드</strong>: Allure, K-Beauty brands, Black Friday, U.S. market</p>
-
-<h2 id="산업-동향">산업 동향</h2>
-
-<h3 id="1-대한화장품학회-생성형-ai-시대의-화장품-연구-성과-공유">1. <a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE0xdmlSb2lrd1dYVk9qcDV6UkhYSlJUM29GQllCZ2VLa2lkRFBoci1FOFo3SkNySlU2T3FnTkFPQU4wOHhfbjlXOGM0QUtQQno4T3B4SHFRcXp1c1hzcUM4blFVSQ?oc=5">대한화장품학회, 생성형 AI 시대의 화장품 연구 성과 공유</a></h3>
-<p><strong>출처</strong>: 코스인코리아 · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 대한화장품학회가 생성형 AI 시대에 맞춰 소재, 제형, AI, 임상, 피부 및 천연물 효능 기전 등 분과별 연구 성과를 공유했다. 화장품 개발의 주요 분야들에서 최신 연구 동향과 AI 기술의 활용을 중심으로 학술 발표가 이루어졌다. 이는 화장품 산업의 과학적 발전과 AI 기술 융합의 중요성을 강조하는 행사이다.</p>
-
-<p><strong>English Summary</strong>: The Korean Society of Cosmetic Scientists shared research achievements across multiple divisions including materials, formulations, AI, clinical studies, and skin/natural ingredient mechanisms in the generative AI era. The event highlighted the latest research trends and applications of AI technology in cosmetic development across different specialized fields.</p>
-
-<p><strong>핵심 키워드</strong>: 대한화장품학회, 생성형 AI, 화장품 소재, 제형, 임상, 천연물</p>
-
-<h3 id="2-2026년-11월-미용-신제품-7가지-출시-소식">2. <a href="https://cosmeticsbusiness.com/cb-picks-7-beauty-launches-nov26">2026년 11월 미용 신제품 7가지 출시 소식</a></h3>
-<p><strong>출처</strong>: Cosmetics Business · <strong>중요도</strong>: 낮음</p>
-
-<p><strong>한국어 요약</strong>: 뷰티 업계에서 11월 말 새로운 제품 출시가 이어지고 있다. 아이샤 커리의 스윗 줄리는 립 트리트먼트 신제품을, 미엘은 멜라닌 포커스 바디케어 컬렉션을 출시했다. 로디알은 하이드로겔 마스크로 핼 컬렉션을 확장했으며, 프러시는 윌리엄 모리스 앳 홈과 한정판 콜라보를 진행했다.</p>
-
-<p><strong>English Summary</strong>: Beauty brands are launching new products in late 2026 across fragrance, wellness, body care, and skincare categories. Notable launches include Mielle’s first body care collection (Daily Glow) formulated for melanin-rich skin, Sweet July’s new tinted lip treatments inspired by Jamaican heritage, and Rodial’s hydrogel mask expansion. Pricing ranges from $12.95 to $14.68.</p>
-
-<p><strong>핵심 키워드</strong>: Mielle, Sweet July, Ayesha Curry, Rodial, Fussy, William Morris At Home</p>
-
-<h2 id="트렌드">트렌드</h2>
-
-<h3 id="1-에이피알-김병훈-대표-美-닥터멜락신-도입으로-스킨케어-고도화">1. <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE9UYk04UDgwZjVkLVVXMHNWNEo1Nk5sU3F5Qi15V3JTdmVyUjVYeWdCc01xSm9xYmRBTTE0Z05QbUhtTjY0dTlNQmpORnhFUlVVTDRIcVY0X19Od2VYSTNfenJIR2hjYVREUFczSktjb3lhcknSAXdBVV95cUxQVndWSVRRNjQzVVhHN081eURfTTdNT3JIQ3pyd2R6ZW5nT1g4eEk0UWRrRzJhc3Z0ZVNVQWhNc1pUdmxIbUozYzFmWWtGdEUxdk9vSHJGeEwtZzBfa2FsUHcwa3ZHQ1Uyd1VudEpvbm1jSTdvUENIbw?oc=5">에이피알 김병훈 대표, 美 닥터멜락신 도입으로 스킨케어 고도화</a></h3>
-<p><strong>출처</strong>: Google 뉴스 (스킨케어) · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 에이피알의 김병훈 대표가 미국의 ‘닥터멜락신’ 제품을 도입하여 스킨케어 사업을 고도화하려고 나선다. 이는 한국 뷰티 기업이 글로벌 프리미엄 스킨케어 브랜드를 통해 제품 포트폴리오를 확대하는 전략이다. 닥터멜락신은 의약학 기반의 고기능성 스킨케어 제품으로 알려져 있다.</p>
-
-<p><strong>English Summary</strong>: Kim Byung-hoon, CEO of APR, is advancing the company’s skincare business by introducing the U.S. skincare brand ‘Dr. Melaxin.’ This strategic move aims to enhance APR’s product portfolio with premium, dermatology-backed skincare solutions. The expansion reflects the growing trend of Korean beauty companies acquiring or partnering with global skincare brands.</p>
-
-<p><strong>핵심 키워드</strong>: APR (에이피알), Kim Byung-hoon (김병훈), Dr. Melaxin (닥터멜락신)</p>
-
-<h3 id="2-네오팜-제로이드-no1-더마-클래스-출시-완료">2. <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE85WmlfVGo1MFVfSGJDWUdQdGRkM1c3UzBkZ2dwdWJ4R0pMZkFGWXAzRHU4dGxMbXpKMU5iMVBsVUs5Szd3YlkzWkprUV9RZUFiREJiTHdfdHpJTHV1b050bGhYZG5rZUFkLWpr?oc=5">네오팜, ‘제로이드 No.1 더마 클래스’ 출시 완료</a></h3>
-<p><strong>출처</strong>: Google 뉴스 (스킨케어) · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 네오팜이 피부과 의학 기반의 스킨케어 제품 ‘제로이드 No.1 더마 클래스’의 출시를 성공적으로 완료했다. 이 제품은 피부 장벽 강화와 민감한 피부 케어를 위한 더마톨로지 기반 솔루션으로 개발되었다. 네오팜의 고기능성 스킨케어 라인 확대 전략의 일환이다.</p>
-
-<p><strong>English Summary</strong>: Neopharm has successfully launched ‘Zeroid No.1 Derma Class,’ a dermatology-backed skincare product designed for sensitive skin and skin barrier reinforcement. The product launch represents the company’s expansion of its high-performance skincare line. This marks a significant addition to their K-beauty skincare portfolio.</p>
-
-<p><strong>핵심 키워드</strong>: 네오팜 (Neopharm), 제로이드 No.1 더마 클래스 (Zeroid No.1 Derma Class)</p>
-
-<h3 id="3-유어초이스-롯데홈쇼핑에서-세멘트-3d-풀페이스-크림-단독-론칭">3. <a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qZm1jVHR5V0IyMlZQM0lXTGFkQUZKVG9aZEZBLWdXY0VRRXAzVm1ZVlNMWEpJZi1NUWZyMHZ0R0djendvd3ZBaWhPa3VXRmZv?oc=5">유어초이스, 롯데홈쇼핑에서 ‘세멘트 3D 풀페이스 크림’ 단독 론칭</a></h3>
-<p><strong>출처</strong>: Google 뉴스 (스킨케어) · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 뷰티 브랜드 유어초이스가 롯데홈쇼핑을 통해 ‘세멘트 3D 풀페이스 크림’ 신제품을 단독 론칭했다. 이 제품은 3D 기술을 활용한 풀페이스 크림으로, 고급 스킨케어 시장에 새로운 옵션을 제시하고 있다. 홈쇼핑 채널을 통한 독점 판매로 소비자 접근성을 높였다.</p>
-
-<p><strong>English Summary</strong>: Beauty brand YourChoice launched its new ‘Cement 3D Full Face Cream’ exclusively through Lotte Home Shopping. The product utilizes 3D technology for facial treatment and represents an innovation in the premium skincare market. The exclusive home shopping channel distribution provides consumers with convenient access.</p>
-
-<p><strong>핵심 키워드</strong>: 유어초이스 (YourChoice), 롯데홈쇼핑 (Lotte Home Shopping), 세멘트 3D 풀페이스 크림</p>
-
-<h3 id="4-맥쿼리-색조스킨케어-통합-플랫폼으로-2500억-매출-달성">4. <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE45MVd4NHBXX1ZaVlU3aFd0SVR2RGZudktBaVhVUGhwNTA2QkVrblF5cDVzaTE1Sk5VN1lpcjYydnRna3RfN2I3SG5ydzVJZlZUdmJOQmc4N05JQQ?oc=5">맥쿼리, 색조·스킨케어 통합 플랫폼으로 2500억 매출 달성</a></h3>
-<p><strong>출처</strong>: Google 뉴스 (스킨케어) · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 맥쿼리가 색조 화장품과 스킨케어 제품을 하나의 플랫폼에서 통합 운영하며 2500억 원대 매출을 확보했다. 이는 뷰티 브랜드의 포트폴리오 다각화 전략으로, 색조와 스킨케어 고객층을 한 플랫폼에서 모두 수용하려는 시도이다. 뷰티 시장에서의 통합 판매 전략이 주목받고 있다.</p>
-
-<p><strong>English Summary</strong>: Macquarie has consolidated its color cosmetics and skincare product offerings under a single platform, achieving 250 billion won in revenue. This strategy integrates color cosmetics and skincare customer bases, representing a diversified portfolio approach in the beauty market.</p>
-
-<p><strong>핵심 키워드</strong>: Macquarie, 색조 화장품, 스킨케어, 플랫폼</p>
-
-<h3 id="5-구달-올리브영-어워즈-8년-연속-수상-및-청귤세럼-한정판-출시">5. <a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wNFJVVklKLXUybkkzYWE2NTVXWnBldG1DX3pmQnlUTktPeXdzS1AxZWY5VlQwMENEc2NmMzNpQVgwRWM1ZFVyRjEyRldpcEZWR0ZoY1lpeTBwNzVqZlQ2S1pubWk?oc=5">구달, 올리브영 어워즈 8년 연속 수상 및 청귤세럼 한정판 출시</a></h3>
-<p><strong>출처</strong>: Google 뉴스 (스킨케어) · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 한국 뷰티 브랜드 구달이 올리브영 어워즈에서 8년 연속 수상의 영예를 안았다. 이번 수상을 기념하여 인기 제품인 청귤세럼의 한정 기획세트를 새로이 출시한다. 이는 구달 브랜드의 지속적인 품질 인정과 소비자 신뢰를 반영하는 성과다.</p>
-
-<p><strong>English Summary</strong>: Korean skincare brand Gudhal has won the Olive Young Awards for eight consecutive years. The company is launching a limited edition set featuring its popular citron serum to commemorate this achievement. This recognition reflects the brand’s consistent quality and consumer trust in the K-beauty market.</p>
-
-<p><strong>핵심 키워드</strong>: 구달 (Gudhal), 올리브영 (Olive Young), 청귤세럼 (Citron Serum), 올리브영 어워즈</p>
-
-<h3 id="6-약국-뷰티-트렌드-시카-대신-pdrn리쥬란이-핫">6. <a href="https://news.google.com/rss/articles/CBMizgJBVV95cUxQUEM1ek9KU3ZPMFFTaTJrU2FUdmthczJ5Sms0TGl6Q2NadHdQRkNxODNZVXhmWTB6ZXh6RlRDYWkydDdYZzlSeDVDT0luUDRKUlF2NVNhd0toSGNJMW9KUTV6Y2FxdzZZMWxmRFRNeFE5NTlUMHNHTE5sRTN1dHFfS29uN0djanc4MWwzTEpYSzJqUm1JLUtxQ0tOcE5fNEE2WTZLbG1RWWxYZUR3UkdCTzl3MDd1Tm5TckNQbFhxSkZGLWpQSjFoVUNhZ25GTkI5UktUTmh2WWVMR1IyUUFTd2ZrdzJSd3h3b21GSkJjbHFFWGdXUDNveHUxSUI1MDlLSzY3N1F5YW9meUhxYWFwQ0dmclJFQVVMbHduY1FReWVZMU1Oa3FCU19fbExuS3RDdmtSc19Tek9TMUVnWXJMNml1RGRodERuejBJMVdR?oc=5">약국 뷰티 트렌드: 시카 대신 PDRN·리쥬란이 핫</a></h3>
-<p><strong>출처</strong>: Google 뉴스 (스킨케어) · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 서울의 홍대, 명동, 성수 지역에서 약국 기반의 뷰티 제품들이 큰 인기를 끌고 있다. 기존의 시카 성분 대신 PDRN과 리쥬란 같은 신규 성분이 주목받고 있으며, 이는 한국 뷰티 시장의 새로운 트렌드를 반영한다. 약국에서 구입할 수 있는 의약외품 및 화장품의 성분 혁신이 소비자들 사이에서 큰 반응을 얻고 있다.</p>
-
-<p><strong>English Summary</strong>: Part 2 of an Allure Korea article explores emerging pharmacy beauty trends in Seoul’s Hongdae, Myeongdong, and Seongsu districts. Rather than the previously popular cica ingredient, newer active ingredients like PDRN and Rejuran are gaining significant consumer attention. This reflects evolving Korean skincare market preferences and innovation in pharmacy-available beauty products.</p>
-
-<p><strong>핵심 키워드</strong>: Allure Korea, PDRN, Rejuran, Hongdae, Myeongdong, Seongsu, cica</p>
-
-<h3 id="7-겨울철-피부건조증-환자-12월-정점-보습습도-관리-필수">7. <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlTUlBOWVocGxzeWpDWXUxTjZKVTRpMnVmZmJ3ekVZYzVFOVJoNHlzNUJEcE54WGsyV1ZqbjZfallmSEtHdzFtTGYtNEpOb29tTHdZeE5pd3VXZ9IBWEFVX3lxTE10cjVyMThrQ1dmMGdZanUwMGNtalZyaVBnNzFUNlczeEVKbnR5ejNySDJqMW9rT21ycFYwU1ZFT0RMbDJkVE9ZNVM4UE4xbzJXMEZtal9LYVk?oc=5">겨울철 피부건조증 환자 12월 정점, 보습·습도 관리 필수</a></h3>
-<p><strong>출처</strong>: Google 뉴스 (피부 보습) · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 겨울철 피부건조증 환자가 12월에 최고조를 이루는 것으로 나타났다. 기사는 겨울철 급격한 기온 저하와 낮은 습도로 인한 피부 수분 손실이 주요 원인임을 설명한다. 전문가들은 적절한 보습제 사용과 실내 습도 관리를 통한 예방과 관리를 권장하고 있다.</p>
-
-<p><strong>English Summary</strong>: Winter dry skin cases peak in December due to cold temperatures and low humidity levels. The article highlights how seasonal changes cause increased moisture loss from the skin. Experts recommend prioritizing moisturization and indoor humidity management as primary prevention strategies.</p>
-
-<p><strong>핵심 키워드</strong>: December, winter, dry skin patients, dermatology</p>
-
-<h3 id="8-리얼베리어-익스트림-프로세라-크림-겨울-크림의-편견을-깨다">8. <a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTFA2bFNvbWR3NERKam1scFRxQlk0WlplaGtUWkozbnV5eXFfZ3FPNEJ6T2dnVC01SWtTbHMxcVpDNWNSZzl5NlVaTDR6QjA4UQ?oc=5">리얼베리어 익스트림 프로세라 크림, 겨울 크림의 편견을 깨다</a></h3>
-<p><strong>출처</strong>: Google 뉴스 (피부 보습) · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 리얼베리어의 ‘익스트림 프로세라 크림’이 겨울 크림이 무겁고 답답하다는 기존 편견을 깼다는 내용의 제품 리뷰 기사다. 해당 제품의 사용 경험과 특징을 소개하며 겨울 보습 크림의 새로운 기준을 제시한다.</p>
-
-<p><strong>English Summary</strong>: This article reviews Real Barrier’s ‘Extreme Procera Cream,’ challenging the common misconception that winter creams are heavy and suffocating. The piece highlights the product’s features and user experience, presenting a new standard for winter moisturizing creams.</p>
-
-<p><strong>핵심 키워드</strong>: Real Barrier, Extreme Procera Cream, Insight (인사이트)</p>
-
-<h3 id="9-보습크림-판매-상위-8개-브랜드-비교-분석">9. <a href="https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1RRWZXOHdJeDFJbUlvR0FGam5HMGJiNlhlYW5FOUlYZzRkbXBENFMtTlJReFJQZllsMXg3eXdsVURXTFE?oc=5">보습크림 판매 상위 8개 브랜드 비교 분석</a></h3>
-<p><strong>출처</strong>: Google 뉴스 (피부 보습) · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 주간현대에서 보습크림 시장의 상위 판매 브랜드 8종을 선정하여 수분 보유력과 수분 공급력을 비교 분석한 기사다. 각 제품의 보습 성능과 효과를 직접 테스트하여 소비자들이 자신의 피부 타입에 맞는 보습크림을 선택할 수 있도록 도움을 주고 있다.</p>
-
-<p><strong>English Summary</strong>: This article from Weekly Hyundai compares eight top-selling moisturizer brands, analyzing their ability to retain moisture and supply hydration. The piece provides direct product performance testing to help consumers choose moisturizers suited to their skin type.</p>
-
-<p><strong>핵심 키워드</strong>: 주간현대, 보습크림, 한국 뷰티 브랜드</p>
-
-<h3 id="10-영유아용-화장품-안전성-보고-556건-식약처-주의사항-발표">10. <a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE1TaFE2Y0QzUzhmTlZ1dTVlQThBZFY1MUlFZjNXUnFwaWFBdTdIbkhvVUJXZzd0clZ4eXdMWm12Z2IwTHduR25NbE9OcVVReDl2X19HeDlBMWZUTjJiSUZ6MVdR?oc=5">영유아용 화장품 안전성 보고 556건, 식약처 주의사항 발표</a></h3>
-<p><strong>출처</strong>: Google 뉴스 (화장품 성분) · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 식품의약품안전처가 영유아용 화장품과 관련하여 556건의 안전성 보고를 접수했다고 발표했습니다. 식약처는 해당 제품들의 사용 주의사항을 안내하며 소비자들의 안전한 사용을 당부하고 있습니다. 이는 민감한 영유아 피부를 보호하기 위한 규제 조치입니다.</p>
-
-<p><strong>English Summary</strong>: South Korea’s Ministry of Food and Drug Safety (MFDS) announced 556 safety reports related to infant and toddler cosmetic products. The agency has issued usage precautions and guidelines to ensure safe use of these products for vulnerable young children’s skin.</p>
-
-<p><strong>핵심 키워드</strong>: 식품의약품안전처 (MFDS), 영유아용 화장품, 안전성 보고</p>
-
-<h3 id="11-40대-이상-성숙한-피부를-위한-에디터-추천-뷰티-제품">11. <a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxNRzFsQWNCSzI0YXUta1UybmdRc2FfVE9KVTk1Y1RoNGN1Q0ZTUVduYU0wbk1iUWlvYXczTEhxSFM1OEsxR2FqZHJnbWUwVzVkY01IUXFPSTZ4U3VWYkoxd3pUaWtwWTQ2b1pVRk4wUUZsRmFzLXV6NnRaQXpjdDFtREQ2VQ?oc=5">40대 이상 성숙한 피부를 위한 에디터 추천 뷰티 제품</a></h3>
-<p><strong>출처</strong>: Allure Skincare · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: Allure 매거진이 선별한 40대 이상의 성숙한 피부를 위한 뷰티 제품들을 소개하는 기사입니다. 편집자들이 엄선한 고인기 제품들이 빠르게 판매되고 있으며, 성인 피부 관리에 최적화된 다양한 스킨케어 및 뷰티 아이템들을 추천하고 있습니다.</p>
-
-<p><strong>English Summary</strong>: Allure magazine presents a curated collection of editor-approved beauty and skincare products specifically designed for mature skin (40+). The featured products are experiencing strong sales and address various aging concerns including fine lines, skin firmness, and overall skin health.</p>
-
-<p><strong>핵심 키워드</strong>: Allure, mature beauty products, skincare</p>
-
-<h3 id="12-스킨수틱클스-제품-희귀-할인-놓치지-마세요">12. <a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxOZ29EYWVGS1ljZ3dGcDFVZ1dIQ3BTQWE2N3llbV9wc3Q2dHBXcEZaUFRJSlkxNHlNTVlCdkJsMTBqUFFBUUNPdWpXdUN6RFBId0NTRmRUY29VR1BEZFRFb3h0WW01bEdKV0tIMGl6djQ4cExyWndSb3pDQmw1RVdzenJxMA?oc=5">스킨수틱클스 제품 희귀 할인 놓치지 마세요</a></h3>
-<p><strong>출처</strong>: Allure Skincare · <strong>중요도</strong>: 낮음</p>
-
-<p><strong>한국어 요약</strong>: 본 기사는 스킨케어 브랜드 스킨수틱클스의 제품에 대한 드문 할인 기회를 소개하는 뷰티 프로모션 콘텐츠입니다. Allure 매거진에서 보도된 이 글은 스킨수틱클스의 주요 스킨케어 제품 라인업과 현재 진행 중인 할인 행사에 대해 다룹니다.</p>
-
-<p><strong>English Summary</strong>: This article from Allure magazine highlights rare discount opportunities on SkinCeuticals skincare products. It covers promotional offers on the brand’s popular skincare line and encourages readers not to miss out on these limited-time savings.</p>
-
-<p><strong>핵심 키워드</strong>: SkinCeuticals, Allure</p>]]></content><author><name></name></author><category term="beauty" /><category term="AI" /><category term="Black Friday" /><category term="K-beauty" /><category term="Korean beauty" /><category term="Korean beauty brands" /><category term="Korean beauty industry" /><category term="Korean companies" /><category term="Korean market" /><category term="M&amp;A" /><category term="Mongolia market" /><category term="acquisition" /><category term="active ingredients" /><category term="beauty" /><category term="beauty brand" /><category term="beauty brands" /><category term="beauty editorial" /><category term="body care" /><category term="brand award" /><category term="business expansion" /><category term="business strategy" /><summary type="html"><![CDATA[수집 시각: 2026-11-28 03:25 UTC 총 23건]]></summary></entry><entry><title type="html">2026-11-28 DevOps/인프라 데일리 브리핑</title><link href="https://jeonggeunjo.github.io/AI-NEWS/devops/2026/11/28/devops-daily.html" rel="alternate" type="text/html" title="2026-11-28 DevOps/인프라 데일리 브리핑" /><published>2026-11-28T00:07:00+09:00</published><updated>2026-11-28T00:07:00+09:00</updated><id>https://jeonggeunjo.github.io/AI-NEWS/devops/2026/11/28/devops-daily</id><content type="html" xml:base="https://jeonggeunjo.github.io/AI-NEWS/devops/2026/11/28/devops-daily.html"><![CDATA[<blockquote>
-  <table>
-    <tbody>
-      <tr>
-        <td>수집 시각: 2026-11-28 03:23 UTC</td>
-        <td>총 8건</td>
-      </tr>
-    </tbody>
-  </table>
-</blockquote>
-
-<h2 id="커뮤니티">커뮤니티</h2>
-
-<h3 id="1-2024-2026년-클라우드-장애가-금융-서비스에-미친-영향">1. <a href="https://dev.to/noahcontrolplane/which-cloud-outages-hit-banks-brokers-and-payment-apps-2024-to-2026-4gb3">2024-2026년 클라우드 장애가 금융 서비스에 미친 영향</a></h3>
-<p><strong>출처</strong>: Dev.to DevOps · <strong>중요도</strong>: 높음</p>
-
-<p><strong>한국어 요약</strong>: 2024년 5월부터 2026년 10월까지 AWS, Google Cloud, Microsoft Azure, Cloudflare 등 4개 클라우드 제공업체의 8건 장애로 은행, 증권사, 결제앱이 피해를 입었습니다. 연구에 따르면 존 중복성이 3차례 실패했고, 글로벌 엣지 레이어 장애는 애플리케이션 위치와 무관하게 서비스를 중단시켰습니다. 금융사들은 여러 지역/제공업체에 독립적인 복사본을 유지하고 사전에 필수 서비스를 결정함으로써 장애에 대응했습니다.</p>
-
-<p><strong>English Summary</strong>: Eight cloud outages from May 2024 to October 2026 across AWS, Google Cloud, Azure, and Cloudflare disrupted banks, brokers, payment apps, and crypto exchanges. Zone redundancy failed three times, while global edge outages affected services regardless of application location. Financial firms survived by maintaining independent copies across regions/providers and pre-planned service degradation strategies.</p>
-
-<p><strong>핵심 키워드</strong>: AWS, Google Cloud, Microsoft Azure, Cloudflare, Control Plane, financial services</p>
-
-<h3 id="2-클라우드-워크로드-보안-인증-2026년-주요-도구-비교">2. <a href="https://dev.to/noahcontrolplane/the-best-secretless-authentication-tools-for-cloud-workloads-2026-2dim">클라우드 워크로드 보안 인증: 2026년 주요 도구 비교</a></h3>
-<p><strong>출처</strong>: Dev.to DevOps · <strong>중요도</strong>: 높음</p>
-
-<p><strong>한국어 요약</strong>: 클라우드 워크로드에서 저장된 보안 비밀을 제거하는 “시크릿리스” 인증 도구들을 비교 분석한 가이드입니다. Control Plane, AWS EKS Pod Identity, Google Cloud Workload Identity Federation, Microsoft Entra Workload ID, SPIFFE/SPIRE 등 주요 솔루션들이 어떤 보안 메커니즘을 사용하고 어떤 클라우드 환경을 지원하는지 순위를 매겨 소개합니다.</p>
-
-<p><strong>English Summary</strong>: A comprehensive guide comparing secretless authentication tools for cloud workloads, including Control Plane, cloud-native federation solutions from AWS, Google Cloud, and Microsoft, plus open-source and third-party tools like SPIFFE/SPIRE, Teleport, Akeyless, and HashiCorp Vault. The comparison evaluates how each tool replaces stored secrets, what infrastructure must still be managed, and which cloud services they support.</p>
-
-<p><strong>핵심 키워드</strong>: Control Plane, AWS EKS Pod Identity, Google Cloud Workload Identity Federation, Microsoft Entra Workload ID, SPIFFE/SPIRE, Teleport, HashiCorp Vault, Akeyless</p>
-
-<h3 id="3-쿠버네티스-없이-컨테이너-실행하기-2026년-플랫폼-비교">3. <a href="https://dev.to/noahcontrolplane/the-best-platforms-to-run-containers-without-managing-kubernetes-2026-what-each-one-still-leaves-46bh">쿠버네티스 없이 컨테이너 실행하기: 2026년 플랫폼 비교</a></h3>
-<p><strong>출처</strong>: Dev.to DevOps · <strong>중요도</strong>: 높음</p>
-
-<p><strong>한국어 요약</strong>: 2026년 현재 쿠버네티스를 직접 운영하지 않고도 프로덕션에서 컨테이너를 실행할 수 있는 다양한 플랫폼들이 존재한다. Control Plane, Google Cloud Run, Azure Container Apps, AWS Fargate, Fly.io, Railway 등 각 플랫폼은 멀티 리전 라우팅, 상태 관리, 제로 스케일 등에서 서로 다른 기능을 제공하며, 사용자는 자신의 필요에 맞는 플랫폼을 선택하여 컨테이너 운영 부담을 줄일 수 있다.</p>
-
-<p><strong>English Summary</strong>: Modern container platforms eliminate the need to operate Kubernetes clusters directly in production. The article compares 13 platforms including Control Plane, Google Cloud Run, Azure Container Apps, and AWS Fargate, highlighting their different approaches to multi-region routing, persistent state management, and cost optimization.</p>
-
-<p><strong>핵심 키워드</strong>: Control Plane, Google Cloud Run, Azure Container Apps, AWS Fargate, Fly.io, Railway, Render, Koyeb, DigitalOcean, Heroku, Qovery, Porter, Cycle.io</p>
-
-<h3 id="4-2026년-saas-재해복구-active-active-vs-active-passive-비교">4. <a href="https://dev.to/noahcontrolplane/active-active-vs-active-passive-disaster-recovery-for-saas-in-2026-4aoi">2026년 SaaS 재해복구: Active-Active vs Active-Passive 비교</a></h3>
-<p><strong>출처</strong>: Dev.to DevOps · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: SaaS 기업을 위한 최적의 재해복구 전략은 상태 비저장 애플리케이션 계층은 2개 이상 지역에서 Active-Active로 운영하고, 데이터베이스는 단일 쓰기자 모델로 유지하는 분할 설계이다. Full Active-Passive는 복구 시간이 수 분~수 시간 허용되는 서비스에, Full Active-Active는 거의 무중단 복구가 필요하고 다중 지역 쓰기를 지원하는 데이터 모델을 가진 서비스에 적합하다.</p>
-
-<p><strong>English Summary</strong>: For most SaaS companies, a hybrid split design is optimal: stateless application tiers run active-active across multiple regions while databases use single-writer replication with standby promotion. Full active-passive suits services tolerating minutes-to-hours recovery time, while full active-active requires near-zero RTO and multi-region write capability.</p>
-
-<p><strong>핵심 키워드</strong>: Control Plane, AWS, RPO, RTO, Global Virtual Cloud</p>
-
-<h3 id="5-2026년-가장-신뢰할-수-있는-멀티사이트-페일오버-서비스">5. <a href="https://dev.to/noahcontrolplane/the-most-reliable-multisite-failover-services-in-2026-3bn">2026년 가장 신뢰할 수 있는 멀티사이트 페일오버 서비스</a></h3>
-<p><strong>출처</strong>: Dev.to DevOps · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 신뢰할 수 있는 멀티사이트 페일오버는 트래픽 스티어링, 복제 계층, 이미 실행 중인 보조 사이트의 세 계층으로 구성된다. 페일오버 시간, SLA 범위, 생존 사이트의 용량이 서비스를 구분하는 주요 지표이며, DNS 기반 페일오버는 1-3분 소요되는 반면 Anycast/프록시 계층은 10-30초 내에 사용자를 이동시킨다. HPE Zerto와 AWS Elastic Disaster Recovery 같은 지속적 복제 도구들은 초 단위의 RPO를 제공한다.</p>
-
-<p><strong>English Summary</strong>: The article outlines that reliable multisite failover requires three integrated layers: traffic steering that detects failures, a replication/recovery layer maintaining current data copies, and a second site with adequate capacity. Failover speed depends on traffic layer detection intervals, failure thresholds, and DNS TTL settings, ranging from 10-30 seconds for anycast/proxy solutions to 1-3 minutes for DNS-only approaches. Major solutions like HPE Zerto and AWS Elastic Disaster Recovery offer continuous replication with sub-second RPOs.</p>
-
-<p><strong>핵심 키워드</strong>: Control Plane, HPE Zerto, AWS Elastic Disaster Recovery, Azure Site Recovery</p>
-
-<h3 id="6-claude-코드-에이전트-베스트-프랙티스-검증-5개-일치-3개-미충족-1개-우회">6. <a href="https://dev.to/wilddog64/i-checked-my-agent-setup-against-lydia-hallies-rethinking-claude-code-best-practices-5-matches-13g4">Claude 코드 에이전트 베스트 프랙티스 검증: 5개 일치, 3개 미충족, 1개 우회</a></h3>
-<p><strong>출처</strong>: Dev.to DevOps · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 개발자가 Anthropic의 Lydia Hallie 발표 ‘Claude 코드 베스트 프랙티스 재검토’를 기반으로 자신의 AI 코딩 에이전트 설정을 검증했습니다. Claude, OpenAI Codex, Google Gemini 모델을 조합한 Kubernetes 플랫폼에서 5개 권장사항은 이미 적용 중이며, 3개는 추가 가능하고, 1개는 다른 접근을 취했습니다. 대규모 AI 에이전트 운영 환경에서의 실제 베스트 프랙티스 사례를 공유합니다.</p>
-
-<p><strong>English Summary</strong>: A developer evaluated their AI coding agent setup against Anthropic’s recommended Claude Code best practices from Lydia Hallie’s talk. Running a Kubernetes platform with Claude, OpenAI Codex, and Google Gemini models, they found 5 matching recommendations already implemented, 3 feasible improvements to adopt, and 1 divergent approach specific to their setup. The analysis highlights how best practices scale from single-session workflows to handling thousands of daily AI-driven changes.</p>
-
-<p><strong>핵심 키워드</strong>: Lydia Hallie, Anthropic, Claude, OpenAI Codex, Google Gemini, Kubernetes</p>
-
-<h3 id="7-파일-동기화의-경로-순회-공격-방지-방법">7. <a href="https://dev.to/raylabs/prevent-path-traversal-in-file-synchronization-5dd6">파일 동기화의 경로 순회 공격 방지 방법</a></h3>
-<p><strong>출처</strong>: Dev.to DevOps · <strong>중요도</strong>: 높음</p>
-
-<p><strong>한국어 요약</strong>: 원격 파일 동기화 클라이언트에서 신뢰할 수 없는 경로 입력을 검증하여 의도하지 않은 디렉토리 외부로의 파일 쓰기를 방지하는 보안 기법을 설명합니다. Python의 경로 정규화 함수를 활용하여 ‘../’ 인코딩 우회 등의 공격을 차단할 수 있으며, 원격 매니페스트 처리 전 사전 검증이 필수입니다.</p>
-
-<p><strong>English Summary</strong>: This article addresses path traversal vulnerabilities in file synchronization systems by validating remote paths before local filesystem operations. It demonstrates how to use language-native path canonicalization functions to prevent unauthorized file writes outside intended directories, emphasizing the need to treat all remote input as untrusted.</p>
-
-<p><strong>핵심 키워드</strong>: OWASP Path Traversal Prevention Cheat Sheet, path canonicalization, remote manifest validation</p>
-
-<h3 id="8-crontab의-요일과-날짜-필드-충돌-문제-해결">8. <a href="https://dev.to/ameenusman/does-day-of-week-conflict-with-day-of-month-in-crontab-agk">Crontab의 요일과 날짜 필드 충돌 문제 해결</a></h3>
-<p><strong>출처</strong>: Dev.to DevOps · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: Crontab에서 요일(day of week)과 날짜(day of month) 필드가 모두 제한되어 있을 때, 예상과 달리 OR 연산으로 작동하여 둘 중 하나가 일치하면 작업이 실행된다는 점을 설명한다. Vixie cron과 cronie 데몬에서 이러한 동작이 발생하며, 별표(*)가 없는 필드만 제한으로 간주된다. 온라인 cron 생성기를 사용하여 검증하되, 실제 호스트에서도 테스트해야 한다.</p>
-
-<p><strong>English Summary</strong>: In Vixie cron and cronie, when both day-of-week and day-of-month fields are restricted (non-wildcard), the job runs if either field matches, using OR logic rather than AND logic as many users expect. The article clarifies what constitutes a ‘restricted’ field and provides practical examples and tools for validating cron expressions.</p>
-
-<p><strong>핵심 키워드</strong>: Vixie cron, cronie, crontab, day-of-week, day-of-month</p>]]></content><author><name></name></author><category term="devops" /><category term="AI coding agents" /><category term="Claude" /><category term="DevOps" /><category term="OWASP" /><category term="SaaS" /><category term="agent orchestration" /><category term="best practices" /><category term="cloud infrastructure" /><category term="cloud reliability" /><category term="cloud security" /><category term="cloud workloads" /><category term="cloud-architecture" /><category term="cloud-platforms" /><category term="code verification" /><category term="containers" /><category term="cron" /><category term="crontab" /><category term="disaster recovery" /><category term="disaster-recovery" /><category term="failover" /><summary type="html"><![CDATA[수집 시각: 2026-11-28 03:23 UTC 총 8건]]></summary></entry><entry><title type="html">2026-11-28 프론트엔드 데일리 브리핑</title><link href="https://jeonggeunjo.github.io/AI-NEWS/frontend/2026/11/28/frontend-daily.html" rel="alternate" type="text/html" title="2026-11-28 프론트엔드 데일리 브리핑" /><published>2026-11-28T00:07:00+09:00</published><updated>2026-11-28T00:07:00+09:00</updated><id>https://jeonggeunjo.github.io/AI-NEWS/frontend/2026/11/28/frontend-daily</id><content type="html" xml:base="https://jeonggeunjo.github.io/AI-NEWS/frontend/2026/11/28/frontend-daily.html"><![CDATA[<blockquote>
-  <table>
-    <tbody>
-      <tr>
-        <td>수집 시각: 2026-11-28 03:19 UTC</td>
-        <td>총 10건</td>
-      </tr>
-    </tbody>
-  </table>
-</blockquote>
-
-<h2 id="튜토리얼--아티클">튜토리얼 &amp; 아티클</h2>
-
-<h3 id="1-light-dark-css-함수-사용-시-주의사항">1. <a href="https://css-tricks.com/using-light-dark-without-getting-caught-out/">light-dark() CSS 함수 사용 시 주의사항</a></h3>
-<p><strong>출처</strong>: CSS-Tricks · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: CSS의 light-dark() 함수를 사용할 때 브라우저 호환성 문제를 피하기 위한 방법을 소개합니다. 지원하지 않는 브라우저에서는 기본 색상이 적용되므로 폴백 처리가 필요합니다. CSS 변수를 활용하여 라이트/다크 모드 색상을 추상화하면 개발 경험을 개선할 수 있습니다.</p>
-
-<p><strong>English Summary</strong>: This article discusses best practices for using CSS’s light-dark() function while avoiding browser compatibility issues. Without fallbacks, unsupported browsers display default colors, so thorough testing is recommended. Using CSS variables to abstract color themes can streamline the development experience when managing multiple color values.</p>
-
-<p><strong>핵심 키워드</strong>: CSS-Tricks, Martin Underhill, Sara Joy, light-dark(), prefers-color-scheme</p>
-
-<h2 id="커뮤니티">커뮤니티</h2>
-
-<h3 id="1-무한-캔버스에서-자석식-스냅-기능으로-사진-합성하기">1. <a href="https://dev.to/viyozc/stitch-photos-on-an-infinite-canvas-with-magnetic-snapping-no-uploads-27n1">무한 캔버스에서 자석식 스냅 기능으로 사진 합성하기</a></h3>
-<p><strong>출처</strong>: Dev.to JavaScript · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 브라우저 기반의 무한 캔버스 도구인 Image Combiner를 소개한다. 이 도구는 사진을 업로드하지 않고 로컬에서 처리하며, 자석식 엣지 스냅핑으로 정확한 정렬을 가능하게 한다. PNG, JPG, WEBP 형식으로 다양한 해상도(1×, 2×, 3×)로 내보낼 수 있다.</p>
-
-<p><strong>English Summary</strong>: Image Combiner is a free browser-based tool for combining photos on an infinite canvas with magnetic edge snapping and local processing. It offers features like gap-based alignment, flush joins with zero pixel seams, and exports in multiple formats and resolutions without requiring photo uploads to servers.</p>
-
-<p><strong>핵심 키워드</strong>: Image Combiner, magnetic edge snapping, infinite canvas, local processing</p>
-
-<h3 id="2-브라우저에서-mp3를-midi로-변환하기-basic-pitch-활용법">2. <a href="https://dev.to/viyozc/convert-mp3-to-midi-in-the-browser-with-basic-pitch-then-edit-the-messy-notes-3kjp">브라우저에서 MP3를 MIDI로 변환하기: Basic Pitch 활용법</a></h3>
-<p><strong>출처</strong>: Dev.to JavaScript · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: Spotify의 오픈소스 AI 모델인 Basic Pitch를 활용하여 브라우저에서 MP3 파일을 MIDI로 변환하는 방법을 소개한다. 로컬에서 처리되어 파일이 외부로 업로드되지 않으며, WebAssembly와 TensorFlow.js로 구현되어 있다. 변환 결과는 대략적인 스케치 수준이므로 DAW에서 추가 편집이 필요하다.</p>
-
-<p><strong>English Summary</strong>: This tutorial demonstrates converting MP3 files to MIDI format directly in the browser using Spotify’s open-source Basic Pitch model, which runs locally via WebAssembly and TensorFlow.js. The tool performs polyphonic audio transcription—predicting pitches, onsets, and note timing—without uploading files to external servers. The output serves as an editable sketch rather than a finished arrangement, requiring manual refinement in a DAW.</p>
-
-<p><strong>핵심 키워드</strong>: Basic Pitch, Spotify, WebAssembly, TensorFlow.js, MP3-to-MIDI</p>
-
-<h3 id="3-생일을-묻지-않는-나이-맞추기-퀴즈-케피게임-에이지">3. <a href="https://dev.to/viyozc/play-kepigame-age-an-i-know-your-age-quiz-that-never-asks-your-birthday-26dc">생일을 묻지 않는 나이 맞추기 퀴즈 ‘케피게임 에이지’</a></h3>
-<p><strong>출처</strong>: Dev.to JavaScript · <strong>중요도</strong>: 낮음</p>
-
-<p><strong>한국어 요약</strong>: 케피게임 에이지는 생일 입력 없이 문화적 기억과 향수를 바탕으로 사용자의 나이를 추정하는 무료 브라우저 퀴즈다. 적응형 질문으로 확률 곡선을 업데이트하며 신뢰도가 높아지면 최종 추정값을 제시한다. 영어, 한국어, 중국어 등 10개 언어 버전이 제공되며 각 버전은 지역 문화에 맞는 질문 데이터베이스를 갖추고 있다.</p>
-
-<p><strong>English Summary</strong>: Kepigame Age is a free browser-based age-guessing quiz that estimates user age through cultural memory prompts without requesting birthday information. The game uses adaptive questions and probability calculations to reach a confident age estimate, with no account login, installation, or ID verification required. The quiz is available in 10 localized language editions, each with region-specific cultural questions.</p>
-
-<p><strong>핵심 키워드</strong>: Kepigame Age, kapigame.cc, age-estimation algorithm, multi-language quiz</p>
-
-<h3 id="4-이미지-메타데이터에서-ai-생성-흔적-제거하는-로컬-도구">4. <a href="https://dev.to/viyozc/strip-c2pa-xmp-and-png-prompt-chunks-from-images-locally-and-know-what-that-wont-fix-1ml8">이미지 메타데이터에서 AI 생성 흔적 제거하는 로컬 도구</a></h3>
-<p><strong>출처</strong>: Dev.to JavaScript · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: AI Detection Cleaner는 C2PA, XMP, PNG 프롬프트 청크 등 이미지 메타데이터에 남겨진 AI 생성 흔적을 로컬에서 제거하는 무료 브라우저 도구다. 100% 로컬 처리로 이미지가 기기를 떠나지 않으며 손실 없이 메타데이터를 선택적으로 제거할 수 있다. 다만 이 도구는 픽셀 기반의 시각적 AI 감지나 보이지 않는 워터마크는 제거하지 못한다.</p>
-
-<p><strong>English Summary</strong>: AI Detection Cleaner is a free, browser-based tool that removes AI-generated image markers stored in metadata such as C2PA credentials, XMP DigitalSourceType, and PNG prompt chunks entirely locally without sending data to servers. The tool performs lossless removal by targeting binary segments and rebuilding image containers, supporting batch processing across JPEG, PNG, and WebP formats. However, it cannot defeat visual classifiers, perceptual hashes, or invisible watermarks embedded in image pixels.</p>
-
-<p><strong>핵심 키워드</strong>: AI Detection Cleaner, C2PA, XMP DigitalSourceType, PNG prompt chunks, EXIF, Stable Diffusion</p>
-
-<h3 id="5-서양-점성술과-베다-점성술의-달-위치-차이를-설명하는-javascript-코드">5. <a href="https://dev.to/jyomance/why-your-moon-sign-differs-between-western-and-vedic-apps-with-10-lines-of-javascript-4m5e">서양 점성술과 베다 점성술의 달 위치 차이를 설명하는 JavaScript 코드</a></h3>
-<p><strong>출처</strong>: Dev.to JavaScript · <strong>중요도</strong>: 낮음</p>
-
-<p><strong>한국어 요약</strong>: 서양 점성술과 인도 베다 점성술이 같은 별자리를 다르게 해석하는 이유는 황도 0도의 기준점이 다르기 때문이다. 서양의 열대 황도는 춘분점을 기준으로 하고, 베다 점성술은 고정된 별들을 기준으로 한다. 이 두 시스템 간의 차이(아야나마사)는 약 24도이며, 이를 계산하는 간단한 JavaScript 함수로 설명된다.</p>
-
-<p><strong>English Summary</strong>: Western and Vedic astrology apps show different zodiac signs because they use different reference points for 0° Aries. Western tropical astrology uses the March equinox point, while Vedic sidereal astrology fixes it to the stars. The article demonstrates this difference using a simple JavaScript function based on the Lahiri ayanamsa calculation.</p>
-
-<p><strong>핵심 키워드</strong>: Tropical zodiac, Sidereal zodiac, Lahiri ayanamsa, precession, ecliptic</p>
-
-<h3 id="6-클라우드-없이-브라우저에서-만드는-qr코드-스튜디오-및-3d-갤러리">6. <a href="https://dev.to/sagarithm/how-i-built-a-100-in-browser-visual-qr-studio-3d-gallery-no-cloud-gpus-no-tracking-2gcc">클라우드 없이 브라우저에서 만드는 QR코드 스튜디오 및 3D 갤러리</a></h3>
-<p><strong>출처</strong>: Dev.to JavaScript · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 개발자가 클라우드 GPU나 추적 기능 없이 순수 브라우저 환경에서 작동하는 QR코드 비주얼 편집 도구와 3D 갤러리를 개발한 사례입니다. 기존 클라우드 기반 AI 도구의 비용 문제, 동적 리다이렉트 기반 추적 문제, 개인정보 보호 문제를 해결하면서 실제 환경에서 스캔 가능한 맞춤형 QR코드 생성을 가능하게 했습니다.</p>
-
-<p><strong>English Summary</strong>: A developer shares how to build a visual QR code editor and 3D gallery that runs entirely in-browser without cloud GPU dependencies or tracking mechanisms. The article critiques existing commercial solutions (expensive AI models, proprietary shortlinks, privacy concerns) and demonstrates a local-first alternative using modern web technologies.</p>
-
-<p><strong>핵심 키워드</strong>: QR codes, Denso Wave, Masahiro Hara, in-browser processing, privacy</p>
-
-<h3 id="7-만화-브라우저-확장-프로그램의-canvas-캡처와-ocr-기술">7. <a href="https://dev.to/mangatranslate_ficory/canvas-capture-permissions-and-fallback-ocr-for-manga-browser-extensions-f0f">만화 브라우저 확장 프로그램의 Canvas 캡처와 OCR 기술</a></h3>
-<p><strong>출처</strong>: Dev.to JavaScript · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 현대적인 AI 만화 번역 확장 프로그램은 CORS 안전 Canvas 이미지 캡처와 사용자 권한 관리를 활용하여 클라우드 기반 일본어/한국어 OCR 및 화면톤 인페인팅을 제공한다. MangaTranslate 확장 프로그램은 Manifest V3 환경에서 복잡한 웹툰 뷰어의 이미지 캡처, 책임감 있는 권한 범위 지정, 그리고 만화 전용 OCR 파이프라인 라우팅을 통해 효율적인 번역을 구현한다.</p>
-
-<p><strong>English Summary</strong>: Modern AI manga translator browser extensions leverage CORS-safe Canvas image capture and cloud-backed OCR (Japanese/Korean) with screentone inpainting to avoid text overlays. The article explains how production systems handle real technical challenges in Manifest V3: acquiring clean image pixels from complex manga viewers, managing permissions responsibly, and routing difficult layouts to comic-aware OCR and inpainting pipelines rather than relying on naive HTML image scraping.</p>
-
-<p><strong>핵심 키워드</strong>: MangaTranslate, Chrome v3.2.7, Firefox v3.2.1, TextCover Studio, Manifest V3, HTML5 Canvas, IntersectionObserver</p>
-
-<h3 id="8-gpu-탓하기-전에-하는-브라우저-모니터-테스트-루틴">8. <a href="https://dev.to/viyozc/a-browser-monitor-test-routine-i-run-before-i-blame-the-gpu-37g9">GPU 탓하기 전에 하는 브라우저 모니터 테스트 루틴</a></h3>
-<p><strong>출처</strong>: Dev.to WebDev · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 화면 문제 발생 시 소프트웨어 문제로 착각하기 전에 하드웨어를 먼저 확인하는 방법을 소개한다. MonitorTester는 설치 없이 브라우저에서 무료로 사용할 수 있는 모니터 테스트 도구로, 고정 픽셀, 백라이트 블리드, 그래디언트 밴딩 등의 문제를 감지할 수 있다. 가이드 마법사와 검사 보고서 출력 기능을 제공하며, 불필요한 소프트웨어 트러블슈팅을 줄일 수 있다.</p>
-
-<p><strong>English Summary</strong>: The article describes MonitorTester, a free in-browser tool for diagnosing monitor hardware issues like dead pixels, backlight bleed, and banding before troubleshooting software. It provides guided test patterns for monitor acceptance, inspection, and troubleshooting without requiring installation. The author recommends proper testing procedures including room preparation and fullscreen mode to avoid false troubleshooting.</p>
-
-<p><strong>핵심 키워드</strong>: MonitorTester, dead-pixels, backlight-bleed, GPU</p>
-
-<h3 id="9-의료-진단-없이-두통-위치-차트-만드는-방법">9. <a href="https://dev.to/viyozc/how-to-build-a-shareable-headache-location-chart-without-turning-it-into-a-diagnosis-2dmd">의료 진단 없이 두통 위치 차트 만드는 방법</a></h3>
-<p><strong>출처</strong>: Dev.to WebDev · <strong>중요도</strong>: 낮음</p>
-
-<p><strong>한국어 요약</strong>: 이 글은 웹 기반 도구를 사용하여 두통의 위치, 깊이, 증상을 기록하는 방법을 설명합니다. 개발자들이 3D 헤드 모델에 마커를 배치하고 통증의 특성을 기록할 수 있는 대화형 차트를 구축하는 방법을 다룹니다. 중요한 점은 이 도구가 자가진단이 아닌 의료 전문가와의 소통을 위한 것이며, 심각한 두통은 반드시 의료 상담을 받아야 한다는 점입니다.</p>
-
-<p><strong>English Summary</strong>: This tutorial explains how to build a shareable headache location chart using a 3D head model and interactive markers. The article emphasizes recording detailed context (triggers, duration, accompanying symptoms) alongside location data to help clinicians assess headaches more effectively. It stresses that the tool is for communication purposes only, not for self-diagnosis.</p>
-
-<p><strong>핵심 키워드</strong>: Headache Map, Dev.to, 3D head model, pain markers</p>]]></content><author><name></name></author><category term="frontend" /><category term="3D visualization" /><category term="CSS" /><category term="JavaScript" /><category term="MIDI-conversion" /><category term="OCR-technology" /><category term="QR code" /><category term="adaptive-algorithm" /><category term="ai-detection" /><category term="astrology" /><category term="audio-processing" /><category term="browser-based" /><category term="browser-extensions" /><category term="browser-tools" /><category term="canvas" /><category term="canvas-api" /><category term="code explanation" /><category term="color themes" /><category term="cultural differences" /><category term="cultural-nostalgia" /><category term="dark mode" /><summary type="html"><![CDATA[수집 시각: 2026-11-28 03:19 UTC 총 10건]]></summary></entry></feed>
+<p><strong>핵심 키워드</strong>: AudioCutter, Party.San, audio trimming, browser-based tools</p>]]></content><author><name></name></author><category term="frontend" /><category term="3D graphics" /><category term="Algorithm" /><category term="Calendar arithmetic" /><category term="DPI" /><category term="Four Pillars" /><category term="JavaScript" /><category term="PNG" /><category term="Saju" /><category term="WebAssembly" /><category term="WebGL" /><category term="audio-editing" /><category term="barcode" /><category term="browser-based tool" /><category term="browser-tools" /><category term="client-side" /><category term="client-side processing" /><category term="client-side-tools" /><category term="content-creation" /><category term="developer-tools" /><category term="ffmpeg.wasm" /><summary type="html"><![CDATA[수집 시각: 2026-11-29 02:04 UTC 총 8건]]></summary></entry></feed>
