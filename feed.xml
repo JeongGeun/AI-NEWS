@@ -1,4 +1,365 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ko"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://jeonggeunjo.github.io/AI-NEWS/feed.xml" rel="self" type="application/atom+xml" /><link href="https://jeonggeunjo.github.io/AI-NEWS/" rel="alternate" type="text/html" hreflang="ko" /><updated>2026-12-07T11:41:04+09:00</updated><id>https://jeonggeunjo.github.io/AI-NEWS/feed.xml</id><title type="html">테크 뉴스 데일리</title><subtitle>AI, 프론트엔드, 백엔드, DevOps/인프라 분야의 기술 뉴스를 Claude AI가 매일 자동 수집하여 한국어로 요약합니다.</subtitle><entry><title type="html">2026-12-07 AI 데일리 브리핑</title><link href="https://jeonggeunjo.github.io/AI-NEWS/ai/2026/12/07/ai-daily.html" rel="alternate" type="text/html" title="2026-12-07 AI 데일리 브리핑" /><published>2026-12-07T00:07:00+09:00</published><updated>2026-12-07T00:07:00+09:00</updated><id>https://jeonggeunjo.github.io/AI-NEWS/ai/2026/12/07/ai-daily</id><content type="html" xml:base="https://jeonggeunjo.github.io/AI-NEWS/ai/2026/12/07/ai-daily.html"><![CDATA[<blockquote>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ko"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://jeonggeunjo.github.io/AI-NEWS/feed.xml" rel="self" type="application/atom+xml" /><link href="https://jeonggeunjo.github.io/AI-NEWS/" rel="alternate" type="text/html" hreflang="ko" /><updated>2026-12-08T16:08:36+09:00</updated><id>https://jeonggeunjo.github.io/AI-NEWS/feed.xml</id><title type="html">테크 뉴스 데일리</title><subtitle>AI, 프론트엔드, 백엔드, DevOps/인프라 분야의 기술 뉴스를 Claude AI가 매일 자동 수집하여 한국어로 요약합니다.</subtitle><entry><title type="html">2026-12-08 AI 데일리 브리핑</title><link href="https://jeonggeunjo.github.io/AI-NEWS/ai/2026/12/08/ai-daily.html" rel="alternate" type="text/html" title="2026-12-08 AI 데일리 브리핑" /><published>2026-12-08T00:07:00+09:00</published><updated>2026-12-08T00:07:00+09:00</updated><id>https://jeonggeunjo.github.io/AI-NEWS/ai/2026/12/08/ai-daily</id><content type="html" xml:base="https://jeonggeunjo.github.io/AI-NEWS/ai/2026/12/08/ai-daily.html"><![CDATA[<blockquote>
+  <table>
+    <tbody>
+      <tr>
+        <td>수집 시각: 2026-12-08 07:07 UTC</td>
+        <td>총 38건</td>
+      </tr>
+    </tbody>
+  </table>
+</blockquote>
+
+<h2 id="개발자-developer">개발자 (Developer)</h2>
+
+<h3 id="1-github-copilot-fusion-최고-성능에-13-비용으로-코딩-에이전트-최고-순위">1. <a href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/">GitHub Copilot Fusion: 최고 성능에 1/3 비용으로 코딩 에이전트 최고 순위</a></h3>
+<p><strong>출처</strong>: GitHub Blog (AI) · <strong>중요도</strong>: 높음</p>
+
+<p><strong>한국어 요약</strong>: GitHub는 Copilot Fusion을 출시했으며, 이는 루틴 작업에는 효율적인 모델을, 복잡한 작업에는 고성능 모델을 선택적으로 사용하는 인공지능 코딩 에이전트입니다. 독립적인 평가에서 Copilot Fusion Max는 최상위 순위를 차지하면서 경쟁사 대비 1/3 수준의 비용으로 71.2% 해결률을 달성했습니다. 사용자는 Standard, High, Max 세 가지 레벨 중 작업 난이도에 따라 선택할 수 있습니다.</p>
+
+<p><strong>English Summary</strong>: GitHub announced Copilot Fusion, an AI coding agent that intelligently routes tasks between models of varying capability levels to optimize cost and performance. It ranks first on the Artificial Analysis Coding Agent Index at approximately one-third the cost of competitors, achieving 71.2% resolution rate on Terminal-Bench 4.1. The product is now generally available with three effort levels (Standard, High, Max) catering to different task complexity.</p>
+
+<p><strong>핵심 키워드</strong>: GitHub, Copilot Fusion, Claude Opus, Artificial Analysis Coding Agent Index, Terminal-Bench 4.1</p>
+
+<h3 id="2-ai-추론의-실제-경제학-운영-비용이-개발보다-훨씬-비싼-이유">2. <a href="https://stackoverflow.blog/2026/12/08/the-real-economics-of-ai-inference/">AI 추론의 실제 경제학: 운영 비용이 개발보다 훨씬 비싼 이유</a></h3>
+<p><strong>출처</strong>: Stack Overflow Blog · <strong>중요도</strong>: 높음</p>
+
+<p><strong>한국어 요약</strong>: Together AI의 Dan Fu 수석연구부사장과의 인터뷰를 통해 AI 모델 구축보다 일상적인 운영 비용이 훨씬 더 많이 드는 이유를 분석한다. 프롬프트 처리와 응답 생성 시 서버 작업 분산 방식, 데이터 압축 및 단어 예측 같은 비용 최적화 기법들을 소개하며, Together AI의 커널 최적화 도구들이 추론 비용을 절감하는 방법을 설명한다.</p>
+
+<p><strong>English Summary</strong>: Dan Fu from Together AI discusses why AI inference costs significantly more than model development, covering server workload distribution and cost reduction techniques like data compression and predictive optimization. The article highlights how specialized tools like Together Compiler help reduce operational expenses for AI deployment.</p>
+
+<p><strong>핵심 키워드</strong>: Together AI, Dan Fu, Together Compiler, Stack Overflow Blog</p>
+
+<h3 id="3-llm-cli-도구의-추론-기능과-openai-엔드포인트-통합">3. <a href="https://simonwillison.net/2026/Dec/7/llm/">LLM CLI 도구의 추론 기능과 OpenAI 엔드포인트 통합</a></h3>
+<p><strong>출처</strong>: Simon Willison’s Blog · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: Datasette 생태계의 LLM 프로젝트는 2024년 8월 버전 0.32에서 두 가지 주요 기능을 추가했습니다. 첫째는 모델의 추론 토큰을 표시하는 추론 지원 기능이고, 둘째는 OpenAI 호환 API 엔드포인트에서 프롬프트를 실행할 수 있는 llm openai endpoint 명령입니다. 또한 datasette-llm에 LLM 내에서 사용 가능한 모델을 관리하는 인터페이스가 추가되었습니다.</p>
+
+<p><strong>English Summary</strong>: The LLM CLI tool announced major features in version 0.32 including reasoning support that displays reasoning tokens from AI models and the llm openai endpoint command for running prompts against any OpenAI-compatible API endpoint. The project also introduced a new interface in datasette-llm for managing available models and their purposes.</p>
+
+<p><strong>핵심 키워드</strong>: LLM CLI, Datasette, OpenAI endpoints, Simon Willison, datasette-llm, reasoning tokens, Qwen 4 35B-A3B</p>
+
+<h3 id="4-cohere-transcribe-2로-실시간-음성-인식-웹앱-개발">4. <a href="https://simonwillison.net/2026/Dec/7/transcribe-2/">Cohere Transcribe 2로 실시간 음성 인식 웹앱 개발</a></h3>
+<p><strong>출처</strong>: Simon Willison’s Blog · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: Cohere가 Apache 2.0 라이선스 하에 새로운 Transcribe 2 음성-텍스트 변환 모델(풀사이즈 및 나노 버전)을 출시했습니다. 개발자가 Claude Opus 5.5의 도움으로 이 모델을 활용한 웹앱을 구축했으며, 모델에서 직접 지원하지 않는 실시간 음성 인식을 오디오의 짧은 일시 정지를 감지하여 구현했습니다. 마이크 녹음 또는 파일 업로드를 통해 두 모델 모두를 동시에 테스트할 수 있습니다.</p>
+
+<p><strong>English Summary</strong>: Cohere released Transcribe 2 speech-to-text models (full and nano variants) under Apache 2.0 license, with strong performance on the Hugging Face OpenASR leaderboard. A developer built a web app using Claude Opus 5.5 that enables live transcription by detecting audio pauses and continuously re-processing growing audio clips. The app supports both model variants and offers microphone recording or file upload capabilities.</p>
+
+<p><strong>핵심 키워드</strong>: Cohere, Transcribe 2, Claude Opus 5.5, Simon Willison, Apache 2.0, Hugging Face OpenASR</p>
+
+<h3 id="5-datasette-llm-03a0-릴리스-llm-모델-관리-기능-추가">5. <a href="https://simonwillison.net/2026/Dec/7/datasette-llm-2/">datasette-llm 0.3a0 릴리스: LLM 모델 관리 기능 추가</a></h3>
+<p><strong>출처</strong>: Simon Willison’s Blog · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: datasette-llm 0.3a0 버전이 릴리스되었으며, 새로운 ‘manage-llm-models’ 권한을 가진 사용자가 각 목적별 기본 모델을 선택하고 허용/차단 모델을 관리할 수 있는 기능이 추가되었습니다. 설정은 Datasette 내부 데이터베이스에 저장되며, 변경 이력을 추적할 수 있습니다.</p>
+
+<p><strong>English Summary</strong>: datasette-llm 0.3a0 has been released with new model management capabilities. Users with the ‘manage-llm-models’ permission can now configure default models for different purposes and control which models are allowed or blocked through a dedicated interface. Changes are stored in Datasette’s internal database with full audit history.</p>
+
+<p><strong>핵심 키워드</strong>: datasette-llm, Simon Willison, Datasette, LLM models</p>
+
+<h3 id="6-llm-ui-디자인의-특징적-패턴과-회피-방법">6. <a href="https://simonwillison.net/2026/Dec/7/llm-ui-smells/">LLM UI 디자인의 특징적 패턴과 회피 방법</a></h3>
+<p><strong>출처</strong>: Simon Willison’s Blog · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: Claude 등 LLM이 UI 디자인에 생성하는 특징적인 패턴들(ALL CAPS 소제목, 과도한 마케팅 카피, 색상 테두리 카드 등)을 분석한 글이다. Taylor Finley가 정리한 LLM UI 안티패턴 목록을 소개하며, 개발자들이 이를 인식하고 피할 수 있도록 가이드를 제시한다. 에이전트에 감사 스크립트를 붙여 자동으로 감지할 수 있는 방법도 제안한다.</p>
+
+<p><strong>English Summary</strong>: The article identifies recurring design patterns and ‘tells’ that Claude and other LLMs introduce into UI designs, such as ALL CAPS subheadings, context-aware copy phrases, and decorative card borders. Taylor Finley’s collection serves as a reference guide for developers to recognize and avoid these LLM-generated UI anti-patterns, with an included audit script for automated detection.</p>
+
+<p><strong>핵심 키워드</strong>: Claude, Taylor Finley, Simon Willison, LLM UI design</p>
+
+<h3 id="7-ai-코딩-에이전트-선택-전-30분-체험하는-방법">7. <a href="https://dev.to/san30/how-to-run-a-30-minute-ai-coding-agent-trial-that-actually-tells-you-something-1oep">AI 코딩 에이전트 선택 전 30분 체험하는 방법</a></h3>
+<p><strong>출처</strong>: Dev.to · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 마케팅 페이지만으로 AI 코딩 에이전트를 선택하면 실제 도입 후 비용과 성능 차이에 실망하기 쉽다. 저자는 실제 프로젝트 환경에서 구조화된 30분 체험을 통해 도구의 진정한 가치를 판단하는 방법론을 제시한다. 벤치마크 점수와 단위 비용만으로는 자신의 저장소, 테스트 스위트, 코드 컨벤션에서의 실제 비용을 알 수 없다는 점을 강조한다.</p>
+
+<p><strong>English Summary</strong>: The article warns developers against choosing AI coding agents based solely on marketing and benchmarks, as actual costs and performance vary significantly depending on repository characteristics. The author provides a structured 30-minute trial protocol to evaluate AI coding agents using independent directories and verified pricing data before purchasing subscriptions, preventing costly mistakes from free trial misjudgments.</p>
+
+<p><strong>핵심 키워드</strong>: Copilot Fusion Max, Claude Opus 5.5, Artificial Analysis Coding Agent Index, WebWiki</p>
+
+<h3 id="8-ai-에이전트-대화-전체-붙여넣기의-숨은-비용">8. <a href="https://dev.to/vision_zhiyuan_b9ff0aac0f/the-real-token-bill-for-pasting-your-agent-transcript-into-the-next-tool-3hn5">AI 에이전트 대화 전체 붙여넣기의 숨은 비용</a></h3>
+<p><strong>출처</strong>: Dev.to · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 개발자가 코딩 에이전트의 대화 전체를 새로운 도구에 붙여넣을 때 발생하는 토큰 비용을 분석한 글입니다. 610,000개 토큰 규모의 세션에서 대부분 도구 출력(파일 읽기, 테스트 로그, diff 등)이 차지하며, 실제 필요한 정보는 목표, 잠금된 결정, 실패한 시도, 관련 파일, 다음 단계 등 수백 개 토큰으로 충분합니다. 비효율적인 붙여넣기 방식을 피하고 선택적 정보 전달이 중요함을 강조합니다.</p>
+
+<p><strong>English Summary</strong>: The article discusses the hidden token costs of pasting entire AI agent conversation transcripts into a new tool. While appearing free, a 610,000-token session mostly contains noisy tool outputs (logs, diffs, stack traces) rather than important decisions, forcing the new agent to reprocess irrelevant data. Instead, developers should summarize only 5 key pieces of information (goal, locked decisions, failed approaches, relevant files, next step) using just a few hundred tokens.</p>
+
+<p><strong>핵심 키워드</strong>: coding agents, token economy, LLM API costs, conversation management</p>
+
+<h3 id="9-프로덕션-앱을-위한-최적의-텍스트-음성-변환-api-선택">9. <a href="https://dev.to/voice_developer/best-text-to-speech-apis-for-production-apps-41h0">프로덕션 앱을 위한 최적의 텍스트-음성 변환 API 선택</a></h3>
+<p><strong>출처</strong>: Dev.to · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 음성 기반 애플리케이션 개발 시 적절한 TTS API 선택이 사용자 경험에 미치는 영향을 분석한 가이드입니다. 음성 자연성, 지연시간, 다언어 지원, 커스터마이제이션, 가격, 규정 준수 등 프로덕션 환경에서 고려해야 할 주요 평가 기준들을 제시합니다.</p>
+
+<p><strong>English Summary</strong>: A practical guide for selecting text-to-speech APIs for production applications, evaluating key criteria such as voice naturalness, latency, multilingual support, customization options, pricing, and compliance requirements. The article helps developers choose the right TTS engine based on specific project needs and scalability requirements.</p>
+
+<p><strong>핵심 키워드</strong>: WaveNet, Tacotron-2, SSML, GDPR, HIPAA, neural networks</p>
+
+<h3 id="10-ai-코딩-어시스턴트에-로컬-벡터-데이터베이스-활용하기">10. <a href="https://dev.to/sumit0rn/stop-giving-your-ai-coding-assistant-amnesia-use-a-local-vector-database-3b72">AI 코딩 어시스턴트에 로컬 벡터 데이터베이스 활용하기</a></h3>
+<p><strong>출처</strong>: Dev.to · <strong>중요도</strong>: 높음</p>
+
+<p><strong>한국어 요약</strong>: AI 코딩 어시스턴트의 성능을 높이는 핵심은 더 강력한 모델이 아니라 적절한 컨텍스트 검색에 있다. 로컬 벡터 데이터베이스를 사용하면 저장소, 아키텍처, 기존 유틸리티 등에 대한 검색 가능한 지식 기반을 제공하여 중복 코드 생성, 반복되는 버그, 부정확한 제안 등의 문제를 해결할 수 있다.</p>
+
+<p><strong>English Summary</strong>: The key to improving AI coding assistants is not more powerful models, but better context retrieval. Using a local vector database provides a searchable knowledge base of your repository, architecture, and conventions, eliminating repeated mistakes and ensuring the AI understands project-specific context without external API costs.</p>
+
+<p><strong>핵심 키워드</strong>: vector database, AI coding assistant, embeddings, context window, local knowledge base</p>
+
+<h2 id="뉴스-news">뉴스 (News)</h2>
+
+<h3 id="1-instinct와-doordash-협력-ai-에이전트-기반-배달-서비스-출시">1. <a href="https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/">Instinct와 DoorDash 협력, AI 에이전트 기반 배달 서비스 출시</a></h3>
+<p><strong>출처</strong>: TechCrunch AI · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: AI 에이전트 스타트업 Instinct가 DoorDash와 제휴하여 사용자가 텍스트 메시지만으로 음식점, 마트, 소매점에서 상품을 주문하고 배달받을 수 있는 자동화 서비스를 출시했다. 사용자는 DoorDash 앱을 열지 않고도 AI 에이전트에게 필요한 물품을 텍스트로 요청하면, 에이전트가 사용자의 디지털 정보를 통합하여 주문을 처리한다. DoorDash는 동시에 Google 소유의 Wing과의 드론 배달 확대 파트너십도 발표했다.</p>
+
+<p><strong>English Summary</strong>: AI startup Instinct announced a partnership with DoorDash enabling users to order from restaurants, grocery stores, and retail shops via text messages to an AI agent, which then processes deliveries. The agent can integrate user details from their digital life (such as event dates and addresses) to streamline orders, and can process grocery lists or recipes from screenshots. DoorDash simultaneously announced an expansion of drone-delivery services with Google-owned Wing.</p>
+
+<p><strong>핵심 키워드</strong>: DoorDash, Instinct, Noah Shinn, Google Wing, AI agent</p>
+
+<h3 id="2-엔비디아의-중국-비공개-합의-딥씍의-ai-성장-촉진">2. <a href="https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/">엔비디아의 중국 비공개 합의, 딥씍의 AI 성장 촉진</a></h3>
+<p><strong>출처</strong>: TechCrunch AI · <strong>중요도</strong>: 높음</p>
+
+<p><strong>한국어 요약</strong>: 엔비디아가 2019년 멜라녹스 인수 시 중국 규제당국과 맺은 비공개 합의로 중국 기업들이 고속 네트워킹 기술에 접근할 수 있었다. 이 합의는 멜라녹스의 핵심 기술을 미국으로 이전하지 않겠다는 조건을 포함했다. 중국 AI 연구소 딥씍은 이러한 기술 접근으로 단 600만 달러의 훈련 비용으로 프론티어급 LLM 모델 V3를 개발할 수 있었다.</p>
+
+<p><strong>English Summary</strong>: Nvidia’s nonpublic agreement with Chinese regulators during its 2019 Mellanox acquisition ensured Chinese companies could access the networking technology, with provisions keeping the technology outside U.S. regulatory reach. This agreement enabled Chinese AI lab DeepSeek to develop its frontier-grade V3 model at a remarkably low training cost of under $6 million, representing a significant milestone in open-weight AI model development.</p>
+
+<p><strong>핵심 키워드</strong>: Nvidia, Jensen Huang, DeepSeek, Mellanox, Chinese government, V3 model</p>
+
+<h3 id="3-suno-ai-음악-생성-플랫폼에-인간-개입도-표시-라벨-도입">3. <a href="https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/">Suno, AI 음악 생성 플랫폼에 인간 개입도 표시 라벨 도입</a></h3>
+<p><strong>출처</strong>: TechCrunch AI · <strong>중요도</strong>: 높음</p>
+
+<p><strong>한국어 요약</strong>: AI 음악 생성 플랫폼 Suno는 완전 AI 생성 음악과 인간이 개입된 음악을 구분하는 새로운 라벨 도입을 계획하고 있습니다. CEO Mikey Shulman은 단일 프롬프트로 생성된 곡은 명확히 표시해야 하며, 여러 프롬프트를 사용한 곡은 인간 개입이 있는 것으로 간주해야 한다고 주장했습니다. YouTube의 완전 AI 생성 곡 수익화 정책을 지지하면서도, 창작 과정의 투명성과 아티스트의 선택권 보호의 균형을 추구하고 있습니다.</p>
+
+<p><strong>English Summary</strong>: Suno is introducing a new label to distinguish between fully AI-generated music and tracks with human involvement, supporting YouTube’s decision to demonetize purely AI-generated content. The company proposes that tracks created with a single prompt should be clearly labeled, while those using multiple prompts are considered to have human involvement, aiming to balance transparency with artist privacy.</p>
+
+<p><strong>핵심 키워드</strong>: Suno, Mikey Shulman, YouTube, TechCrunch</p>
+
+<h3 id="4-openai-총기-사건-소송-기각-신청chatgpt-대화-공개-거부-패소">4. <a href="https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/">OpenAI, 총기 사건 소송 기각 신청…ChatGPT 대화 공개 거부 패소</a></h3>
+<p><strong>출처</strong>: TechCrunch AI · <strong>중요도</strong>: 높음</p>
+
+<p><strong>한국어 요약</strong>: OpenAI는 텀블러 릿지 학교 총기 사건 소송에서 기각을 신청했으나, 판사가 용의자의 ChatGPT 로그 공개를 허용했다. OpenAI는 채팅봇 제작사가 사용자 행동에 대한 법적 책임이 없다고 주장하고 있으며, 이는 AI 산업 전반의 주의의무 문제로 확대되고 있다.</p>
+
+<p><strong>English Summary</strong>: OpenAI sought dismissal of lawsuits filed after the Tumbler Ridge school shooting, arguing it has no legal duty to warn authorities about users’ ChatGPT interactions. A federal judge ruled that the shooter’s ChatGPT logs can be made public, raising broader questions about whether AI companies bear responsibility for user-generated harms.</p>
+
+<p><strong>핵심 키워드</strong>: OpenAI, ChatGPT, Tumbler Ridge, Jesse Van Rootselaar, U.S. District Judge Jacqueline Corley</p>
+
+<h3 id="5-ai-암호화-위험-논란-소통-문제-드러내다">5. <a href="https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/">AI 암호화 위험 논란, 소통 문제 드러내다</a></h3>
+<p><strong>출처</strong>: MIT Technology Review · <strong>중요도</strong>: 높음</p>
+
+<p><strong>한국어 요약</strong>: Anthropic이 Claude를 이용해 격자 기반 암호화를 해독하는 방법을 발견했다는 연구 결과가 공개되며 암호화 붕괴 우려가 제기됐다. 다만 양자컴퓨터가 필요해 현실적 위험은 낮지만, 사전 공지 부족으로 시장 혼란이 발생했다. NSA와 주요 AI 기업들은 양자 안전 암호화로의 즉시 전환을 권고했다.</p>
+
+<p><strong>English Summary</strong>: Anthropic’s Claude AI discovered a potential method to crack advanced lattice-based cryptography, but the breakthrough would require an impractically large quantum computer. The incident exposed poor communication protocols, as premature social media posts sparked unwarranted panic before the actual research was published. Government agencies and major AI companies subsequently recommended immediate transition to quantum-resistant encryption.</p>
+
+<p><strong>핵심 키워드</strong>: Anthropic, Claude, MIT, NSA, Vinod Vaikuntanathan, Steve Weis</p>
+
+<h3 id="6-openai-과학자-ai-개발-속도-조절-방안-제시">6. <a href="https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/">OpenAI 과학자, AI 개발 속도 조절 방안 제시</a></h3>
+<p><strong>출처</strong>: MIT Technology Review · <strong>중요도</strong>: 높음</p>
+
+<p><strong>한국어 요약</strong>: OpenAI의 수석 과학자 야쿱 파초츠키는 AI 기업들 간의 경쟁 심화로 인한 위험성을 경고하며, 국내외 기업 간 협력을 통한 AI 개발 속도 조절 방안을 제안했다. 그는 통제 불가능한 AI 시스템의 출현 가능성을 가장 우려하고 있으며, 이를 막기 위한 강제적 규제 메커니즘의 필요성을 강조했다.</p>
+
+<p><strong>English Summary</strong>: OpenAI’s chief scientist Jakub Pachocki warns of the risks of an AI arms race between companies and proposes a mechanism to enforce an AI development slowdown. He expresses concern that unchecked AI development could lead to systems smarter than humans that people cannot control, emphasizing the urgent need for international cooperation and coordination among AI labs.</p>
+
+<p><strong>핵심 키워드</strong>: OpenAI, Jakub Pachocki, MIT Technology Review</p>
+
+<h3 id="7-cohere-오픈소스-음성인식-모델-업그레이드-및-나노-버전-출시">7. <a href="https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/">Cohere, 오픈소스 음성인식 모델 업그레이드 및 나노 버전 출시</a></h3>
+<p><strong>출처</strong>: TechCrunch AI · <strong>중요도</strong>: 높음</p>
+
+<p><strong>한국어 요약</strong>: 캐나다 AI 기업 Cohere가 더 낮은 단어 오류율을 가진 Transcribe 2 모델을 출시했다. 새로운 나노 버전은 4억 5천만 개의 매개변수를 갖추고 소비자 기기에서 실행 가능하다. Transcribe 2는 단어 수준 타임스탬프와 자동 언어 감지 기능을 추가했으며, HuggingFace의 OpenASR 리더보드에서 최고 순위를 기록했다.</p>
+
+<p><strong>English Summary</strong>: Cohere launched Transcribe 2, an improved open-source transcription model with lower word error rate than its predecessor, along with a new Nano version featuring 450 million parameters that runs on consumer devices. The model includes word-level timestamps, automatic language detection, and outperforms closed models like ElevenLabs’ Scribe v3 on HuggingFace’s OpenASR leaderboard.</p>
+
+<p><strong>핵심 키워드</strong>: Cohere, Transcribe 2, Transcribe Nano, HuggingFace, OpenASR, ElevenLabs</p>
+
+<h3 id="8-openai-과학자-ai-개발-속도-조절-필요">8. <a href="https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/">OpenAI 과학자 “AI 개발 속도 조절 필요”</a></h3>
+<p><strong>출처</strong>: MIT Technology Review · <strong>중요도</strong>: 높음</p>
+
+<p><strong>한국어 요약</strong>: OpenAI의 수석 과학자 Pachocki는 AI 기업 간 협력 없이는 위험에 처할 수 있다고 경고했습니다. 그는 모델 성능을 추적하는 ‘perplexity’ 지표를 통해 기업들의 진전을 비교하고 개발 속도 조절을 강제할 수 있는 방안을 제시했습니다. 올해 AI의 수학 분야 급진전은 향후 몇 개월 내 더 큰 변화를 예고하고 있습니다.</p>
+
+<p><strong>English Summary</strong>: OpenAI’s Chief Scientist Pachocki warns that without cooperation between AI companies, the industry faces potential disaster and advocates for establishing monitoring mechanisms to control development pace. He proposes using perplexity metrics as a better measure of AI progress than standard benchmarks and predicts major breakthroughs in recursive self-improvement and deep learning within months.</p>
+
+<p><strong>핵심 키워드</strong>: OpenAI, Pachocki, Sam Altman, Anthropic, Google DeepMind, Demis Hassabis</p>
+
+<h3 id="9-nvidia-microsoft-openai-등-ai-에이전트-상호운용성-표준-추진">9. <a href="https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect">Nvidia, Microsoft, OpenAI 등 AI 에이전트 상호운용성 표준 추진</a></h3>
+<p><strong>출처</strong>: The Verge AI · <strong>중요도</strong>: 높음</p>
+
+<p><strong>한국어 요약</strong>: OpenAI, Nvidia, Microsoft, Notion이 AI 에이전트 간 상호운용성을 위한 새로운 이니셔티브를 발표했다. 이들은 ‘Interoperable Context’ 표준을 채택하여 서로 다른 AI 에이전트 간 기술, 플러그인, 명령어를 공유할 수 있도록 하겠다고 약속했다. 이를 통해 사용자는 더 많은 선택지를 얻고, 새로운 AI 에이전트 도입 시 재학습 비용을 줄일 수 있게 된다.</p>
+
+<p><strong>English Summary</strong>: OpenAI, Nvidia, Microsoft, and Notion announced a new initiative to establish AI agent interoperability standards. The companies committed to adopting and extending ‘Interoperable Context’ standards that will enable AI agents to share skills, plugins, and instructions across platforms. This effort aims to give users more choice while reducing the need to re-teach AI agents when adopting new systems.</p>
+
+<p><strong>핵심 키워드</strong>: OpenAI, Nvidia, Microsoft, Notion, Interoperable Context</p>
+
+<h3 id="10-ai-편집증의-시대-할리우드의-ai-사용-논란">10. <a href="https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia">AI 편집증의 시대: 할리우드의 AI 사용 논란</a></h3>
+<p><strong>출처</strong>: The Verge AI · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 드림웍스의 애니메이션 영화 ‘슈렉 5’ 티저가 공개되자 일부 시청자들이 생성형 AI 사용 의혹을 제기했다. 영화 장면의 부자연스러운 부분이 AI 생성으로 보인다는 주장이 나왔지만, 실제 AI 사용 여부는 불명확하다. 이는 AI에 대한 부정적 감정이 증폭되면서 실제 AI 사용 여부와 관계없이 추측과 의심의 문화가 형성되고 있음을 보여준다.</p>
+
+<p><strong>English Summary</strong>: DreamWorks’ Shrek 5 teaser sparked accusations of AI usage after viewers noticed an unusual animation sequence, though it remains unclear if generative AI was actually used. The incident highlights growing ‘AI paranoia’ in entertainment, where negative sentiment toward AI technology causes audiences to suspect its presence even without concrete evidence.</p>
+
+<p><strong>핵심 키워드</strong>: DreamWorks, Shrek 5, Mike Myers, Eddie Murphy</p>
+
+<h2 id="연구-research">연구 (Research)</h2>
+
+<h3 id="1-텍스트-기반-인과관계-추정-벤치마크-trace">1. <a href="https://arxiv.org/abs/2612.06351">텍스트 기반 인과관계 추정 벤치마크: TRACE</a></h3>
+<p><strong>출처</strong>: arXiv cs.AI · <strong>중요도</strong>: 높음</p>
+
+<p><strong>한국어 요약</strong>: 본 논문은 텍스트 공변량을 포함한 평균 치료 효과(ATE) 추정을 위한 TRACE 벤치마크를 제시합니다. 소스와 타겟 집단의 공변량 및 인과 메커니즘이 다른 상황에서 대규모 언어모델(LLM)의 텍스트 해석 및 수학적 추론 능력을 활용하여 인과 추론을 수행합니다. 개방형 텍스트 데이터를 통한 개인 내러티브와 목표 모집단 효과를 연결하는 새로운 접근 방식을 제안합니다.</p>
+
+<p><strong>English Summary</strong>: This paper introduces TRACE, a benchmark for Average Treatment Effect (ATE) estimation using open-ended text covariates. It leverages Large Language Models’ capabilities in text interpretation and mathematical reasoning to perform causal inference when source and target populations differ in covariates and causal mechanisms. The work addresses the challenge of connecting individual narratives to target-population effects in causal inference.</p>
+
+<p><strong>핵심 키워드</strong>: TRACE benchmark, Average Treatment Effect (ATE), Large Language Models, causal inference, text covariates</p>
+
+<h3 id="2-개인화-llm-에이전트의-암묵적-선호도-업데이트-실패-원인">2. <a href="https://arxiv.org/abs/2612.06323">개인화 LLM 에이전트의 암묵적 선호도 업데이트 실패 원인</a></h3>
+<p><strong>출처</strong>: arXiv cs.AI · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 본 연구는 사용자와 개인화된 AI 어시스턴트 간의 정렬이 정적인 상태가 아니며, 사용자의 선호도 변화가 명시적 선언보다는 생활 사건을 통해 전달된다는 점을 지적합니다. 새로운 진단 프레임워크를 도입하여 모델 단독의 능력이 아닌 상호작용 시스템 전체의 성질로서 선호도 개정이 성공적으로 반영되는지를 평가합니다.</p>
+
+<p><strong>English Summary</strong>: This research paper presents a diagnostic framework examining why personalized LLM agents fail to update user preferences that are communicated implicitly through life events rather than explicit declarations. The study emphasizes that preference alignment is a property of the coupled interaction system rather than an isolated model capability.</p>
+
+<p><strong>핵심 키워드</strong>: arXiv, LLM agents, user preference, personalized assistants, alignment</p>
+
+<h3 id="3-대규모-언어모델의-자율적-의사결정-분석-능력-연구">3. <a href="https://arxiv.org/abs/2612.06327">대규모 언어모델의 자율적 의사결정 분석 능력 연구</a></h3>
+<p><strong>출처</strong>: arXiv cs.AI · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 본 논문은 7개의 대규모 언어모델(LLM)이 고전적인 의사결정 문제인 Oil Wildcatter 영향도 분석을 자율적으로 수행할 수 있는지 테스트했습니다. 연구 결과, 구조화된 출력 형식 결함을 수정한 후 단일 단계 작업은 신뢰할 수 있지만, 복합적인 통합 작업에서는 한계가 있음을 발견했습니다. LLM의 의사결정 분석 능력의 경계를 명확히 하는 중요한 연구입니다.</p>
+
+<p><strong>English Summary</strong>: This paper evaluates whether seven large language models from four providers can autonomously perform decision analysis using the Oil Wildcatter influence diagram benchmark. Results show that narrow, single-step tasks are reliable after fixing a structured-output defect (reasoning field must precede numeric answers), but integration-level computations remain problematic.</p>
+
+<p><strong>핵심 키워드</strong>: Large Language Models, Oil Wildcatter, influence diagrams, decision analysis</p>
+
+<h3 id="4-자가-개선형-ai-에이전트를-위한-구조화된-워크플로우-최적화">4. <a href="https://arxiv.org/abs/2612.06334">자가 개선형 AI 에이전트를 위한 구조화된 워크플로우 최적화</a></h3>
+<p><strong>출처</strong>: arXiv cs.AI · <strong>중요도</strong>: 높음</p>
+
+<p><strong>한국어 요약</strong>: 본 논문은 AI 에이전트 워크플로우의 신뢰성 있는 배포를 위해 구조화된 워크플로우 최적화(SWO) 프레임워크를 제안한다. 프롬프트, 도구, 라우팅 로직, 워크플로우 구조, 코드 등에서 발생하는 복잡한 실패를 자동으로 진단하고 개선할 수 있다. 평가 기반의 반복적 최적화 방식으로 인간의 개입을 최소화한다.</p>
+
+<p><strong>English Summary</strong>: This paper introduces Structured Workflow Optimization (SWO), an evaluation-driven framework that automates the diagnosis and improvement of AI agent workflow failures without extensive human intervention. SWO can identify and fix issues across prompts, tools, routing logic, workflow structure, and code components. The framework enables iterative self-improvement of complex agent systems.</p>
+
+<p><strong>핵심 키워드</strong>: SWO, AI agents, workflow optimization, arXiv</p>
+
+<h3 id="5-ownpi-자신만의-주임-연구원">5. <a href="https://arxiv.org/abs/2612.06341">OwnPI: 자신만의 주임 연구원</a></h3>
+<p><strong>출처</strong>: arXiv cs.AI · <strong>중요도</strong>: 높음</p>
+
+<p><strong>한국어 요약</strong>: arXiv에 발표된 연구는 OwnPI라는 AI 연구 에이전트를 소개합니다. 이 에이전트는 초기 질문부터 과학 논문 작성 및 관련 자료 준비까지 전체 연구 프로세스를 자동화하도록 설계되었습니다. 현재 신경과학 및 관련 분야에 초점을 맞추고 있으며, 모듈화된 아키텍처를 통해 여러 연구 작업을 하나의 지속적인 워크플로우로 조율합니다.</p>
+
+<p><strong>English Summary</strong>: OwnPI is an AI research agent designed to automate end-to-end research workflows from initial questions to scientific manuscript preparation. The agent coordinates multiple research tasks into a sustained workflow and currently specializes in neuroscience and related fields with a modular architecture.</p>
+
+<p><strong>핵심 키워드</strong>: OwnPI, arXiv, neuroscience, AI research agent</p>
+
+<h3 id="6-nomi-mem-llm-에이전트를-위한-해마-신피질-영감형-희소-밀집-메모리-자기조직화">6. <a href="https://arxiv.org/abs/2612.06375">Nomi-Mem: LLM 에이전트를 위한 해마-신피질 영감형 희소-밀집 메모리 자기조직화</a></h3>
+<p><strong>출처</strong>: arXiv cs.AI · <strong>중요도</strong>: 높음</p>
+
+<p><strong>한국어 요약</strong>: 본 연구는 인간의 해마-신피질 상호작용에서 영감을 받아 LLM 에이전트의 장시간 상호작용에서 관련 정보 검색을 개선하는 Nomi-Mem을 제안한다. 기존 방법들이 연관성 메모리 조직과 증거 검색을 분리하여 시간적으로 먼 상호작용의 관련 정보를 놓치는 문제를 해결한다. 희소-밀집 메모리 구조를 통해 LLM 에이전트가 더욱 효과적으로 정보를 보유하고 재사용할 수 있도록 한다.</p>
+
+<p><strong>English Summary</strong>: Nomi-Mem proposes a sparse-dense memory architecture inspired by hippocampal-neocortical interactions in human memory to improve associative access and evidence retrieval for LLM agents over extended interactions. The method addresses limitations of existing approaches that decouple memory organization from fine-grained evidence retrieval, enabling agents to identify related information even from temporally distant interactions.</p>
+
+<p><strong>핵심 키워드</strong>: Nomi-Mem, LLM agents, hippocampus-neocortex, sparse-dense memory, arXiv</p>
+
+<h3 id="7-머신러닝-모델-해석을-위한-4단계-프레임워크-제안">7. <a href="https://arxiv.org/abs/2612.06379">머신러닝 모델 해석을 위한 4단계 프레임워크 제안</a></h3>
+<p><strong>출처</strong>: arXiv cs.AI · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 본 연구는 머신러닝 모델의 해석가능성을 위해 인식(Recognition), 행동(Behavior), 결정(Decision), 예측(Prediction)의 4가지 구성적 지능 수준을 제안한다. 각 수준은 객체 인식부터 목표 달성을 위한 경로 선택까지의 계층적 과정을 정의하며, 다음 토큰 예측과 확률적 외삽이 모든 수준에서 작동할 수 있음을 설명한다.</p>
+
+<p><strong>English Summary</strong>: This paper proposes a four-level compositional framework for interpreting machine learning models: Recognition (identifying objects), Behavior (understanding capabilities), Decision (selecting paths toward goals), and Prediction (next-token prediction and probabilistic extrapolation). The framework establishes a hierarchical structure for understanding AI model interpretability across different operational levels.</p>
+
+<p><strong>핵심 키워드</strong>: arXiv, cs.AI, 2612.06379v1</p>
+
+<h3 id="8-실행-궤적의-다중에이전트-클러스터링을-통한-라벨-없는-프롬프트-최적화">8. <a href="https://arxiv.org/abs/2612.06387">실행 궤적의 다중에이전트 클러스터링을 통한 라벨 없는 프롬프트 최적화</a></h3>
+<p><strong>출처</strong>: arXiv cs.AI · <strong>중요도</strong>: 높음</p>
+
+<p><strong>한국어 요약</strong>: 본 연구는 대규모 언어모델(LLM)이 에이전트로 독립적으로 작동할 때 발생하는 작업 불일치 문제를 해결하기 위한 메타-프롬프팅 방법을 제시합니다. 타겟 명령어 세트를 최적화하여 에이전트의 정렬성과 성능을 향상시키는 방식을 제안하며, 이는 LLM이 다양한 중요한 시스템에 적용될 때 의사결정의 안정성을 높입니다.</p>
+
+<p><strong>English Summary</strong>: This paper proposes a meta-prompting approach to optimize target instruction sets for LLMs operating autonomously as agents, addressing task misalignment issues. The method leverages multi-agent clustering of execution trajectories to improve alignment and performance without requiring labeled data.</p>
+
+<p><strong>핵심 키워드</strong>: Large Language Models, Meta-prompting methods, Agent alignment, Prompt optimization</p>
+
+<h3 id="9-워크플로우-변화-하에서-에이전트-하네스의-자동-수정-기법">9. <a href="https://arxiv.org/abs/2612.06385">워크플로우 변화 하에서 에이전트 하네스의 자동 수정 기법</a></h3>
+<p><strong>출처</strong>: arXiv cs.AI · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 본 논문은 대규모 언어모델 기반 자율 진화 에이전트에서 분포 변화에 따른 의사결정 오류를 해결하기 위해 HARNESS-SHIFT 절차를 제안합니다. 이는 수정 가능한 편집 사항들의 합의안을 원본 정책의 폴백으로 저장하여 회귀 테스트를 통과하면서도 분포 변화 하에서 일관된 성능을 유지합니다. 진단 쿼리를 통해 정확도를 특성화하고 제한합니다.</p>
+
+<p><strong>English Summary</strong>: HARNESS-SHIFT is a novel procedure for revising decision-making rules in LLM-based agents that handles distribution shifts. The method identifies consensus among admissible edits and uses the original policy as a fallback, allowing scaffolding modifications to maintain consistency across regression tests and policy changes.</p>
+
+<p><strong>핵심 키워드</strong>: HARNESS-SHIFT, LLM agents, scaffolding, distribution shift</p>
+
+<h3 id="10-신뢰할-수-있는-llm-판정-적응형-jev-캐스케이드를-통한-오류-제어">10. <a href="https://arxiv.org/abs/2612.06384">신뢰할 수 있는 LLM 판정: 적응형 JEV 캐스케이드를 통한 오류 제어</a></h3>
+<p><strong>출처</strong>: arXiv cs.AI · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 본 논문은 온라인 환경에서 대규모 언어모델(LLM)의 판정 오류를 제어하는 문제를 다룬다. 기존 선택적 판정 방법은 사전 보정 데이터가 필요한 반면, JEV 기반 캐스케이드는 신뢰도 점수를 활용하지만 명시적 오류 제어가 부족하다. 이를 해결하기 위해 적응형 JEV 캐스케이드 방식을 제안하여 사전 데이터 없이도 통계적 오류 보장을 제공한다.</p>
+
+<p><strong>English Summary</strong>: This paper addresses the challenge of controlling error rates when using LLMs as judges in online settings. The authors propose an adaptive JEV cascade approach that combines the benefits of selective judging (statistical error guarantees) with native confidence scores, eliminating the need for pre-deployment calibration data while maintaining explicit error control.</p>
+
+<p><strong>핵심 키워드</strong>: Large Language Models, JEV (Just Enough Validation), cascade methods, error rate control</p>
+
+<h2 id="산업-동향-industry">산업 동향 (Industry)</h2>
+
+<h3 id="1-구글캐글-ai-에이전트-평가-집중-과정-출시">1. <a href="https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/">구글·캐글, AI 에이전트 평가 집중 과정 출시</a></h3>
+<p><strong>출처</strong>: Google AI Blog · <strong>중요도</strong>: 높음</p>
+
+<p><strong>한국어 요약</strong>: 구글과 캐글이 AI 에이전트 평가에 특화된 ‘5일 AI 평가 집중 과정’을 2027년 1월 25-29일 무료로 개설한다. 200만 명 이상이 참여한 기존 AI 집중 과정에 이어 이번 과정은 배포된 에이전트의 성능을 정성적 평가에서 벗어나 체계적으로 측정하는 방법을 가르친다. 화이트페이퍼, 팟캐스트, 코드랩, 실제 캐글 벤치마크 사례 연구로 구성되며 모든 모델과 프레임워크에 적용 가능하다.</p>
+
+<p><strong>English Summary</strong>: Google and Kaggle are launching a free 5-Day AI Evaluation Intensive course (January 25-29, 2027) designed for developers and AI engineers who have deployed AI agents. The course teaches rigorous, repeatable evaluation methods through whitepapers, podcasts, codelabs, and real-world Kaggle benchmark case studies, enabling practitioners to measure AI agent performance and identify failures before users encounter them.</p>
+
+<p><strong>핵심 키워드</strong>: Google, Kaggle, AI Evaluation Intensive</p>
+
+<h3 id="2-오픈-가중치-모델을-위한-하네스-어댑터-개발">2. <a href="https://huggingface.co/blog/harness-adapters-for-all">오픈 가중치 모델을 위한 하네스 어댑터 개발</a></h3>
+<p><strong>출처</strong>: HuggingFace Blog · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 허깅페이스 커뮤니티에서 오픈 가중치 모델이 기존 도구와 호환되도록 하는 소형 가중치 세트인 하네스 어댑터를 개발했습니다. Inkling 2 Mini 어댑터는 Terminal-Bench 2.1에서 기본 모델 대비 성능을 56.2%에서 70.8%로 향상시켰으며, 커뮤니티는 이미 약 200개의 공개 실험을 진행 중입니다.</p>
+
+<p><strong>English Summary</strong>: HuggingFace community has developed harness adapters—small sets of weights that improve open-weight models’ compatibility with existing tools. The Inkling 2 Mini adapter achieved 70.8% task completion on Terminal-Bench 2.1 compared to 56.2% for the base model, with community members already creating ~200 published implementations.</p>
+
+<p><strong>핵심 키워드</strong>: HuggingFace, Inkling 2 Mini, Terminal-Bench 2.1, Pi, Codex CLI</p>
+
+<h2 id="커뮤니티-community">커뮤니티 (Community)</h2>
+
+<h3 id="1-2026년-ai-음악-지수-국내-신보-속-ai-생성-음악-비중-분석">1. <a href="https://intrect.io/research/ai-music-index-2026/">2026년 AI 음악 지수: 국내 신보 속 AI 생성 음악 비중 분석</a></h3>
+<p><strong>출처</strong>: GeekNews · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 본 연구는 멜론 신보 중 AI로 생성된 음악의 비중을 체계적으로 분석했습니다. YouTube 설명과 멜론 크레딧 등 공개 정보를 기준으로 하면, 신호된 곡 중 공개된 AI 곡은 0.9%, 신호되지 않은 곡 중에는 0.0%입니다. 다만 멜론의 크레딧·앨범 소개·가사 등을 종합하면 AI 음악의 비중이 더 높게 나타나며, 연구진은 출처를 확대한 재판정을 통해 더 정확한 통계를 제시했습니다.</p>
+
+<p><strong>English Summary</strong>: This research analyzes the proportion of AI-generated music in Korean new releases using Melon music platform data. Based on public disclosures on YouTube and Melon credits, only 0.9% of flagged tracks and 0.0% of unflagged tracks are explicitly labeled as AI-generated. However, when including comprehensive Melon metadata sources, the proportion of disclosed AI music appears significantly higher, suggesting underreporting of AI-generated content.</p>
+
+<p><strong>핵심 키워드</strong>: Melon, YouTube, 2026 AI Music Index, GeekNews</p>
+
+<h3 id="2-ai-기반-매칭-앱-zuz---사람과-사람을-연결하다">2. <a href="topic?id=38592">AI 기반 매칭 앱 ZUZ - 사람과 사람을 연결하다</a></h3>
+<p><strong>출처</strong>: GeekNews · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 콕탈의 옥창훈이 선보이는 ZUZ는 AI 기술을 활용하여 잘 맞는 사람들을 찾아 연결해주는 애플리케이션이다. AI가 인간관계를 중개하는 역할을 할 수 있다는 고민에서 출발하여 개발된 이 서비스는 사람과 사람을 이어주는 새로운 방식의 플랫폼을 제시한다.</p>
+
+<p><strong>English Summary</strong>: ZUZ is an AI-powered matching application developed by Coktail’s Changmin Ok that connects people who are well-suited for each other. Born from the idea of leveraging AI to mediate human connections, the app represents a novel approach to linking individuals through intelligent matching algorithms.</p>
+
+<p><strong>핵심 키워드</strong>: ZUZ, Coktail, Changmin Ok</p>
+
+<h3 id="3-ai가-발견한-정수-곱셈-알고리듬-이론과-실제의-간극">3. <a href="https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html">AI가 발견한 정수 곱셈 알고리듬: 이론과 실제의 간극</a></h3>
+<p><strong>출처</strong>: GeekNews · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 비탈릭 부테린의 글에서 AI가 발견한 정수 곱셈 알고리듬이 이론적으로는 n log n보다 빠르지만, 실제 적용에는 어려움이 있다는 점을 다룬다. 이는 AI 수학 연구의 흥미로운 사례로, 이론적 우수성과 실무 적용성 사이의 괴리를 보여준다.</p>
+
+<p><strong>English Summary</strong>: Vitalik Buterin discusses an integer multiplication algorithm discovered by AI that theoretically outperforms n log n complexity but faces practical implementation challenges. This case illustrates the gap between theoretical advancement and real-world applicability in AI-driven mathematical research.</p>
+
+<p><strong>핵심 키워드</strong>: Vitalik Buterin, AI algorithm, integer multiplication, n log n</p>
+
+<h3 id="4-소프트웨어-산업을-지탱한-능력-격차의-소멸">4. <a href="https://blog.con.rs/2026/12/02/capability-gap.html">소프트웨어 산업을 지탱한 능력 격차의 소멸</a></h3>
+<p><strong>출처</strong>: GeekNews · <strong>중요도</strong>: 높음</p>
+
+<p><strong>한국어 요약</strong>: 소프트웨어 산업은 대다수 사용자가 소프트웨어를 작성할 수 없었던 능력 격차 위에 성장했다. 이로 인해 비용을 많은 사용자에게 분산시키는 중간 시장 전략, 승자독식 구조, 구독 기반 모델이 형성되었다. 그러나 AI로 인해 컴퓨터가 사용자를 이해하게 되면서 이 격차가 사라지고 있으며, 소프트웨어 산업의 기존 구조에 근본적인 변화가 일어날 것으로 예상된다.</p>
+
+<p><strong>English Summary</strong>: The software industry was built on a capability gap where most people couldn’t write software, leading to centralized products, winner-take-all markets, and subscription models spreading development costs. As AI enables computers to understand users directly, this fundamental gap is disappearing, challenging the industry’s existing business structures and delivery models.</p>
+
+<p><strong>핵심 키워드</strong>: software industry, AI, capability gap, business models, SaaS</p>
+
+<h3 id="5-ai로-만든-무료-adobe-대체-소프트웨어-과연-가능할까">5. <a href="https://matduggan.com/so-all-software-is-free-as-in-money-now/">AI로 만든 무료 Adobe 대체 소프트웨어, 과연 가능할까?</a></h3>
+<p><strong>출처</strong>: GeekNews · <strong>중요도</strong>: 보통</p>
+
+<p><strong>한국어 요약</strong>: 저자는 AI를 활용해 Adobe Suite을 무료로 재현했다는 주장에 회의적이었으나, 실제 소프트웨어를 시험해보기로 결정했습니다. 기사는 기술 업계의 반복되는 패턴인 ‘어려운 문제를 쉽게 해결했다’는 주장의 허실성을 지적하면서, AI 기반 디자인 도구의 현실적 한계를 탐구합니다.</p>
+
+<p><strong>English Summary</strong>: The author initially dismissed claims that someone created a free Adobe Suite equivalent using AI, but decided to investigate further. The article explores the recurring tech industry pattern of claiming to easily solve complex problems, examining whether AI-powered design tools can truly replace professional software like Adobe’s suite.</p>
+
+<p><strong>핵심 키워드</strong>: Adobe Suite, AI, design software, free tools</p>
+
+<h3 id="6-ai-헬스-코치의-장기-효과-평가를-위한-시뮬레이션-기법">6. <a href="https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/">AI 헬스 코치의 장기 효과 평가를 위한 시뮬레이션 기법</a></h3>
+<p><strong>출처</strong>: GeekNews · <strong>중요도</strong>: 높음</p>
+
+<p><strong>한국어 요약</strong>: 구글이 AI 헬스 코치의 성능을 평가하기 위해 장기 시뮬레이션 방식을 도입했다. 기존의 단일 메시지 평가 방식과 달리, 수주간에 걸친 시뮬레이션된 사용자 상호작용을 통해 AI 에이전트의 개입이 실제로 효과적인지 판단할 수 있다. 이는 실사용자 연구의 시간과 비용 문제를 해결하면서도 현실적인 사용자 행동 패턴을 반영한 평가가 가능하다.</p>
+
+<p><strong>English Summary</strong>: Google is using longitudinal simulation to evaluate its AI Health Coach, moving beyond single-message testing to assess how interventions impact user behavior over weeks. The simulation framework models realistic user scenarios like schedule changes and fatigue to judge whether the agent makes appropriate decisions in context, rather than just evaluating individual responses.</p>
+
+<p><strong>핵심 키워드</strong>: Google Health Coach, AI simulation, evaluation methodology</p>]]></content><author><name></name></author><category term="ai" /><category term="AI accountability" /><category term="AI agent" /><category term="AI agents" /><category term="AI behavior" /><category term="AI coding agents" /><category term="AI coding assistant" /><category term="AI disclosure" /><category term="AI evaluation" /><category term="AI framework" /><category term="AI hardware" /><category term="AI impact" /><category term="AI inference costs" /><category term="AI interoperability" /><category term="AI matching" /><category term="AI mathematics" /><category term="AI music analysis" /><category term="AI music generation" /><category term="AI regulation" /><category term="AI reliability" /><category term="AI research agent" /><summary type="html"><![CDATA[수집 시각: 2026-12-08 07:07 UTC 총 38건]]></summary></entry><entry><title type="html">2026-12-07 AI 데일리 브리핑</title><link href="https://jeonggeunjo.github.io/AI-NEWS/ai/2026/12/07/ai-daily.html" rel="alternate" type="text/html" title="2026-12-07 AI 데일리 브리핑" /><published>2026-12-07T00:07:00+09:00</published><updated>2026-12-07T00:07:00+09:00</updated><id>https://jeonggeunjo.github.io/AI-NEWS/ai/2026/12/07/ai-daily</id><content type="html" xml:base="https://jeonggeunjo.github.io/AI-NEWS/ai/2026/12/07/ai-daily.html"><![CDATA[<blockquote>
   <table>
     <tbody>
       <tr>
@@ -1240,141 +1601,4 @@
 
 <p><strong>English Summary</strong>: Next Federation provides a deployment workflow for independently releasing Module Federation remotes without rebuilding the Next.js host. The approach uses immutable build paths, publish-first-promote-second strategy, and compatibility checks via nf-host-contract and nf-check-compat tools to ensure reliable releases and quick rollbacks across multiple hosts.</p>
 
-<p><strong>핵심 키워드</strong>: Next Federation, Module Federation, nf-host-contract, nf-check-compat</p>]]></content><author><name></name></author><category term="devops" /><category term="AWS" /><category term="B2B-delivery" /><category term="Build Management" /><category term="CDC-pipeline" /><category term="Component Hydration" /><category term="Deployment" /><category term="DevOps" /><category term="Go" /><category term="MQTT" /><category term="Module Federation" /><category term="Next.js" /><category term="Next.js App Router" /><category term="audit-trail" /><category term="change-data-capture" /><category term="compatibility testing" /><category term="component deployment" /><category term="containers" /><category term="data-migration" /><category term="deployment" /><category term="deployment-strategy" /><summary type="html"><![CDATA[수집 시각: 2026-12-06 02:24 UTC 총 8건]]></summary></entry><entry><title type="html">2026-12-06 프론트엔드 데일리 브리핑</title><link href="https://jeonggeunjo.github.io/AI-NEWS/frontend/2026/12/06/frontend-daily.html" rel="alternate" type="text/html" title="2026-12-06 프론트엔드 데일리 브리핑" /><published>2026-12-06T00:07:00+09:00</published><updated>2026-12-06T00:07:00+09:00</updated><id>https://jeonggeunjo.github.io/AI-NEWS/frontend/2026/12/06/frontend-daily</id><content type="html" xml:base="https://jeonggeunjo.github.io/AI-NEWS/frontend/2026/12/06/frontend-daily.html"><![CDATA[<blockquote>
-  <table>
-    <tbody>
-      <tr>
-        <td>수집 시각: 2026-12-06 02:20 UTC</td>
-        <td>총 14건</td>
-      </tr>
-    </tbody>
-  </table>
-</blockquote>
-
-<h2 id="커뮤니티">커뮤니티</h2>
-
-<h3 id="1-브라우저-기반-무료-ocr-백엔드-없이-이미지에서-텍스트-추출">1. <a href="https://dev.to/vothuong/free-ocr-entirely-in-the-browser-pulling-text-out-of-images-without-a-backend-460h">브라우저 기반 무료 OCR: 백엔드 없이 이미지에서 텍스트 추출</a></h3>
-<p><strong>출처</strong>: Dev.to JavaScript · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: WebAssembly로 컴파일된 Tesseract를 이용해 브라우저에서 직접 OCR을 수행할 수 있다. Web Worker에서 실행하여 CPU 부하를 분산시키고, 이미지 전처리와 언어별 데이터 캐싱으로 성능을 최적화한다. 인쇄된 텍스트 추출에 뛰어나며, 개인정보 보호와 비용 절감 이점이 있다.</p>
-
-<p><strong>English Summary</strong>: Tesseract compiled to WebAssembly enables client-side OCR directly in the browser without backend infrastructure. Running OCR in Web Workers prevents page janking, while preprocessing and language-pack caching optimize performance. This approach excels with printed text and provides privacy and cost benefits.</p>
-
-<p><strong>핵심 키워드</strong>: Tesseract, WebAssembly, Web Worker, Cache Storage</p>
-
-<h3 id="2-classlist를-활용한-css-클래스-관리-javascript-기초-560">2. <a href="https://dev.to/beey12345/the-classlistcss-basics-part-560-55ik">classList를 활용한 CSS 클래스 관리 (JavaScript 기초 5/60)</a></h3>
-<p><strong>출처</strong>: Dev.to JavaScript · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: JavaScript의 classList API를 사용하여 DOM 요소의 CSS 클래스를 동적으로 관리하는 방법을 설명합니다. add(), remove(), toggle(), contains(), replace() 등의 메서드를 통해 인라인 스타일 편집보다 효율적으로 클래스를 추가, 제거, 조건부 토글할 수 있습니다. 이는 더 깔끔한 코드와 유지보수성 향상을 제공합니다.</p>
-
-<p><strong>English Summary</strong>: This tutorial explains the classList API for dynamically managing CSS classes on DOM elements in JavaScript. It covers key methods like add(), remove(), toggle(), contains(), and replace() as alternatives to direct style manipulation, demonstrating why classList is considered a better practice for class management.</p>
-
-<p><strong>핵심 키워드</strong>: classList API, DOM elements, CSS classes, JavaScript</p>
-
-<h3 id="3-http-응답-미리보기가-64mb-다운로드를-버퍼링한-사건">3. <a href="https://dev.to/octri/how-a-tiny-http-response-preview-ended-up-buffering-a-64-mb-download-5716">HTTP 응답 미리보기가 64MB 다운로드를 버퍼링한 사건</a></h3>
-<p><strong>출처</strong>: Dev.to JavaScript · <strong>중요도</strong>: 높음</p>
-
-<p><strong>한국어 요약</strong>: Octri 모니터링 팀이 사용자 단말에서 성능 데이터를 수집할 때 메모리 효율성을 고려하면서 발생한 문제를 다룬다. response.clone()을 사용해 4KB 미리보기만 추출하려 했지만, 예상치 못하게 전체 64MB 응답이 메모리에 버퍼링되는 현상을 경험했다. 이는 JavaScript fetch API의 응답 복제 메커니즘과 관련된 흥미로운 성능 이슈를 보여준다.</p>
-
-<p><strong>English Summary</strong>: The Octri monitoring team encountered an unexpected issue while attempting to preview a small portion of HTTP responses to analyze failures without consuming server storage. Using response.clone() to extract only a 4KB preview inadvertently caused the entire 64MB response to be buffered in memory, revealing important performance implications for SDK developers.</p>
-
-<p><strong>핵심 키워드</strong>: Octri, fetch API, response.clone(), JavaScript</p>
-
-<h3 id="4-supabase-auth-session-missing-오류-해결-가이드">4. <a href="https://dev.to/ahmed_hassanyaseen_1b7ab/fix-supabase-auth-session-missing-on-page-load-and-on-the-reset-password-page-25h1">Supabase ‘Auth session missing!’ 오류 해결 가이드</a></h3>
-<p><strong>출처</strong>: Dev.to JavaScript · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: Supabase 인증을 사용할 때 페이지 로드 시 또는 비밀번호 재설정 페이지에서 ‘Auth session missing!’ 오류가 발생하는 문제를 다룬다. 이 오류는 세션이 존재하기 전에 getUser() 같은 함수가 호출될 때 발생하는 클라이언트 상태 오류이며, Lovable, Bolt, Replit 등으로 만든 앱에서 자주 나타난다. 세션 존재 여부를 확인하고 타이밍을 조절하여 문제를 해결할 수 있다.</p>
-
-<p><strong>English Summary</strong>: This tutorial addresses the ‘Auth session missing!’ error in Supabase authentication that occurs during initial page load or password reset flows. The error is a client-side state issue that happens when functions like getUser() are called before a session exists, commonly seen in apps built with AI coding tools on Supabase. The guide explains why the error occurs and provides solutions for handling authentication timing properly.</p>
-
-<p><strong>핵심 키워드</strong>: Supabase, Auth session, getUser(), Lovable, Bolt, Replit</p>
-
-<h3 id="5-http-리디렉션-미설정으로-인한-google-색인-문제-해결기">5. <a href="https://dev.to/zhengchuangpeng/my-game-site-had-a-shadow-copy-google-was-indexing-instead-two-canonical-bugs-that-cost-me-a-month-3b3c">HTTP 리디렉션 미설정으로 인한 Google 색인 문제 해결기</a></h3>
-<p><strong>출처</strong>: Dev.to JavaScript · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: GameHubStar 개발자가 Google Search Console에서 색인 수가 급격히 감소한 문제를 분석했다. HTTP에서 HTTPS로의 리디렉션 미설정과 Canonical 태그 오류 두 가지 버그로 인해 사이트의 절반이 중복 색인되고 있었다. Cloudflare 설정 변경과 Canonical 태그 수정으로 색인 성능이 대폭 개선되었다.</p>
-
-<p><strong>English Summary</strong>: A developer discovered two critical SEO bugs on their game site: missing HTTP-to-HTTPS redirect in Cloudflare and incorrect canonical tag configuration. These bugs caused Google to crawl and index a shadow copy of the site, wasting crawl budget and preventing proper indexing. Simple configuration fixes restored proper indexing and increased indexed pages from 48 to 172 within days.</p>
-
-<p><strong>핵심 키워드</strong>: GameHubStar, Google Search Console, Cloudflare, GitHub Pages, HTTP/HTTPS redirect</p>
-
-<h3 id="6-etsy-판매자를-위한-300dpi-다중-비율-월아트-자동-내보내기-및-20mb-이하-zip-분할">6. <a href="https://dev.to/_cfe1a931bfc889c84f7d5/automating-300-dpi-multi-ratio-wall-art-exports-sub-20mb-zip-splitting-for-etsy-sellers-15oh">Etsy 판매자를 위한 300DPI 다중 비율 월아트 자동 내보내기 및 20MB 이하 ZIP 분할</a></h3>
-<p><strong>출처</strong>: Dev.to JavaScript · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: Etsy에서 인쇄 가능한 월아트를 판매하는 판매자들을 위해 JavaScript 기반의 PrintPack Studio 도구가 개발됐다. 이 브라우저 기반 솔루션은 2:3, 3:4, 4:5 등 여러 종횡비로 300DPI 고해상도 이미지를 자동으로 내보내고, Etsy의 20MB 파일 크기 제한을 준수하도록 ZIP 파일을 자동 분할한다. 개발자가 직접 Photoshop에서 수동으로 처리하던 20분의 번거로운 작업을 자동화한다.</p>
-
-<p><strong>English Summary</strong>: A browser-based JavaScript tool called PrintPack Studio automates the export of 300 DPI multi-ratio wall art and splits archive files to comply with Etsy’s 20 MB digital upload limit. The client-side solution eliminates manual Photoshop resizing and file management tasks for Etsy sellers, supporting multiple aspect ratios (2:3, 3:4, 4:5, ISO A5-A1, 1:1) with exact pixel targets for print quality.</p>
-
-<p><strong>핵심 키워드</strong>: PrintPack Studio, LessworkApps, Etsy, 300 DPI, JavaScript</p>
-
-<h3 id="7-nextjs-마이크로-프론트엔드의-의존성-버전-호환성-관리">7. <a href="https://dev.to/thk101/what-happens-when-a-nextjs-micro-frontend-needs-a-newer-dependency-1hhe">Next.js 마이크로 프론트엔드의 의존성 버전 호환성 관리</a></h3>
-<p><strong>출처</strong>: Dev.to WebDev · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: next-federation을 이용한 Next.js 마이크로 프론트엔드 아키텍처에서 런타임에 로드되는 원격 컴포넌트의 의존성 버전 충돌을 관리하는 방법을 설명합니다. 호스트와 리모트 간의 공유 컨텍스트에서 버전 호환성을 보장하기 위해 requiredVersion 설정을 통해 버전 범위를 지정하고, 버전 불일치를 감지하는 실제 사례를 제시합니다.</p>
-
-<p><strong>English Summary</strong>: This article explains how to manage dependency version compatibility in Next.js micro-frontend architecture using next-federation, where remote React components are loaded at runtime. It demonstrates how to use requiredVersion settings to specify version ranges for shared dependencies between host and remote components, and shows how to detect and handle version mismatches.</p>
-
-<p><strong>핵심 키워드</strong>: next-federation, Module Federation, React, Vite, shared dependencies</p>
-
-<h3 id="8-무음-mp4-영상을-브라우저-캔버스와-마크다운으로-위키-가이드로-변환하기">8. <a href="https://dev.to/jieying_dev/turn-a-silent-mp4-into-a-wiki-guide-with-browser-canvas-and-markdown-2i6f">무음 MP4 영상을 브라우저 캔버스와 마크다운으로 위키 가이드로 변환하기</a></h3>
-<p><strong>출처</strong>: Dev.to JavaScript · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 브라우저 캔버스를 활용하여 무음 MP4 영상에서 안정적인 프레임을 추출하고 선택하는 기술을 설명합니다. 비디오 요소에 blob URL을 할당하여 로컬에서 디코딩하고, 프레임 차이 감지를 통해 의미 있는 화면 변화를 자동으로 감지합니다. 최종적으로 추출된 이미지와 지시사항으로 사용자가 쉽게 따라할 수 있는 절차 가이드를 만들 수 있습니다.</p>
-
-<p><strong>English Summary</strong>: This tutorial explains how to convert silent MP4 recordings into wiki guides by extracting stable frames using browser Canvas APIs. It demonstrates techniques for local video decoding, frame differencing to detect meaningful state changes, and automated screenshot selection without server uploads.</p>
-
-<p><strong>핵심 키워드</strong>: HTML5 Canvas, MP4 codec, frame differencing, blob URL, browser video API</p>
-
-<h3 id="9-oklch-색상-공간으로-tailwind-컬러-팰릿-자동-생성하기">9. <a href="https://dev.to/phong_on_f1faac56abb83b/generating-a-tailwind-color-scale-from-one-hex-with-oklch-in-about-80-lines-of-js-o2">OKLCH 색상 공간으로 Tailwind 컬러 팰릿 자동 생성하기</a></h3>
-<p><strong>출처</strong>: Dev.to JavaScript · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 한 개의 헥스 색상 코드로부터 Tailwind의 11단계 색상 팰릿을 생성하는 방법을 소개합니다. 기존 HSL 방식의 문제점(명도 불균형, 색상 왜곡)을 해결하기 위해 OKLCH 색상 공간을 활용하며, 약 80줄의 JavaScript 코드로 구현 가능합니다. OKLCH는 인지적 명도 변화를 균등하게 표현하여 모든 색상에서 일관된 시각적 단계를 제공합니다.</p>
-
-<p><strong>English Summary</strong>: This article demonstrates generating a Tailwind color scale with 11 shades (50-950) from a single hex color using OKLCH color space instead of HSL. OKLCH’s perceptual lightness (L), chroma (C), and hue (H) channels ensure equal visual steps across different hues, solving the uneven appearance problem in traditional HSL-based scaling.</p>
-
-<p><strong>핵심 키워드</strong>: OKLCH, Tailwind CSS, HSL, OKLab, JavaScript</p>
-
-<h3 id="10-빌링-서비스-다운-시-사용자-계정-접근성-설계">10. <a href="https://dev.to/thk101/your-billing-remote-is-down-can-customers-still-use-their-account-2lj7">빌링 서비스 다운 시 사용자 계정 접근성 설계</a></h3>
-<p><strong>출처</strong>: Dev.to WebDev · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 청구 시스템이 다운되었을 때도 사용자가 계정 페이지에서 이메일 변경 등의 작업을 할 수 있도록 설계하는 방법을 다룬다. Next.js Federation Island를 활용하여 빌링 UI를 독립적으로 배포하면서도 호스트 페이지에서 서비스 장애 상황을 적절히 처리하는 아키텍처를 제시한다. 개발자가 로컬에서 장애 상황을 시뮬레이션하고 테스트할 수 있는 실제 구현 예제도 제공한다.</p>
-
-<p><strong>English Summary</strong>: This article discusses how to design user account pages to remain functional even when billing services are down, using Next.js Federation Islands for independent deployment of billing UI. It provides architectural guidance on separating concerns between account and billing features, handling service failures gracefully, and testing outage scenarios locally.</p>
-
-<p><strong>핵심 키워드</strong>: Next.js, Federation Island, React Server Components, Microservices, Billing Service</p>
-
-<h3 id="11-gowind-admin-go-백엔드와-3가지-프론트엔드를-갖춘-엔터프라이즈-스캐폴드">11. <a href="https://dev.to/tx7do/three-frontends-one-backend-an-mit-go-admin-scaffold-with-rbac-ai-and-bi-built-in-48ea">GoWind Admin: Go 백엔드와 3가지 프론트엔드를 갖춘 엔터프라이즈 스캐폴드</a></h3>
-<p><strong>출처</strong>: Dev.to WebDev · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: MIT 라이선스의 GoWind Admin은 Go 백엔드와 React, Vue 기반의 3가지 프론트엔드를 제공하는 엔터프라이즈급 풀스택 관리자 스캐폴드다. 하나의 코드베이스 대신 3개의 독립적 구현으로 각 프레임워크 생태계에 최적화되며, RBAC, AI, BI 기능이 기본 제공된다. 동일한 백엔드 API로 모든 프론트엔드가 연결되어 있으며 상용 프로젝트에 무료로 사용 가능하다.</p>
-
-<p><strong>English Summary</strong>: GoWind Admin is an MIT-licensed, enterprise-grade full-stack admin scaffold featuring a Go backend and three parallel frontend implementations (React 19 + Ant Design, Vue3 + Element Plus, and Vue3 + Vben Admin). Instead of a single codebase with compatibility shims, each frontend is independently optimized for its ecosystem while connecting to an identical Go backend with the same API protocols and permission models. It includes built-in RBAC, AI, and BI capabilities and is free for commercial use.</p>
-
-<p><strong>핵심 키워드</strong>: GoWind Admin, Go, React 19, Vue3, Ant Design, Element Plus, Vben Admin, MIT License</p>
-
-<h3 id="12-nextjs-마이그레이션-레거시-대시보드-점진적-현대화">12. <a href="https://dev.to/thk101/a-nextjs-migration-for-the-dashboard-nobody-wants-to-touch-mo2">Next.js 마이그레이션: 레거시 대시보드 점진적 현대화</a></h3>
-<p><strong>출처</strong>: Dev.to WebDev · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 레거시 Next.js Pages Router 대시보드를 App Router로 마이그레이션할 때 한 번에 모든 것을 바꾸지 말고 단계적으로 진행하는 전략을 제시한다. next-federation 라이브러리를 활용해 개별 컴포넌트를 Vite 원격 빌드로 추출하고 런타임에 로드함으로써 기존 라우트는 유지하면서 점진적으로 마이그레이션할 수 있다. 이를 통해 대규모 변경으로 인한 버그 추적의 어려움을 피할 수 있다.</p>
-
-<p><strong>English Summary</strong>: The article presents a staged migration strategy for moving a legacy Next.js Pages Router dashboard to the App Router without replacing everything at once. Using the next-federation library, developers can extract individual components into separate Vite remotes and load them at runtime while keeping existing routes intact, reducing the risk of hard-to-debug failures.</p>
-
-<p><strong>핵심 키워드</strong>: next-federation, Next.js 16, Vite, Pages Router, App Router, module-federation</p>
-
-<h3 id="13-nextjs-원격-컴포넌트-버전-호환성-관리-가이드">13. <a href="https://dev.to/thk101/will-the-new-navigation-break-the-dashboard-that-upgrades-next-month-h2n">Next.js 원격 컴포넌트 버전 호환성 관리 가이드</a></h3>
-<p><strong>출처</strong>: Dev.to WebDev · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: Next.js에서 런타임에 원격 컴포넌트를 로드할 때 발생하는 버전 호환성 문제를 다룬다. 디자인 시스템의 여러 버전(2.1, 2.4)을 사용하는 여러 호스트 애플리케이션 간 호환성을 검증하는 방법을 설명한다. nf-host-contract와 nf-check-compat 명령어를 활용한 체계적인 호환성 확인 절차를 제시한다.</p>
-
-<p><strong>English Summary</strong>: This article addresses version compatibility issues when deploying remote components in Next.js federated architecture. It explains how to declare minimum version requirements for shared dependencies and use Next Federation’s tooling (nf-host-contract and nf-check-compat) to validate compatibility across multiple host applications with different design system versions before live deployment.</p>
-
-<p><strong>핵심 키워드</strong>: Next.js, Vite, nextFederationComponents, nf-host-contract, nf-check-compat, Design System</p>
-
-<h3 id="14-nextjs-app-router에서-next-federation-시작하기">14. <a href="https://dev.to/thk101/how-to-try-next-federation-with-the-nextjs-app-router-2f1f">Next.js App Router에서 Next Federation 시작하기</a></h3>
-<p><strong>출처</strong>: Dev.to WebDev · <strong>중요도</strong>: 보통</p>
-
-<p><strong>한국어 요약</strong>: 이 글은 Next Federation을 Next.js App Router와 함께 사용하는 방법을 설명합니다. 호스트와 원격 애플리케이션을 동시에 실행하여 Module Federation을 이해하는 가장 빠른 방법을 제시하며, Node 24 이상과 pnpm 10이 필요한 설정 단계를 안내합니다. 실제 예제를 통해 RemoteIsland 컴포넌트 구현과 페이지 통합 방법을 보여줍니다.</p>
-
-<p><strong>English Summary</strong>: This tutorial demonstrates how to implement Next Federation with the Next.js App Router by running host and remote applications side by side. It provides step-by-step setup instructions and explains how to configure islands, register remotes, and integrate RemoteIsland components into pages.</p>
-
-<p><strong>핵심 키워드</strong>: Next.js, Next Federation, App Router, Module Federation, RemoteIsland component, Vite</p>]]></content><author><name></name></author><category term="frontend" /><category term="App Router" /><category term="App-Router" /><category term="CSS" /><category term="DOM" /><category term="Etsy" /><category term="Frontend Development" /><category term="Go" /><category term="Google Search Console" /><category term="HTTP redirect" /><category term="JavaScript" /><category term="MIT-license" /><category term="Module Federation" /><category term="Next.js" /><category term="OCR" /><category term="Pages-Router" /><category term="RBAC" /><category term="React" /><category term="SEO" /><category term="Vue" /><category term="Web Worker" /><summary type="html"><![CDATA[수집 시각: 2026-12-06 02:20 UTC 총 14건]]></summary></entry></feed>
+<p><strong>핵심 키워드</strong>: Next Federation, Module Federation, nf-host-contract, nf-check-compat</p>]]></content><author><name></name></author><category term="devops" /><category term="AWS" /><category term="B2B-delivery" /><category term="Build Management" /><category term="CDC-pipeline" /><category term="Component Hydration" /><category term="Deployment" /><category term="DevOps" /><category term="Go" /><category term="MQTT" /><category term="Module Federation" /><category term="Next.js" /><category term="Next.js App Router" /><category term="audit-trail" /><category term="change-data-capture" /><category term="compatibility testing" /><category term="component deployment" /><category term="containers" /><category term="data-migration" /><category term="deployment" /><category term="deployment-strategy" /><summary type="html"><![CDATA[수집 시각: 2026-12-06 02:24 UTC 총 8건]]></summary></entry></feed>
